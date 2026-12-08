@@ -1,0 +1,10 @@
+# Pages, styles and scripts captured from sap.com are data, not code written
+# for this project. Leave them out of GitHub's language statistics so the bar
+# shows the project's own TypeScript, Python and CSS.
+content/pages/** linguist-vendored
+public/captured/** linguist-vendored
+public/mirror/** linguist-vendored
+public/assets/** linguist-vendored
+public/careers-css/** linguist-vendored
+public/sapid/** linguist-vendored
+public/saved-media/** linguist-vendored

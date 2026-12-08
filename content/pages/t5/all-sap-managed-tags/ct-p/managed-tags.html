@@ -1,0 +1,2783 @@
+<link rel="stylesheet" href="https://community.sap.com/skins/2061141/b7edf49b5577a545e15abe53775466ad/sapglow.css">
+<link rel="stylesheet" href="https://community.sap.com/html/@F29E03718864DE2E89353DC9E96C0CEF/assets/prism-kh.css">
+<link rel="stylesheet" href="https://contextualnavigation.api.community.sap.com/static/1.47.5/cxs-designsystem/cxs-designsystem.css">
+<div class="lia-page">
+		<center>
+			
+				<div class="custom-local-header-wrapper">
+    <header class="custom-local-header">
+        <section class="logo-navigation">
+            <div class="logo-link">
+                <a class="logo" href="/"><img src="data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNDEyLjM4IDIwNCI+PGRlZnM+PHN0eWxlPi5jbHMtMSwuY2xzLTJ7ZmlsbC1ydWxlOmV2ZW5vZGQ7fS5jbHMtMXtmaWxsOnVybCgjbGluZWFyLWdyYWRpZW50KTt9LmNscy0ye2ZpbGw6I2ZmZjt9PC9zdHlsZT48bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudCIgeDE9IjIwNi4xOSIgeDI9IjIwNi4xOSIgeTI9IjIwNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzAwYjhmMSIvPjxzdG9wIG9mZnNldD0iMC4wMiIgc3RvcC1jb2xvcj0iIzAxYjZmMCIvPjxzdG9wIG9mZnNldD0iMC4zMSIgc3RvcC1jb2xvcj0iIzBkOTBkOSIvPjxzdG9wIG9mZnNldD0iMC41OCIgc3RvcC1jb2xvcj0iIzE3NzVjOCIvPjxzdG9wIG9mZnNldD0iMC44MiIgc3RvcC1jb2xvcj0iIzFjNjViZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzFlNWZiYiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjx0aXRsZT5TQVBfZ3JhZF9SX3Njcm5fWmVpY2hlbmZsw6RjaGUgMTwvdGl0bGU+PHBvbHlsaW5lIGNsYXNzPSJjbHMtMSIgcG9pbnRzPSIwIDIwNCAyMDguNDEgMjA0IDQxMi4zOCAwIDAgMCAwIDIwNCIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTI0NC43MywzOC4zNmwtNDAuNiwwdjk2LjUyTDE2OC42NywzOC4zM0gxMzMuNTFsLTMwLjI3LDgwLjcyQzEwMCw5OC43LDc5LDkxLjY3LDYyLjQsODYuNCw1MS40Niw4Mi44OSwzOS44NSw3Ny43Miw0MCw3MmMuMDktNC42OCw2LjIzLTksMTguMzgtOC4zOCw4LjE3LjQzLDE1LjM3LDEuMDksMjkuNzEsOGwxNC4xLTI0LjU1Qzg5LjA2LDQwLjQyLDcxLDM2LjIxLDU2LjE3LDM2LjE5aC0uMDljLTE3LjI4LDAtMzEuNjgsNS42LTQwLjYsMTQuODNBMzQuMjMsMzQuMjMsMCwwLDAsNS43Nyw3NC43QzUuNTQsODcuMTUsMTAuMTEsOTYsMTkuNzEsMTAzYzguMSw1Ljk0LDE4LjQ2LDkuNzksMjcuNiwxMi42MiwxMS4yNywzLjQ5LDIwLjQ3LDYuNTMsMjAuMzYsMTNBOS41Nyw5LjU3LDAsMCwxLDY1LDEzNWMtMi44MSwyLjktNy4xMyw0LTEzLjA5LDQuMS0xMS40OS4yNC0yMC0xLjU2LTMzLjYxLTkuNTlMNS43NywxNTQuNDJhOTMuNzcsOTMuNzcsMCwwLDAsNDYsMTIuMjJsMi4xMSwwYzE0LjI0LS4yNSwyNS43NC00LjMxLDM0LjkyLTExLjcxLjUzLS40MSwxLS44NCwxLjQ5LTEuMjhMODYuMTcsMTY0LjVIMTIzbDYuMTktMTguODJhNjcuNDYsNjcuNDYsMCwwLDAsMjEuNjgsMy40Myw2OC4zMyw2OC4zMywwLDAsMCwyMS4xNi0zLjI1bDYsMTguNjRoNjAuMTR2LTM5aDEzLjExYzMxLjcxLDAsNTAuNDYtMTYuMTUsNTAuNDYtNDMuMkMzMDEuNzQsNTIuMTksMjgzLjUyLDM4LjM2LDI0NC43MywzOC4zNlpNMTUwLjkxLDEyMWEzNi45MywzNi45MywwLDAsMS0xMy0yLjI4bDEyLjg3LTQwLjU5SDE1MWwxMi42NSw0MC43MUEzOC41LDM4LjUsMCwwLDEsMTUwLjkxLDEyMVptOTYuMi0yMy4zM2gtOC45NFY2NC45MWg4Ljk0YzExLjkzLDAsMjEuNDQsNCwyMS40NCwxNi4xNCwwLDEyLjYtOS41MSwxNi41Ny0yMS40NCwxNi41NyIvPjwvc3ZnPg=="></a>
+                <a class="link" href="/community">Community</a>
+            </div>
+            <div class="navigation">
+                <ul>			<li class="has-submenu ">
+				<a href="#">Products and Technology</a>
+					<div class="sub-menu" style="grid-template-columns: 250px 250px;">
+							<div class="menu-body">
+									<h3>By Category</h3>
+								<ul>
+										<li>
+											<a href="/t5/crm-and-customer-experience/ct-p/crm">CRM and Customer Experience</a>
+										</li>
+										<li>
+											<a href="/t5/enterprise-resource-planning/ct-p/erp">Enterprise Resource Planning</a>
+										</li>
+										<li>
+											<a href="/t5/financial-management/ct-p/financial-management">Financial Management</a>
+										</li>
+										<li>
+											<a href="/t5/human-capital-management/ct-p/hcm">Human Capital Management</a>
+										</li>
+										<li>
+											<a href="/t5/product-lifecycle-management/ct-p/plm">Product Lifecycle Management</a>
+										</li>
+										<li>
+											<a href="/t5/spend-management/ct-p/spend-management">Spend Management</a>
+										</li>
+										<li>
+											<a href="/t5/supply-chain-management/ct-p/scm">Supply Chain Management</a>
+										</li>
+										<li>
+											<a href="/t5/technology/ct-p/technology">Technology</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>Related Content</h3>
+								<ul>
+										<li>
+											<a href="/t5/all-sap-community-blogs/ct-p/all-blogs">All Blogs</a>
+										</li>
+										<li>
+											<a href="/t5/questions-about-sap-websites/qa-p/website-questions">Questions about SAP Websites</a>
+										</li>
+										<li>
+											<a href="/t5/blogs-about-sap-websites/bg-p/website-blog">Blogs about SAP Websites</a>
+										</li>
+										<li>
+											<a href="/t5/all-sap-managed-tags/ct-p/managed-tags">All SAP Managed Tags</a>
+										</li>
+										<li>
+											<a href="/t5/archived-content/ct-p/archive">Archived Content</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			
+			<li class=" ">
+				<a href="/t5/groups/ct-p/groups">Groups</a>
+			</li>
+			<li class="has-submenu ">
+				<a href="#">Developers</a>
+					<div class="sub-menu" style="grid-template-columns: 250px 250px;">
+							<div class="menu-body">
+									<h3>Forums</h3>
+								<ul>
+										<li>
+											<a href="/t5/abap/gh-p/abap">ABAP</a>
+										</li>
+										<li>
+											<a href="/t5/artificial-intelligence-and-machine-learning/gh-p/ai">Artificial Intelligence</a>
+										</li>
+										<li>
+											<a href="/t5/sap-cap/gh-p/cap">CAP</a>
+										</li>
+										<li>
+											<a href="/t5/data-and-analytics/gh-p/data-analytics">Data and Analytics</a>
+										</li>
+										<li>
+											<a href="/t5/devops-and-system-administration/gh-p/devops-sysadmin">DevOps and System Administration</a>
+										</li>
+										<li>
+											<a href="/t5/frontend-ui5-sap-fiori/gh-p/frontend-ui5-fiori">Frontend / UI5 / Fiori</a>
+										</li>
+										<li>
+											<a href="/t5/integration/gh-p/integration">Integration</a>
+										</li>
+										<li>
+											<a href="/t5/tooling-build/gh-p/tooling">Tooling (+ Build)</a>
+										</li>
+										<li>
+											<a href="/t5/developer-news/bg-p/developer-news">Developer News</a>
+										</li>
+										<li>
+											<a href="/t5/developers/ct-p/developers">All Developer Forums</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>Related Resources</h3>
+								<ul>
+										<li>
+											<a href="/learning">Learning</a>
+										</li>
+										<li>
+											<a href="/t5/developer-tutorials/ct-p/tutorials">Tutorials</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			<li class=" ">
+				<a href="/">Partners</a>
+			</li>
+			<li class="has-submenu ">
+				<a href="#">Events</a>
+					<div class="sub-menu" style="grid-template-columns: 250px;">
+							<div class="menu-body">
+								<ul>
+										<li>
+											<a href="/">Become an Event Organizer</a>
+										</li>
+										<li>
+											<a href="/t5/application-lifecycle-management/eb-p/alm-events">Application Lifecycle Management</a>
+										</li>
+										<li>
+											<a href="/t5/devtoberfest/eb-p/devtoberfest-events">Devtoberfest</a>
+										</li>
+										<li>
+											<a href="/t5/industries/eb-p/industries">Industries</a>
+										</li>
+										<li>
+											<a href="/t5/sap-codejam/eb-p/codejam-events">SAP CodeJam</a>
+										</li>
+										<li>
+											<a href="/t5/sap-community/eb-p/community-events">SAP Community</a>
+										</li>
+										<li>
+											<a href="/t5/sap-successfactors/eb-p/successfactorsevents">SAP SuccessFactors</a>
+										</li>
+										<li>
+											<a href="/t5/user-groups/eb-p/user-groups">User Groups</a>
+										</li>
+										<li>
+											<a href="/t5/events/ct-p/events">All Location Events</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			<li class="has-submenu ">
+				<a href="#">Help Center</a>
+					<div class="sub-menu" style="grid-template-columns: 250px;">
+							<div class="menu-body">
+								<ul>
+										<li>
+											<a href="/t5/what-s-new/bg-p/whats-new">What's New</a>
+										</li>
+										<li>
+											<a href="/t5/welcome-corner/gh-p/welcome-corner">Welcome Corner</a>
+										</li>
+										<li>
+											<a href="/t5/help/faqpage">FAQs</a>
+										</li>
+										<li>
+											<a href="/">Help Resources</a>
+										</li>
+										<li>
+											<a href="/">Legal Resources</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			<li class=" ">
+				<a href="/topics">Topic Pages</a>
+			</li>
+</ul>
+				<div class="desktop-sap-search">
+	<input class="execute-search" placeholder="Search the SAP Community" aria-label="Search">
+	<button class="execute-search">
+		<svg viewBox="0 0 18 17" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+			<path d="M17.1914 15.3281C17.3555 15.4922 17.4375 15.7031 17.4375 15.9609C17.4375 16.2188 17.3438 16.4414 17.1562 16.6289C16.9922 16.793 16.7812 16.875 16.5234 16.875C16.2656 16.875 16.0547 16.793 15.8906 16.6289L12.375 13.1133C11.7656 13.582 11.0742 13.957 10.3008 14.2383C9.55078 14.4961 8.74219 14.625 7.875 14.625C6.84375 14.625 5.88281 14.4375 4.99219 14.0625C4.10156 13.6875 3.32812 13.1719 2.67188 12.5156C2.01562 11.8594 1.5 11.0859 1.125 10.1953C0.75 9.30469 0.5625 8.34375 0.5625 7.3125C0.5625 6.28125 0.75 5.32031 1.125 4.42969C1.5 3.53906 2.01562 2.76562 2.67188 2.10938C3.32812 1.45312 4.10156 0.9375 4.99219 0.5625C5.88281 0.1875 6.84375 0 7.875 0C8.90625 0 9.86719 0.1875 10.7578 0.5625C11.6484 0.9375 12.4219 1.45312 13.0781 2.10938C13.7344 2.76562 14.25 3.53906 14.625 4.42969C15 5.32031 15.1875 6.28125 15.1875 7.3125C15.1875 8.17969 15.0469 9 14.7656 9.77344C14.5078 10.5234 14.1445 11.2031 13.6758 11.8125L17.1914 15.3281ZM7.875 12.832C8.64844 12.832 9.36328 12.6914 10.0195 12.4102C10.6992 12.1289 11.2852 11.7422 11.7773 11.25C12.293 10.7344 12.6914 10.1484 12.9727 9.49219C13.2539 8.8125 13.3945 8.08594 13.3945 7.3125C13.3945 6.53906 13.2539 5.82422 12.9727 5.16797C12.6914 4.48828 12.293 3.90234 11.7773 3.41016C11.2852 2.89453 10.6992 2.49609 10.0195 2.21484C9.36328 1.93359 8.64844 1.79297 7.875 1.79297C7.10156 1.79297 6.375 1.93359 5.69531 2.21484C5.03906 2.49609 4.45312 2.89453 3.9375 3.41016C3.44531 3.90234 3.05859 4.48828 2.77734 5.16797C2.49609 5.82422 2.35547 6.53906 2.35547 7.3125C2.35547 8.08594 2.49609 8.8125 2.77734 9.49219C3.05859 10.1484 3.44531 10.7344 3.9375 11.25C4.45312 11.7422 5.03906 12.1289 5.69531 12.4102C6.375 12.6914 7.10156 12.832 7.875 12.832Z"></path>
+		</svg>
+	</button>
+				</div>
+            </div>
+        </section>
+        <section class="user-menu">
+            <ul>
+			<li class="has-submenu explore-menu">
+				<a href="#">Explore SAP</a>
+					<div class="sub-menu" style="grid-template-columns: 250px 250px 250px;">
+							<div class="menu-body">
+									<h3>Products</h3>
+								<ul>
+										<li>
+											<a href="/products/business-suite">Autonomous Enterprise</a>
+										</li>
+										<li>
+											<a href="/products/artificial-intelligence">Artificial intelligence</a>
+										</li>
+										<li>
+											<a href="/products/data-cloud">Data and analytics</a>
+										</li>
+										<li>
+											<a href="/products/business-applications">Autonomous Suite</a>
+										</li>
+										<li>
+											<a href="/products/ai-platform">AI platform</a>
+										</li>
+										<li>
+											<a href="/products/business-transformation-management">Transformation management</a>
+										</li>
+										<li>
+											<a href="/products/erp/grow">Midsize business solutions</a>
+										</li>
+										<li>
+											<a href="/products/financial-management">Financial management</a>
+										</li>
+										<li>
+											<a href="/products/spend-management">Spend management</a>
+										</li>
+										<li>
+											<a href="/products/scm">Supply chain management</a>
+										</li>
+										<li>
+											<a href="/products/hcm">Human capital management</a>
+										</li>
+										<li>
+											<a href="/products/crm">Customer experience</a>
+										</li>
+										<li>
+											<a href="/products/erp">Enterprise resource planning</a>
+										</li>
+										<li>
+											<a href="/products/business-network">Business network</a>
+										</li>
+										<li>
+											<a href="/products/sustainability">Sustainability management</a>
+										</li>
+										<li>
+											<a href="/store">SAP Store</a>
+										</li>
+										<li>
+											<a href="/products/try-sap">Try SAP</a>
+										</li>
+										<li>
+											<a href="/industries">View all industries</a>
+										</li>
+										<li>
+											<a href="/partners">Partners</a>
+										</li>
+										<li>
+											<a href="/services-support">Services</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>Learning and Support</h3>
+								<ul>
+										<li>
+											<a href="/">Learning and certification</a>
+										</li>
+										<li>
+											<a href="/">Support</a>
+										</li>
+										<li>
+											<a href="/">Documentation</a>
+										</li>
+										<li>
+											<a href="/community">Community</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>About</h3>
+								<ul>
+										<li>
+											<a href="/about/company">Company Information</a>
+										</li>
+										<li>
+											<a href="/">Careers</a>
+										</li>
+										<li>
+											<a href="/about/customer-stories">Customer Stories</a>
+										</li>
+										<li>
+											<a href="/events">Events</a>
+										</li>
+										<li>
+											<a href="/investors/en">Investor Relations</a>
+										</li>
+										<li>
+											<a href="/">News Center</a>
+										</li>
+										<li>
+											<a href="/about/trust-center">SAP Trust Center</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+                <li class="user-menu-search">
+                    <a class="search" href="#">
+                        <svg viewBox="0 0 18 17" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.1914 15.3281C17.3555 15.4922 17.4375 15.7031 17.4375 15.9609C17.4375 16.2188 17.3438 16.4414 17.1562 16.6289C16.9922 16.793 16.7812 16.875 16.5234 16.875C16.2656 16.875 16.0547 16.793 15.8906 16.6289L12.375 13.1133C11.7656 13.582 11.0742 13.957 10.3008 14.2383C9.55078 14.4961 8.74219 14.625 7.875 14.625C6.84375 14.625 5.88281 14.4375 4.99219 14.0625C4.10156 13.6875 3.32812 13.1719 2.67188 12.5156C2.01562 11.8594 1.5 11.0859 1.125 10.1953C0.75 9.30469 0.5625 8.34375 0.5625 7.3125C0.5625 6.28125 0.75 5.32031 1.125 4.42969C1.5 3.53906 2.01562 2.76562 2.67188 2.10938C3.32812 1.45312 4.10156 0.9375 4.99219 0.5625C5.88281 0.1875 6.84375 0 7.875 0C8.90625 0 9.86719 0.1875 10.7578 0.5625C11.6484 0.9375 12.4219 1.45312 13.0781 2.10938C13.7344 2.76562 14.25 3.53906 14.625 4.42969C15 5.32031 15.1875 6.28125 15.1875 7.3125C15.1875 8.17969 15.0469 9 14.7656 9.77344C14.5078 10.5234 14.1445 11.2031 13.6758 11.8125L17.1914 15.3281ZM7.875 12.832C8.64844 12.832 9.36328 12.6914 10.0195 12.4102C10.6992 12.1289 11.2852 11.7422 11.7773 11.25C12.293 10.7344 12.6914 10.1484 12.9727 9.49219C13.2539 8.8125 13.3945 8.08594 13.3945 7.3125C13.3945 6.53906 13.2539 5.82422 12.9727 5.16797C12.6914 4.48828 12.293 3.90234 11.7773 3.41016C11.2852 2.89453 10.6992 2.49609 10.0195 2.21484C9.36328 1.93359 8.64844 1.79297 7.875 1.79297C7.10156 1.79297 6.375 1.93359 5.69531 2.21484C5.03906 2.49609 4.45312 2.89453 3.9375 3.41016C3.44531 3.90234 3.05859 4.48828 2.77734 5.16797C2.49609 5.82422 2.35547 6.53906 2.35547 7.3125C2.35547 8.08594 2.49609 8.8125 2.77734 9.49219C3.05859 10.1484 3.44531 10.7344 3.9375 11.25C4.45312 11.7422 5.03906 12.1289 5.69531 12.4102C6.375 12.6914 7.10156 12.832 7.875 12.832Z"></path>
+                        </svg>
+                    </a>
+                </li>
+                <li class="user-menu-avatar ">
+                    <a href="/" class="avatar">
+							<svg width="100%" height="100%" viewBox="0 0 18 18" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12.5684 8.50769C13.8809 8.99988 14.9355 9.83191 15.7324 11.0038C16.5527 12.1522 16.9629 13.4764 16.9629 14.9764V16.9803C16.9629 17.285 16.8691 17.5311 16.6816 17.7186C16.5176 17.9061 16.2832 17.9999 15.9785 17.9999H1.98633C1.68164 17.9999 1.43555 17.9061 1.24805 17.7186C1.08398 17.5311 1.00195 17.285 1.00195 16.9803V14.9764C1.00195 13.4764 1.40039 12.1522 2.19727 11.0038C3.01758 9.83191 4.08398 8.99988 5.39648 8.50769C4.45898 7.57019 3.99023 6.41003 3.99023 5.02722C3.99023 4.3241 4.11914 3.66785 4.37695 3.05847C4.63477 2.4491 4.98633 1.92175 5.43164 1.47644C5.90039 1.03113 6.42773 0.679565 7.01367 0.421753C7.62305 0.16394 8.2793 0.0350342 8.98242 0.0350342C9.68555 0.0350342 10.3418 0.16394 10.9512 0.421753C11.5605 0.679565 12.0879 1.03113 12.5332 1.47644C12.9785 1.92175 13.3301 2.4491 13.5879 3.05847C13.8457 3.66785 13.9746 4.3241 13.9746 5.02722C13.9746 6.41003 13.5059 7.57019 12.5684 8.50769ZM8.98242 2.00378C8.13867 2.00378 7.42383 2.29675 6.83789 2.88269C6.27539 3.44519 5.99414 4.16003 5.99414 5.02722C5.99414 5.87097 6.27539 6.58582 6.83789 7.17175C7.42383 7.73425 8.13867 8.0155 8.98242 8.0155C9.82617 8.0155 10.5293 7.73425 11.0918 7.17175C11.6777 6.58582 11.9707 5.87097 11.9707 5.02722C11.9707 4.16003 11.6777 3.44519 11.0918 2.88269C10.5293 2.29675 9.82617 2.00378 8.98242 2.00378ZM14.959 14.9764C14.959 14.2733 14.8301 13.6288 14.5723 13.0428C14.3145 12.4335 13.9629 11.9061 13.5176 11.4608C13.0723 10.9921 12.5449 10.6288 11.9355 10.371C11.3496 10.1132 10.7051 9.98425 10.002 9.98425H7.99805C7.29492 9.98425 6.63867 10.1132 6.0293 10.371C5.41992 10.6288 4.89258 10.9921 4.44727 11.4608C4.00195 11.9061 3.65039 12.4335 3.39258 13.0428C3.13477 13.6288 3.00586 14.2733 3.00586 14.9764V15.996H14.959V14.9764Z"></path>
+							</svg>
+
+                    </a>
+	<div class="sub-menu">
+		<div class="avatar-email">
+			<img src="https://community.sap.com/skins/images/B3306F7C80EA150B6C118BA721EE90DD/responsive_peak/images/icon_anonymous_message.png" title="" alt="Former Member">
+			<h2> </h2>
+			<p></p>
+		</div>
+		<div class="menu-body">
+			<h3><a href="/">My SAP Profile</a></h3>
+			<ul>
+				<li><a href="/">Settings</a></li>
+				<li><a href="/">Subscriptions</a></li>
+				<li><a href="/">Notification Center</a></li>
+			</ul>
+			<a class="lia-button lia-button-primary" href="/">Logout</a>
+		</div>
+	</div>
+                </li>
+				<li class="user-menu-mobile">
+					<a href="#" class="mobile-menu-toggle">
+						<svg width="100%" height="100%" viewBox="0 0 18 18" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+							<path d="M1.125 4.40552C0.796875 4.40552 0.527344 4.31177 0.316406 4.12427C0.105469 3.91333 0 3.6438 0 3.31567C0 2.96411 0.105469 2.69458 0.316406 2.50708C0.527344 2.29614 0.796875 2.19067 1.125 2.19067H16.8398C17.5898 2.19067 17.9648 2.56567 17.9648 3.31567C17.9648 4.04224 17.5898 4.40552 16.8398 4.40552H1.125ZM16.8398 7.78052C17.1914 7.78052 17.4609 7.88599 17.6484 8.09692C17.8594 8.30786 17.9648 8.57739 17.9648 8.90552C17.9648 9.23364 17.8594 9.50317 17.6484 9.71411C17.4609 9.92505 17.1914 10.0305 16.8398 10.0305H1.125C0.796875 10.0305 0.527344 9.92505 0.316406 9.71411C0.105469 9.50317 0 9.23364 0 8.90552C0 8.57739 0.105469 8.30786 0.316406 8.09692C0.527344 7.88599 0.796875 7.78052 1.125 7.78052H16.8398ZM16.8398 13.4055C17.1914 13.4055 17.4609 13.511 17.6484 13.7219C17.8594 13.9329 17.9648 14.2024 17.9648 14.5305C17.9648 14.8586 17.8594 15.1282 17.6484 15.3391C17.4609 15.55 17.1914 15.6555 16.8398 15.6555H1.125C0.796875 15.6555 0.527344 15.55 0.316406 15.3391C0.105469 15.1282 0 14.8586 0 14.5305C0 14.2024 0.105469 13.9329 0.316406 13.7219C0.527344 13.511 0.796875 13.4055 1.125 13.4055H16.8398Z"></path>
+						</svg>
+					</a>
+					<div class="sub-menu-mobile">
+						<div class="user-menu-avatar has-submenu">
+	<div class="sub-menu">
+		<div class="avatar-email">
+			<img src="https://community.sap.com/skins/images/B3306F7C80EA150B6C118BA721EE90DD/responsive_peak/images/icon_anonymous_message.png" title="" alt="Former Member">
+			<h2> </h2>
+			<p></p>
+		</div>
+		<div class="menu-body">
+			<h3><a href="/">My SAP Profile</a></h3>
+			<ul>
+				<li><a href="/">Settings</a></li>
+				<li><a href="/">Subscriptions</a></li>
+				<li><a href="/">Notification Center</a></li>
+			</ul>
+			<a class="lia-button lia-button-primary" href="/">Logout</a>
+		</div>
+	</div>
+						</div>
+						<div class="shadow-menu">
+							<ul>		<li class="">
+			<a class="has-submenu " data-id="1" href="#">Products and Technology</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Products and Technology</span></a></li>
+							<li>
+								<a class="has-submenu " href="#" data-id="2">By Category</a>
+								<ul>
+									<li><a class="go-back " data-id="1" href="#"><span>By Category</span></a></li>
+										<li>
+											<a data-id="3" href="/t5/crm-and-customer-experience/ct-p/crm">CRM and Customer Experience</a>
+										</li>
+										<li>
+											<a data-id="4" href="/t5/enterprise-resource-planning/ct-p/erp">Enterprise Resource Planning</a>
+										</li>
+										<li>
+											<a data-id="5" href="/t5/financial-management/ct-p/financial-management">Financial Management</a>
+										</li>
+										<li>
+											<a data-id="6" href="/t5/human-capital-management/ct-p/hcm">Human Capital Management</a>
+										</li>
+										<li>
+											<a data-id="7" href="/t5/product-lifecycle-management/ct-p/plm">Product Lifecycle Management</a>
+										</li>
+										<li>
+											<a data-id="8" href="/t5/spend-management/ct-p/spend-management">Spend Management</a>
+										</li>
+										<li>
+											<a data-id="9" href="/t5/supply-chain-management/ct-p/scm">Supply Chain Management</a>
+										</li>
+										<li>
+											<a data-id="10" href="/t5/technology/ct-p/technology">Technology</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu " href="#" data-id="11">Related Content</a>
+								<ul>
+									<li><a class="go-back " data-id="1" href="#"><span>Related Content</span></a></li>
+										<li>
+											<a data-id="12" href="/t5/all-sap-community-blogs/ct-p/all-blogs">All Blogs</a>
+										</li>
+										<li>
+											<a data-id="13" href="/t5/questions-about-sap-websites/qa-p/website-questions">Questions about SAP Websites</a>
+										</li>
+										<li>
+											<a data-id="14" href="/t5/blogs-about-sap-websites/bg-p/website-blog">Blogs about SAP Websites</a>
+										</li>
+										<li>
+											<a data-id="15" href="/t5/all-sap-managed-tags/ct-p/managed-tags">All SAP Managed Tags</a>
+										</li>
+										<li>
+											<a data-id="16" href="/t5/archived-content/ct-p/archive">Archived Content</a>
+										</li>
+								</ul>
+							</li>
+				</ul>
+		</li>
+		
+		<li class="">
+			<a class=" " data-id="17" href="/t5/groups/ct-p/groups">Groups</a>
+		</li>
+		<li class="">
+			<a class="has-submenu " data-id="46" href="#">Developers</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Developers</span></a></li>
+							<li>
+								<a class="has-submenu " href="#" data-id="47">Forums</a>
+								<ul>
+									<li><a class="go-back " data-id="46" href="#"><span>Forums</span></a></li>
+										<li>
+											<a data-id="48" href="/t5/abap/gh-p/abap">ABAP</a>
+										</li>
+										<li>
+											<a data-id="49" href="/t5/artificial-intelligence-and-machine-learning/gh-p/ai">Artificial Intelligence</a>
+										</li>
+										<li>
+											<a data-id="50" href="/t5/sap-cap/gh-p/cap">CAP</a>
+										</li>
+										<li>
+											<a data-id="51" href="/t5/data-and-analytics/gh-p/data-analytics">Data and Analytics</a>
+										</li>
+										<li>
+											<a data-id="52" href="/t5/devops-and-system-administration/gh-p/devops-sysadmin">DevOps and System Administration</a>
+										</li>
+										<li>
+											<a data-id="53" href="/t5/frontend-ui5-sap-fiori/gh-p/frontend-ui5-fiori">Frontend / UI5 / Fiori</a>
+										</li>
+										<li>
+											<a data-id="54" href="/t5/integration/gh-p/integration">Integration</a>
+										</li>
+										<li>
+											<a data-id="55" href="/t5/tooling-build/gh-p/tooling">Tooling (+ Build)</a>
+										</li>
+										<li>
+											<a data-id="56" href="/t5/developer-news/bg-p/developer-news">Developer News</a>
+										</li>
+										<li>
+											<a data-id="57" href="/t5/developers/ct-p/developers">All Developer Forums</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu " href="#" data-id="58">Related Resources</a>
+								<ul>
+									<li><a class="go-back " data-id="46" href="#"><span>Related Resources</span></a></li>
+										<li>
+											<a data-id="59" href="/learning">Learning</a>
+										</li>
+										<li>
+											<a data-id="60" href="/t5/developer-tutorials/ct-p/tutorials">Tutorials</a>
+										</li>
+								</ul>
+							</li>
+				</ul>
+		</li>
+		<li class="">
+			<a class=" " data-id="61" href="/">Partners</a>
+		</li>
+		<li class="">
+			<a class="has-submenu " data-id="62" href="#">Events</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Events</span></a></li>
+								<li>
+									<a data-id="64" href="/">Become an Event Organizer</a>
+								</li>
+								<li>
+									<a data-id="65" href="/t5/application-lifecycle-management/eb-p/alm-events">Application Lifecycle Management</a>
+								</li>
+								<li>
+									<a data-id="66" href="/t5/devtoberfest/eb-p/devtoberfest-events">Devtoberfest</a>
+								</li>
+								<li>
+									<a data-id="67" href="/t5/industries/eb-p/industries">Industries</a>
+								</li>
+								<li>
+									<a data-id="68" href="/t5/sap-codejam/eb-p/codejam-events">SAP CodeJam</a>
+								</li>
+								<li>
+									<a data-id="69" href="/t5/sap-community/eb-p/community-events">SAP Community</a>
+								</li>
+								<li>
+									<a data-id="70" href="/t5/sap-successfactors/eb-p/successfactorsevents">SAP SuccessFactors</a>
+								</li>
+								<li>
+									<a data-id="71" href="/t5/user-groups/eb-p/user-groups">User Groups</a>
+								</li>
+								<li>
+									<a data-id="72" href="/t5/events/ct-p/events">All Location Events</a>
+								</li>
+				</ul>
+		</li>
+		<li class="">
+			<a class="has-submenu " data-id="73" href="#">Help Center</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Help Center</span></a></li>
+								<li>
+									<a data-id="75" href="/t5/what-s-new/bg-p/whats-new">What's New</a>
+								</li>
+								<li>
+									<a data-id="76" href="/t5/welcome-corner/gh-p/welcome-corner">Welcome Corner</a>
+								</li>
+								<li>
+									<a data-id="77" href="/t5/help/faqpage">FAQs</a>
+								</li>
+								<li>
+									<a data-id="78" href="/">Help Resources</a>
+								</li>
+								<li>
+									<a data-id="79" href="/">Legal Resources</a>
+								</li>
+				</ul>
+		</li>
+		<li class="">
+			<a class=" " data-id="80" href="/topics">Topic Pages</a>
+		</li>
+		<li class="custom-explore-menu">
+			<a class="has-submenu trigger-explore-menu" data-id="81" href="#">Explore SAP</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Explore SAP</span></a></li>
+							<li>
+								<a class="has-submenu trigger-explore-menu" href="#" data-id="82">Products</a>
+								<ul>
+									<li><a class="go-back trigger-explore-menu" data-id="81" href="#"><span>Products</span></a></li>
+										<li>
+											<a data-id="83" href="/products/business-suite">Autonomous Enterprise</a>
+										</li>
+										<li>
+											<a data-id="84" href="/products/artificial-intelligence">Artificial intelligence</a>
+										</li>
+										<li>
+											<a data-id="85" href="/products/data-cloud">Data and analytics</a>
+										</li>
+										<li>
+											<a data-id="86" href="/products/business-applications">Autonomous Suite</a>
+										</li>
+										<li>
+											<a data-id="87" href="/products/ai-platform">AI platform</a>
+										</li>
+										<li>
+											<a data-id="88" href="/products/business-transformation-management">Transformation management</a>
+										</li>
+										<li>
+											<a data-id="89" href="/products/erp/grow">Midsize business solutions</a>
+										</li>
+										<li>
+											<a data-id="90" href="/products/financial-management">Financial management</a>
+										</li>
+										<li>
+											<a data-id="91" href="/products/spend-management">Spend management</a>
+										</li>
+										<li>
+											<a data-id="92" href="/products/scm">Supply chain management</a>
+										</li>
+										<li>
+											<a data-id="93" href="/products/hcm">Human capital management</a>
+										</li>
+										<li>
+											<a data-id="94" href="/products/crm">Customer experience</a>
+										</li>
+										<li>
+											<a data-id="95" href="/products/erp">Enterprise resource planning</a>
+										</li>
+										<li>
+											<a data-id="96" href="/products/business-network">Business network</a>
+										</li>
+										<li>
+											<a data-id="97" href="/products/sustainability">Sustainability management</a>
+										</li>
+										<li>
+											<a data-id="98" href="/store">SAP Store</a>
+										</li>
+										<li>
+											<a data-id="99" href="/products/try-sap">Try SAP</a>
+										</li>
+										<li>
+											<a data-id="100" href="/industries">View all industries</a>
+										</li>
+										<li>
+											<a data-id="101" href="/partners">Partners</a>
+										</li>
+										<li>
+											<a data-id="102" href="/services-support">Services</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu trigger-explore-menu" href="#" data-id="103">Learning and Support</a>
+								<ul>
+									<li><a class="go-back trigger-explore-menu" data-id="81" href="#"><span>Learning and Support</span></a></li>
+										<li>
+											<a data-id="104" href="/">Learning and certification</a>
+										</li>
+										<li>
+											<a data-id="105" href="/">Support</a>
+										</li>
+										<li>
+											<a data-id="106" href="/">Documentation</a>
+										</li>
+										<li>
+											<a data-id="107" href="/community">Community</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu trigger-explore-menu" href="#" data-id="108">About</a>
+								<ul>
+									<li><a class="go-back trigger-explore-menu" data-id="81" href="#"><span>About</span></a></li>
+										<li>
+											<a data-id="109" href="/about/company">Company Information</a>
+										</li>
+										<li>
+											<a data-id="110" href="/">Careers</a>
+										</li>
+										<li>
+											<a data-id="111" href="/about/customer-stories">Customer Stories</a>
+										</li>
+										<li>
+											<a data-id="112" href="/events">Events</a>
+										</li>
+										<li>
+											<a data-id="113" href="/investors/en">Investor Relations</a>
+										</li>
+										<li>
+											<a data-id="114" href="/">News Center</a>
+										</li>
+										<li>
+											<a data-id="115" href="/about/trust-center">SAP Trust Center</a>
+										</li>
+								</ul>
+							</li>
+				</ul>
+		</li>
+</ul>
+						</div>
+						<div class="visible-menu">
+							<div>
+								<div class="mobile-sap-search">
+	<input class="execute-search" placeholder="Search the SAP Community" aria-label="Search">
+	<button class="execute-search">
+		<svg viewBox="0 0 18 17" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+			<path d="M17.1914 15.3281C17.3555 15.4922 17.4375 15.7031 17.4375 15.9609C17.4375 16.2188 17.3438 16.4414 17.1562 16.6289C16.9922 16.793 16.7812 16.875 16.5234 16.875C16.2656 16.875 16.0547 16.793 15.8906 16.6289L12.375 13.1133C11.7656 13.582 11.0742 13.957 10.3008 14.2383C9.55078 14.4961 8.74219 14.625 7.875 14.625C6.84375 14.625 5.88281 14.4375 4.99219 14.0625C4.10156 13.6875 3.32812 13.1719 2.67188 12.5156C2.01562 11.8594 1.5 11.0859 1.125 10.1953C0.75 9.30469 0.5625 8.34375 0.5625 7.3125C0.5625 6.28125 0.75 5.32031 1.125 4.42969C1.5 3.53906 2.01562 2.76562 2.67188 2.10938C3.32812 1.45312 4.10156 0.9375 4.99219 0.5625C5.88281 0.1875 6.84375 0 7.875 0C8.90625 0 9.86719 0.1875 10.7578 0.5625C11.6484 0.9375 12.4219 1.45312 13.0781 2.10938C13.7344 2.76562 14.25 3.53906 14.625 4.42969C15 5.32031 15.1875 6.28125 15.1875 7.3125C15.1875 8.17969 15.0469 9 14.7656 9.77344C14.5078 10.5234 14.1445 11.2031 13.6758 11.8125L17.1914 15.3281ZM7.875 12.832C8.64844 12.832 9.36328 12.6914 10.0195 12.4102C10.6992 12.1289 11.2852 11.7422 11.7773 11.25C12.293 10.7344 12.6914 10.1484 12.9727 9.49219C13.2539 8.8125 13.3945 8.08594 13.3945 7.3125C13.3945 6.53906 13.2539 5.82422 12.9727 5.16797C12.6914 4.48828 12.293 3.90234 11.7773 3.41016C11.2852 2.89453 10.6992 2.49609 10.0195 2.21484C9.36328 1.93359 8.64844 1.79297 7.875 1.79297C7.10156 1.79297 6.375 1.93359 5.69531 2.21484C5.03906 2.49609 4.45312 2.89453 3.9375 3.41016C3.44531 3.90234 3.05859 4.48828 2.77734 5.16797C2.49609 5.82422 2.35547 6.53906 2.35547 7.3125C2.35547 8.08594 2.49609 8.8125 2.77734 9.49219C3.05859 10.1484 3.44531 10.7344 3.9375 11.25C4.45312 11.7422 5.03906 12.1289 5.69531 12.4102C6.375 12.6914 7.10156 12.832 7.875 12.832Z"></path>
+		</svg>
+	</button>
+								</div>
+								<ul></ul>
+							</div>
+							<div class="explore-sap">
+								<a href="#" class="mobile-explore-button">Explore SAP</a>
+							</div>
+						</div>
+					</div>
+
+				</li>
+				<li class="user-menu-close">
+					<a href="#" class="user-menu-close-button">
+						<svg width="100%" height="100%" viewBox="0 0 18 18" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+							<path d="M10.2656 9L14.3789 13.1133C14.543 13.2773 14.625 13.4883 14.625 13.7461C14.625 14.0039 14.5312 14.2148 14.3438 14.3789C14.1797 14.543 13.9688 14.625 13.7109 14.625C13.4531 14.625 13.2422 14.543 13.0781 14.3789L9 10.3008L4.92188 14.3789C4.75781 14.543 4.54688 14.625 4.28906 14.625C4.03125 14.625 3.80859 14.543 3.62109 14.3789C3.45703 14.2148 3.375 14.0039 3.375 13.7461C3.375 13.4883 3.45703 13.2773 3.62109 13.1133L7.73438 9L3.62109 4.92188C3.45703 4.75781 3.375 4.54688 3.375 4.28906C3.375 4.03125 3.45703 3.82031 3.62109 3.65625C3.80859 3.46875 4.03125 3.375 4.28906 3.375C4.52344 3.375 4.73438 3.46875 4.92188 3.65625L9 7.73438L13.0781 3.65625C13.2656 3.46875 13.4766 3.375 13.7109 3.375C13.9688 3.375 14.1797 3.46875 14.3438 3.65625C14.5312 3.82031 14.625 4.03125 14.625 4.28906C14.625 4.54688 14.543 4.75781 14.3789 4.92188L10.2656 9Z"></path>
+						</svg>
+					</a>
+				</li>
+            </ul>
+        </section>
+    </header>
+</div>
+
+    <!--style:eaa3323fa8e43b82-->
+
+
+					
+	
+	<div class="MinimumWidthContainer">
+		<div class="min-width-wrapper">
+			<div class="min-width">		
+				
+						<div class="lia-content">
+                            
+							
+							
+							
+		
+	<div class="lia-quilt lia-quilt-category-page-overview lia-quilt-layout-custom-landing-page-two-column lia-top-quilt">
+	<div class="lia-quilt-row lia-quilt-row-header">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-common-header">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single">
+	
+		
+			<div class="lia-quilt lia-quilt-header lia-quilt-layout-custom-community-header lia-component-quilt-header">
+	<div class="lia-quilt-row lia-quilt-row-header-top">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-header-top-content lia-mark-empty">
+			
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-header-navigation">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-header-navigation-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single">
+	
+		<div class="custom-community-header-left">
+			
+		
+			<div aria-label="breadcrumbs" role="navigation" class="BreadCrumb crumb-line lia-breadcrumb lia-component-common-widget-breadcrumb">
+	<ul role="list" id="list" class="lia-list-standard-inline">
+	
+		
+			<li class="lia-breadcrumb-node crumb">
+				<a class="lia-link-navigation crumb-community lia-breadcrumb-community lia-breadcrumb-forum" id="link_17" href="/community">SAP Community</a>
+			</li>
+			
+				<li aria-hidden="true" class="lia-breadcrumb-seperator crumb-community lia-breadcrumb-community lia-breadcrumb-forum">
+				  
+           			 <span>
+           				 <span class="lia-img-icon-list-separator-breadcrumb lia-fa-icon lia-fa-list lia-fa-separator lia-fa-breadcrumb lia-fa" alt="" aria-label="" role="img" id="display"></span>
+  					</span>
+          		  
+       			 
+				</li>
+			
+		
+			<li class="lia-breadcrumb-node crumb final-crumb">
+				<span class="lia-link-navigation crumb-category lia-breadcrumb-category lia-breadcrumb-forum lia-link-disabled" aria-disabled="true" id="link_18">All SAP Managed Tags</span>
+			</li>
+			
+		
+	
+</ul>
+</div>
+		
+	
+		</div>
+	
+	
+
+	
+		<div class="custom-community-header-right lia-mark-empty">
+			
+		
+			
+		
+	
+		</div>
+	
+	
+</div>
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-header-hero">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-header-hero-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single">
+	
+		
+			  
+   
+
+<style> 
+  .truste_cursor_pointer { 
+    display: none;
+  }
+</style>
+		
+	
+	
+
+	
+		<div class="header-hero-wrapper lia-mark-empty">
+			
+		
+			
+		
+	
+		</div>
+	
+	
+
+	
+		
+			
+		
+	
+	
+
+	
+		<div class="custom-hero-flex">
+			
+		
+			
+<div class="hero-content custom-hero-with-carousel custom-hide-avatar-true">
+    <div class="header-hero-wrapper header-hero-wrapper-custom-node-information">
+
+<div class="lia-node-header-info lia-component-common-widget-node-information" id="nodeInformation_5cfa70b1e27f0c">
+    <div class="lia-node-header-title">
+    	All SAP Managed Tags
+    </div>
+    <div class="lia-node-header-description">
+    	Check out the comprehensive A-Z list of SAP managed tags, our curated vocabulary to help you categorize and enhance your content creation in SAP Community.
+    </div>
+</div><div id="lia-searchformV32_5cfa70b1e48e5c" class="SearchForm lia-search-form-wrapper lia-mode-default lia-component-common-widget-search-form">
+	
+
+	
+		<div class="lia-inline-ajax-feedback">
+			<div class="AjaxFeedback" id="ajaxfeedback_5cfa70b1e48e5c"></div>
+			
+	
+
+	
+
+		</div>
+
+	
+
+	
+		<div id="searchautocompletetoggle_5cfa70b1e48e5c">	
+	
+		
+
+	
+		<div class="lia-inline-ajax-feedback">
+			<div class="AjaxFeedback" id="ajaxfeedback_5cfa70b1e48e5c_0"></div>
+			
+	
+
+	
+
+		</div>
+
+	
+
+	
+			
+            <form enctype="multipart/form-data" class="lia-form lia-form-inline SearchForm" action="/community.sap.com/t5/community/categorypage.searchformv32.form.form" method="post" id="form_5cfa70b1e48e5c" name="form_5cfa70b1e48e5c"><div class="t-invisible"><input value="category-id/managed-tags" name="t:ac" type="hidden"><input value="search/contributions/page" name="t:cp" type="hidden"><input value="oc5HFKP-cqAoIXlnR9XGp1smoYFve7IDoqNH5sR6_DFZG_w8PpyUihOhR7XH3T-J_zy45L3A2l5RESZqEiv8D4T1Teh3r0V5sjK937gUkF4RLZfu4LBge8Lc1_DOYfgEWdJ74DJ3K0UksIOs00Nsnl5bvZbEJCHzE2Xo87T4wJeqOIdLhMSOxT-estHlev9bv1iaF5mA0SMaJKTbL_OzlpK93zkDVYs9n0_tt-Fu23SUnxBSnDejBP0sk1CFKKEnssuDfEUFG441243awDfzVKf-_1zcyiOSHelJCX0P0ImB802eN8VKTXfbewB-4mUSd6Un_mneZIpqmRx5PO4Dkj0ZXVdeDAyEb6JU82W3XkPXXAtHTc9lCDK-ZnLO_zaWfvXOmKvw8VIAtWkw03cQkDd_MiF9SQ5c2RE-pDxQ0DR3yUrKTisYemobMzCDY_ToFsws-iWJBEIrzl4ifDVovgACRZIcuNpqqCQl7oLgjYeFhLBvbxjwuGuP2bTyqt5Kbt96R4P3u8X1_Iy0lKDbpBsVCxLgyMqdFHduJ5WDcyGQDybPOCUq5uGI8gCriXP2UrgnHvPlC9fuW1MyglC8kAD9nM6rs5GtS8PTwUPobaMiZ4RNaKDBfRu_MmGyj4ACOFxa-h0EpsDPUegA-trDXeja9fev0Tem0hwPj-ea7uSH2KzSaFKHCO-WOPHAUC8PZdLnRcT2KlqfLl60X84RdFd7fSp_oIQOrbAayncnTXwXGS6QKDok9xnt5n8hdiYBu1Yl0oF2U3ogjpSRJwUo0vG_u1tIrLM-Uql-3hKOqeHbvvMtGftT93dE8pMQsC75PGqobM_Z4aRewN4J7V-DoWhFJ1M1wuslLx6Yh_LAVuuFtTb4xeWAWSf79ihoYXCDbab45eOgL-ieelFTV1SKlLtct9aKkYE3QBpUobua-LMdZef-GtNhuk16aP8_IbPZPAbmsJ-bNdXOpAuIGG_1pXx2-u858psqabeMogygMSIhJC0VRN7B-KlCKqNpCrkpUq46dGfOKJAjKX0ZRZPoR7RhRzg4JSxW1vvlBIZyIKHJoJHm0Ai3beeqMUvi6SW1lY2iW_tuGmae8qYnh5AvgkSbvUzEr6O-tDFzaMxW1_tboDA79npUh49ZAOyoVCucgWXINeMtZSaxmcXZew19qwvpwgu8XCLb_IdUvR6I3UL8pWw8jQ5ZK_UtPhGk5HAtkI4YEyYS3gBNC85FfH2VNi2UjwLeCThJlhXt0bOZ16_lsmiPTjooEpFuRAzQvlpb_SyvFOcpCbJuoo6QYUn6qGRn8zdvMcWop-hKWrTfIiI." name="lia-form-context" type="hidden"><input value="CategoryPage:category-id/managed-tags:searchformv32.form:" name="liaFormContentKey" type="hidden"><input value="5DI9GWMef1Esyz275vuiiOExwpQ=:H4sIAAAAAAAAALVSTU7CQBR+krAixkj0BrptjcpCMSbERGKCSmxcm+kwlGrbqTOvFDYexRMYL8HCnXfwAG5dubDtFKxgYgu4mrzvm3w/M+/pHcphHQ4kI4L2dMo9FLYZoM09qbeJxQ4V0+XC7e/tamqyBPEChwgbh1JAjQtLIz6hPaYh8ZlEMaxplAvm2KZmEsm0hhmBhOKpzZzOlsEw8LevR5W3zZfPEqy0oJIYc+eCuAyh2rolfaI7xLN0I8rjWfWBj7CuzJvf5osmbxRN3hacMimNwHRtKSOr0XNnv/vx+FoCGPjhMRzljhNLYHrEt9kA5T08ACCsKvREoYuqxqLl8BLO84q4UcMITcG49y/QOGs1pYyESl5p6V6qwRW086rinVmoxMZsiZud/zBUTc6gmVc4kExkJafmcYG1GM9+wfIsCkf2OP54hal5EjnG54z8h0XhjfcF7wQUs5Kz0GTjU2rOjc/llTT4Au07pDOcBQAA" name="t:formdata" type="hidden"></div>
+	
+	
+
+	
+
+	
+
+	
+		<div class="lia-inline-ajax-feedback">
+			<div class="AjaxFeedback" id="feedback_5cfa70b1e48e5c"></div>
+			
+	
+
+	
+
+		</div>
+
+	
+
+	
+
+	
+
+	
+
+
+	
+	<input value="NH5GevsGyJ7XN7gesEXX2ykMvohoP_47jy2kPfCg7Ag." name="lia-action-token" type="hidden">
+	
+	<input value="form_5cfa70b1e48e5c" id="form_UIDform_5cfa70b1e48e5c" name="form_UID" type="hidden">
+	<input value="" id="form_instance_keyform_5cfa70b1e48e5c" name="form_instance_key" type="hidden">
+	
+                
+
+                
+                    
+                        <span class="lia-search-granularity-wrapper">
+                            <select title="Search Granularity" class="lia-search-form-granularity search-granularity loaded" aria-label="Search Granularity" id="searchGranularity_5cfa70b1e48e5c" name="searchGranularity"><option title="All community" value="khhcw49343|community">All community</option><option title="This category" selected="selected" value="managed-tags|category">This category</option><option title="Knowledge base" value="tkb|tkb">Knowledge base</option><option title="Users" value="user|user">Users</option><option title="Managed tags" value="product|product">Managed tags</option><option value="beta_search">AI Search</option></select>
+                        </span>
+                    
+                
+
+                <span class="lia-search-input-wrapper">
+                    <span class="lia-search-input-field">
+                        <span class="lia-button-wrapper lia-button-wrapper-secondary lia-button-wrapper-searchForm-action"><input value="searchForm" name="submitContextX" type="hidden"><input class="lia-button lia-button-secondary lia-button-searchForm-action" value="Search" id="submitContext_5cfa70b1e48e5c" name="submitContext" type="submit"></span>
+
+                        <span class="lia-hidden-aria-visibile" id="autocompleteInstructionsText_5cfa70b1e48e5c" aria-live="polite" aria-atomic="true"></span><input placeholder="Search" aria-label="Search" title="Search" class="lia-form-type-text lia-autocomplete-input search-input lia-search-input-message" value="" id="messageSearchField_5cfa70b1e48e5c_0" name="messageSearchField" type="text" aria-autocomplete="both" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="messageSearchField_5cfa70b1e48e5c_0-listbox" aria-owns="messageSearchField_5cfa70b1e48e5c_0-listbox" autocomplete="off"><div class="lia-autocomplete-container" style="display: none; position: absolute;"><div class="lia-autocomplete-header">Enter a search word</div><div class="lia-autocomplete-content"><ul></ul></div><div class="lia-autocomplete-footer"><a class="lia-link-navigation lia-autocomplete-toggle-off lia-link-ticket-post-action lia-component-search-action-disable-auto-complete" data-lia-action-token="C8zdokD-XBoM8RSUIQfTdeyngiEGGnTDwNSUoTYhUNA." rel="nofollow" id="disableAutoComplete_5cfa70b2034b68" href="/">Turn off suggestions</a></div></div>
+                        <span class="lia-hidden-aria-visibile" id="autocompleteInstructionsText_5cfa70b1e48e5c_0" aria-live="polite" aria-atomic="true"></span><input placeholder="Search" aria-label="Search" title="Search" class="lia-form-type-text lia-autocomplete-input search-input lia-search-input-tkb-article lia-js-hidden" value="" id="messageSearchField_5cfa70b1e48e5c_1" name="messageSearchField_0" type="text" aria-autocomplete="both" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="messageSearchField_5cfa70b1e48e5c_1-listbox" aria-owns="messageSearchField_5cfa70b1e48e5c_1-listbox" autocomplete="off"><div class="lia-autocomplete-container" style="display: none; position: absolute;"><div class="lia-autocomplete-header">Enter a search word</div><div class="lia-autocomplete-content"><ul></ul></div><div class="lia-autocomplete-footer"><a class="lia-link-navigation lia-autocomplete-toggle-off lia-link-ticket-post-action lia-component-search-action-disable-auto-complete" data-lia-action-token="-9yU2O97PRfCWzg4s3ks6nlxqWppaNajj9LtppPOUqk." rel="nofollow" id="disableAutoComplete_5cfa70b2300079" href="/">Turn off suggestions</a></div></div>
+                        
+
+	
+		<span class="lia-hidden-aria-visibile" id="autocompleteInstructionsText_5cfa70b1e48e5c_1" aria-live="polite" aria-atomic="true"></span><input placeholder="Search" ng-non-bindable="" title="Enter a user name or rank" class="lia-form-type-text UserSearchField lia-search-input-user search-input lia-js-hidden lia-autocomplete-input" aria-label="Enter a user name or rank" value="" id="userSearchField_5cfa70b1e48e5c" name="userSearchField" type="text" aria-autocomplete="both" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="userSearchField_5cfa70b1e48e5c-listbox" aria-owns="userSearchField_5cfa70b1e48e5c-listbox" autocomplete="off"><div class="lia-autocomplete-container" style="display: none; position: absolute;"><div class="lia-autocomplete-header">Enter a user name or rank</div><div class="lia-autocomplete-content"><ul></ul></div><div class="lia-autocomplete-footer"><a class="lia-link-navigation lia-autocomplete-toggle-off lia-link-ticket-post-action lia-component-search-action-disable-auto-complete" data-lia-action-token="rEJ7R6U7Ltm5hTdImTTUX6xNtT_YE9fJAtvw_ls1kpo." rel="nofollow" id="disableAutoComplete_5cfa70b23d309c" href="/">Turn off suggestions</a></div></div>
+	
+
+	
+
+
+                        <span class="lia-hidden-aria-visibile" id="autocompleteInstructionsText_5cfa70b1e48e5c_2" aria-live="polite" aria-atomic="true"></span><input placeholder="Search" title="Enter a search word" class="lia-form-type-text NoteSearchField lia-search-input-note search-input lia-js-hidden lia-autocomplete-input" aria-label="Enter a search word" value="" id="noteSearchField_5cfa70b1e48e5c_0" name="noteSearchField" type="text" aria-autocomplete="both" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="noteSearchField_5cfa70b1e48e5c_0-listbox" aria-owns="noteSearchField_5cfa70b1e48e5c_0-listbox" autocomplete="off"><div class="lia-autocomplete-container" style="display: none; position: absolute;"><div class="lia-autocomplete-header">Enter a search word</div><div class="lia-autocomplete-content"><ul></ul></div><div class="lia-autocomplete-footer"><a class="lia-link-navigation lia-autocomplete-toggle-off lia-link-ticket-post-action lia-component-search-action-disable-auto-complete" data-lia-action-token="7C6pYDN30xlMeGMbgoNIX9fc22-sKlPkJ4SY_00tyfc." rel="nofollow" id="disableAutoComplete_5cfa70b24d7cbc" href="/">Turn off suggestions</a></div></div>
+						<span class="lia-hidden-aria-visibile" id="autocompleteInstructionsText_5cfa70b1e48e5c_3" aria-live="polite" aria-atomic="true"></span><input placeholder="Search" title="Enter a search word" class="lia-form-type-text ProductSearchField lia-search-input-product search-input lia-js-hidden lia-autocomplete-input" aria-label="Enter a search word" value="" id="productSearchField_5cfa70b1e48e5c" name="productSearchField" type="text" aria-autocomplete="both" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="productSearchField_5cfa70b1e48e5c-listbox" aria-owns="productSearchField_5cfa70b1e48e5c-listbox" autocomplete="off"><div class="lia-autocomplete-container" style="display: none; position: absolute;"><div class="lia-autocomplete-header">Enter a search word</div><div class="lia-autocomplete-content"><ul></ul></div><div class="lia-autocomplete-footer"><a class="lia-link-navigation lia-autocomplete-toggle-off lia-link-ticket-post-action lia-component-search-action-disable-auto-complete" data-lia-action-token="W0ehfeOKoigEQngIslbkNhd3p4tEJEwaRC3-ZotJylc." rel="nofollow" id="disableAutoComplete_5cfa70b2617d3a" href="/">Turn off suggestions</a></div></div>
+                        <input class="lia-as-search-action-id" name="as-search-action-id" type="hidden">
+                    </span>
+                </span>
+                
+
+                <span class="lia-cancel-search">cancel</span>
+
+                
+            
+</form>
+		
+			<div class="search-autocomplete-toggle-link lia-js-hidden">
+				<span>
+					<a class="lia-link-navigation auto-complete-toggle-on lia-link-ticket-post-action lia-component-search-action-enable-auto-complete" data-lia-action-token="rAl6QoSw3zUhPfeDQaJwC-gPaSxPw-zA1bkpxCBbkz0." rel="nofollow" id="enableAutoComplete_5cfa70b1e48e5c" href="/">Turn on suggestions</a>					
+					<span class="HelpIcon">
+	<a class="lia-link-navigation help-icon lia-tooltip-trigger" role="button" aria-label="Help Icon" id="link_5cfa70b1e48e5c" href="#"><span class="lia-img-icon-help lia-fa-icon lia-fa-help lia-fa" alt="Auto-suggest helps you quickly narrow down your search results by suggesting possible matches as you type." aria-label="Help Icon" id="display_5cfa70b1e48e5c" aria-hidden="true"></span></a>
+</span>
+				</span>
+			</div>
+		
+
+	
+
+	
+
+	
+	
+	
+</div>
+		
+	<div class="spell-check-showing-result">
+		Showing results for&nbsp;<span class="lia-link-navigation show-results-for-link lia-link-disabled" aria-disabled="true" id="showingResult_5cfa70b1e48e5c"></span>
+		
+
+	</div>
+	<div>
+		
+		<span class="spell-check-search-instead">
+			Search instead for&nbsp;<a class="lia-link-navigation search-instead-for-link" rel="nofollow" id="searchInstead_5cfa70b1e48e5c" href="#"></a>
+		</span>
+
+	</div>
+	<div class="spell-check-do-you-mean lia-component-search-widget-spellcheck">
+		Did you mean:&nbsp;<a class="lia-link-navigation do-you-mean-link" rel="nofollow" id="doYouMean_5cfa70b1e48e5c" href="#"></a>
+	</div>
+
+	
+
+	
+
+	
+
+
+	
+</div>
+    </div>
+</div>
+
+		
+	
+		</div>
+	
+	
+</div>
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-header-bottom">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-header-bottom-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single">
+	
+		
+			
+		
+			
+    <div class="lia-menu-navigation-wrapper lia-menu-action lia-page-options lia-component-community-widget-page-options" id="actionMenuDropDown" style="">	
+	<div class="lia-menu-navigation">
+		<div class="dropdown-default-item"><a title="Show option menu" class="lia-js-menu-opener default-menu-option lia-js-mouseover-menu lia-link-navigation" aria-expanded="false" role="button" aria-label="Options" id="dropDownLink" href="#">Options</a>
+			<div class="dropdown-positioning">
+				<div class="dropdown-positioning-static">
+					
+	<ul aria-label="Dropdown menu items" role="list" id="dropdownmenuitems" class="lia-menu-dropdown-items">
+		
+
+	
+	
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			<li role="listitem"><li:subscriptions-category-subscription-editor class="lia-limuirs-comp lia-component-categories-widget-add-category-user-email" data-lia-limuirs-comp="{&quot;mode&quot;:&quot;DEFAULT&quot;,&quot;componentId&quot;:&quot;categories.widget.add-category-user-email&quot;,&quot;path&quot;:&quot;limuirs\u002Fcomponents\u002Fsubscriptions\u002FCategorySubscriptionEditor&quot;,&quot;alias&quot;:&quot;categories.widget.add-category-user-email&quot;,&quot;instance&quot;:0,&quot;fqPath&quot;:&quot;0\u002Flimuirs\u002Fcomponents\u002Fsubscriptions\u002FCategorySubscriptionEditor&quot;}" data-lia-limuirs-hydrated="true"><span class="lia-menu-item lia-link-navigation lia-link-disabled lia-category-subscription-link" role="link" aria-disabled="true">Subscribe</span></li:subscriptions-category-subscription-editor></li>
+		
+	
+	
+
+
+	</ul>
+
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+		
+			<!--style:fee08674fb268e4c-->
+
+
+
+
+
+
+		
+	
+	
+</div>
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-header-feedback">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-feedback">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single">
+	
+		
+			
+	
+
+	
+
+		
+			
+        <li:common-feedback class="lia-limuirs-comp lia-component-common-widget-feedback-react lia-component-common-widget-page-feedback lia-js-hidden" data-lia-limuirs-comp="{&quot;mode&quot;:&quot;DEFAULT&quot;,&quot;componentId&quot;:&quot;common.widget.feedback-react&quot;,&quot;path&quot;:&quot;limuirs\u002Fcomponents\u002Fcommon\u002FFeedback&quot;,&quot;alias&quot;:&quot;common.widget.feedback-react&quot;,&quot;instance&quot;:0,&quot;fqPath&quot;:&quot;0\u002Flimuirs\u002Fcomponents\u002Fcommon\u002FFeedback&quot;}" data-lia-limuirs-hydrated="true"><noscript></noscript></li:common-feedback>
+        
+	
+
+	
+
+    
+		
+	
+	
+</div>
+		</div>
+	</div>
+</div>
+		
+	
+	
+</div>
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-main-top">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-main-top-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single lia-mark-empty">
+	
+		
+			
+		
+	
+	
+</div>
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-main">
+		<div class="lia-quilt-column lia-quilt-column-16 lia-quilt-column-left lia-quilt-column-main-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-left">
+	
+		
+			<div class="lia-panel lia-panel-standard custom-featured-content ">
+  <div class="lia-decoration-border">
+    <div class="lia-decoration-border-top"><div> </div></div>
+    <div class="lia-decoration-border-content">
+      <div>
+        <div class="lia-panel-content-wrapper">
+          <div class="lia-panel-content">
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr>
+<td valign="top" width="33%">
+<a href="/">SAP .NET Connector (NCo)</a><br>
+<a href="/">SAP 3D Visual Enterprise</a><br>
+<a href="/">SAP 3D Visual Enterprise applications SDK</a><br>
+<a href="/">SAP 3D Visual Enterprise Generator, OEM edition</a><br>
+ 
+</td></tr>     
+</tbody></table>
+</div>
+</article>
+ 
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">          
+<tbody><tr><td colspan="3"><strong>A</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">ABAP Cloud</a><br>
+<a href="/">ABAP Connectivity</a><br>
+<a href="/">ABAP Development</a><br>
+<a href="/">ABAP Extensibility</a><br>
+<a href="/">ABAP RESTful Application Programming Model</a><br>
+<a href="/">ABAP Testing and Analysis</a><br>
+<a href="/">Advanced Success Plan </a><br>
+<a href="/">Advanced Workflow</a><br>
+<a href="/">SAP Access Control</a><br>
+<a href="/">SAP Access Control for SAP S/4HANA</a><br>
+<a href="/">SAP Access Violation Management by Pathlock</a><br>
+<a href="/">Accessibility</a><br>
+<a href="/"> Accounting and Financial Close</a><br>
+<a href="/">SAP Activate</a><br>
+<a href="/">SAP Adaptive Server Enterprise</a><br>
+<a href="/">SAP Add-On Assembly Kit</a><br>
+<a href="/">SAP address directory</a><br>
+<a href="/">SAP Advanced Financial Closing</a><br>
+<a href="/">SAP Advanced Planning and Optimization</a><br>
+<a href="/">SAP Advanced SQL Migration</a><br>
+<a href="/">SAP Advanced Track and Trace for Pharmaceuticals</a><br>
+<a href="/">SAP Advantage Database Server</a><br>
+<a href="/">Aerospace and Defense</a><br>
+<a href="/">SAP Afaria</a><br>
+<a href="/">SAP AI Agent Hub</a><br>
+<a href="/">Agentic AI</a><br>
+<a href="/">SAP Agent Connection</a><br>
+<a href="/">SAP Agent Performance Management</a><br>
+<a href="/">Agentry</a><br>
+<a href="/">SAP Agile Data Preparation</a><br>
+<a href="/">SAP AI Core</a><br>
+<a href="/"> AI Foundation</a><br>
+<a href="/">SAP AI Launchpad</a><br>
+<a href="/">SAP AI Services</a><br>
+<a href="/">SAP Alert Notification service for SAP BTP</a><br>
+<a href="/">SAP Analysis for Microsoft Office</a><br>
+<a href="/">SAP Analytics Cloud</a><br>
+<a href="/">SAP Analytics Cloud for planning</a><br>
+<a href="/">SAP Analytics Cloud, add-in for Microsoft Office</a><br>
+<a href="/">SAP Analytics Cloud, analytics designer</a><br>
+<a href="/">SAP Analytics Cloud, augmented analytics</a><br>
+<a href="/">SAP Analytics Cloud, connectivity</a><br>
+<a href="/">SAP Analytics Cloud, data modeling</a><br>
+<a href="/">SAP Analytics Cloud, hybrid analytics</a><br>
+<a href="/">SAP Analytics Hub</a><br>
+<a href="/">Android</a><br>
+<a href="/">API</a><br>
+<a href="/">API Management</a><br>
+<a href="/">APP PLATFORM Business Partner</a><br>
+<a href="/">SAP Apparel and Footwear</a><br>
+<a href="/">Application function library SDK for SAP HANA</a><br>
+<a href="/">SAP Application Interface Framework</a><br>
+<a href="/">SAP Archiving and Document Access by OpenText</a><br>
+<a href="/">SAP Archiving and Document Access by OpenText for SAP S/4HANA</a><br>
+<a href="/">SAP Archiving and Document Access by OpenText, cloud edition</a><br>
+<a href="/">SAP Ariba Buying and Invoicing</a><br>
+<a href="/">SAP Ariba Catalog</a><br>
+<a href="/">SAP Ariba Category Management</a><br>
+<a href="/">SAP Ariba Invoicing</a><br>
+<a href="/">SAP Ariba Central Procurement</a><br>
+<a href="/">SAP Integration Suite, managed gateway</a><br>
+<a href="/">SAP Ariba Contracts</a><br>
+<a href="/">SAP Ariba Discount Management</a><br>
+<a href="/">SAP Ariba Extensibility</a><br>
+<a href="/"> SAP Ariba Intake Management </a><br>
+<a href="/">SAP Ariba Invoice Management</a><br>
+<a href="/">SAP Ariba Live</a><br>
+<a href="/">SAP Ariba solution integration for SAP Business Suite</a><br>
+<a href="/">SAP Ariba Procurement</a><br>
+<a href="/">SAP Ariba Procurement, cloud edition</a><br>
+<a href="/">SAP Ariba Procurement, supplemental site add-on</a><br>
+<a href="/">SAP Ariba Sourcing and Procurement for Public Sector in SAP S/4HANA Cloud Private Edition</a><br>
+<a href="/">SAP Ariba Shopping</a><br>
+<a href="/">SAP Ariba Snap</a><br>
+<a href="/">SAP Ariba Sourcing</a><br>
+<a href="/">SAP Ariba Sourcing, cloud edition</a><br>
+<a href="/">SAP Ariba Spend Analysis</a><br>
+<a href="/">SAP Ariba Strategic Sourcing Suite</a><br>
+<a href="/">SAP Ariba Supplier Lifecycle and Performance</a><br>
+<a href="/">SAP Ariba Supplier Risk</a><br>
+<a href="/t5/artificial-intelligence-and-machine-learning/gh-p/ai">Artificial Intelligence</a><br>
+<a href="/">SAP ASE - BW Enablement</a><br>
+<a href="/">SAP ASE - ERP Enablement</a><br>
+<a href="/">SAP ASE - HADR Enablement</a><br>
+<a href="/">SAP Asset Information Workbench by Prometheus</a><br>
+<a href="/">SAP Asset Performance Management</a><br>
+<a href="/">SAP Asset Strategy and Performance Management</a><br>
+<a href="/">SAP assurance and compliance software</a><br>
+<a href="/">SAP assurance and compliance software for SAP S/4HANA</a><br>
+<a href="/">SAP Audit Management</a><br>
+<a href="/">SAP Authenticator</a><br>
+<a href="/">SAP Auto-ID Infrastructure</a><br>
+<a href="/">SAP Automation Pilot</a><br>
+<a href="/">Automotive</a><br>
+</td></tr>
+</tbody></table>
+</div>
+</article>
+ 
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>B</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Bank Communication Management</a><br>
+<a href="/">Banking</a><br>
+<a href="/">Banking services from SAP</a><br>
+<a href="/">Bank Statement Processing</a><br>
+<a href="/">Basis Technology</a><br>
+<a href="/">SAP Batch Release Hub for Life Sciences</a><br>
+<a href="/">Big Data</a><br>
+<a href="/">SAP Big Data Services</a><br>
+<a href="/">SAP Big Data Services tools</a><br>
+<a href="/">SAP Billing and Revenue Innovation Management</a><br>
+<a href="/">SAP Billing and Revenue Innovation Management, subscription order management</a><br>
+<a href="/">Blockchain</a><br>
+<a href="/">SAP BTP SDK for Android</a><br>
+<a href="/">SAP BTP SDK for iOS</a><br>
+<a href="/">SAP BTP SDK for service development for Java</a><br>
+<a href="/">SAP BTP Security</a><br>
+<a href="/">SAP Business AI Platform, ABAP environment</a><br>
+<a href="/">SAP BTP, Cloud Foundry runtime and environment</a><br>
+<a href="/">SAP BTP, Kyma runtime</a><br>
+<a href="/">SAP BTP, serverless runtime</a><br>
+<a href="/">SAP Budgeting and Planning for Public Sector</a><br>
+<a href="/">SAP Build</a><br>
+<a href="/">SAP Build Apps</a><br>
+<a href="/">SAP Build Code</a><br>
+<a href="/">SAP Build Process Automation</a><br>
+<a href="/">SAP Build Work Zone, advanced edition</a><br>
+<a href="/">SAP Build Work Zone, standard edition</a><br>
+<a href="/">SAP Business Accelerator Hub</a><br>
+<a href="/">SAP Business AI</a><br>
+<a href="/">SAP Business Application Studio</a><br>
+<a href="/">SAP Business ByDesign</a><br>
+<a href="/">SAP Business Connector</a><br>
+<a href="/">SAP Business Data Cloud</a><br>
+<a href="/">Business Entity Recognition</a><br>
+<a href="/">SAP Business Integrity Screening</a><br>
+<a href="/">SAP Business Journeys</a><br>
+<a href="/">SAP Business Network Asset Collaboration</a><br>
+<a href="/">SAP Business Network for Asset Management</a><br>
+<a href="/">SAP Business Network Freight Collaboration
+</a><br>
+<a href="/">SAP Business Network Global Track and Trace</a><br>
+<a href="/">SAP Business Network for Logistics</a><br>
+<a href="/">SAP Business Network for Procurement and SAP Business Network for Supply Chain</a><br>
+<a href="/">SAP Business Network, intelligent insights add-on</a><br>
+<a href="/">SAP Business Network Planning Collaboration</a><br>
+<a href="/">SAP Business Network for Suppliers</a><br>
+<a href="/">SAP Business Network Supplier for Android</a><br>
+<a href="/">SAP Business Network Supplier for iOS</a><br>
+<a href="/">SAP Business Network Supply Chain Collaboration</a><br>
+<a href="/">SAP Business One</a><br>
+<a href="/">SAP Business One Cloud</a><br>
+<a href="/">SAP Business One Extensibility</a><br>
+<a href="/">SAP Business One, version for SAP HANA</a><br>
+<a href="/">SAP Business Planning and Consolidation, version for SAP BW/4HANA</a><br>
+<a href="/">SAP Business Planning and Consolidation, version for SAP NetWeaver</a><br>
+<a href="/">SAP Business Planning and Consolidation, version for the Microsoft platform</a><br>
+<a href="/">SAP Business Process Automation by Redwood</a><br>
+<a href="/">SAP Business Process Management</a><br>
+<a href="/">business process transformation</a><br>
+<a href="/">SAP Business Rules Management</a><br>
+<a href="/">SAP Business Technology Platform</a><br>
+<a href="/">SAP BTP cockpit</a><br>
+<a href="/">SAP Business Technology Platform for Procurement</a><br>
+<a href="/">SAP Business Transformation Center</a><br>
+<a href="/">SAP Business Warehouse Accelerator</a><br>
+<a href="/">SAP Business Workflow</a><br>
+<a href="/">SAP BusinessObjects - Authentication</a><br>
+<a href="/">SAP BusinessObjects - BI Platform - SDK</a><br>
+<a href="/">SAP BusinessObjects - Core Platform and Performance</a><br>
+<a href="/">SAP BusinessObjects - OLAP</a><br>
+<a href="/">SAP BusinessObjects - Platform Administration</a><br>
+<a href="/">SAP BusinessObjects - Platform Infrastructure</a><br>
+<a href="/">SAP BusinessObjects - Semantic Layer</a><br>
+<a href="/">SAP BusinessObjects - Semantic Layer - SDK</a><br>
+<a href="/">SAP BusinessObjects - Web Intelligence - SDK</a><br>
+<a href="/">SAP BusinessObjects - Web Intelligence (WebI)</a><br>
+<a href="/">SAP BusinessObjects BI support tool</a><br>
+<a href="/">SAP BusinessObjects Business Intelligence platform</a><br>
+<a href="/">SAP BusinessObjects BW Universe Builder</a><br>
+<a href="/">SAP BusinessObjects Dashboards</a><br>
+<a href="/">SAP BusinessObjects Design Studio</a><br>
+<a href="/">SAP BusinessObjects Explorer</a><br>
+<a href="/">SAP BusinessObjects Financial Consolidation</a><br>
+<a href="/">SAP BusinessObjects geocoding</a><br>
+<a href="/">SAP BusinessObjects Mobile</a><br>
+<a href="/">BW (SAP Business Warehouse)</a><br>
+<a href="/">BW Analytic Engine (OLAP)</a><br>
+<a href="/">BW Business Explorer (SAP BEx)</a><br>
+<a href="/">BW Content and Extractors</a><br>
+<a href="/">BW Data Modeling (WHM)</a><br>
+<a href="/">BW Data Staging (WHM)</a><br>
+<a href="/">BW Operational Data Provisioning (ODP)</a><br>
+<a href="/">BW Planning</a><br>
+<a href="/">BW SAP BEx Analyzer</a><br>
+<a href="/">BW SAP BEx Web</a><br>
+<a href="/">BW SAP HANA Data Warehousing</a><br>
+<a href="/">BW SAP HANA Modeling Tools (Eclipse)</a><br>
+<a href="/">SAP BW/4HANA</a><br>
+</td></tr>
+</tbody></table>
+</div>
+</article>
+ 
+<!-- start c -->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>C</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP C/4HANA cockpit</a><br>
+<a href="/">C4C Analytics</a><br>
+<a href="/">C4C Extensibility</a><br>
+<a href="/">C4C Sales</a><br>
+<a href="/">C4C Service</a><br>
+<a href="/">Careers</a><br>
+<a href="/">SAP Cash Application</a><br>
+<a href="/">SAP Cell and Gene Therapy Orchestration</a><br>
+<a href="/">SAP Central Business Configuration</a><br>
+<a href="/">SAP Central Process Scheduling by Redwood</a><br>
+<a href="/">Certification</a><br>
+<a href="/">Chemicals</a><br>
+<a href="/">SAP Claims Management</a><br>
+<a href="/">Cloud</a><br>
+<a href="/">SAP Cloud ALM</a><br>
+<a href="/">SAP Cloud Appliance Library</a><br>
+<a href="/">SAP Cloud Application Event Hub</a><br>
+<a href="/">SAP Cloud Application Programming Model</a><br>
+<a href="/">SAP Cloud Applications Studio</a><br>
+<a href="/">Cloud Connector</a><br>
+<a href="/">SAP Cloud for Customer add-ins</a><br>
+<a href="/">SAP Cloud for Customer core applications</a><br>
+<a href="/">SAP Cloud for Customer integration with SAP CRM</a><br>
+<a href="/">SAP Cloud for Customer integration with SAP ERP</a><br>
+<a href="/">SAP Cloud for Customer integration with SAP Marketing</a><br>
+<a href="/">SAP Cloud for Customer integration with SAP S/4HANA</a><br>
+<a href="/">SAP Cloud for Customer, server-side integration</a><br>
+<a href="/">SAP Cloud for Real Estate, location management edition</a><br>
+<a href="/">SAP Cloud Identity Access Governance</a><br>
+<a href="/">SAP Cloud Identity Services</a><br>
+<a href="/">Cloud Integration</a><br>
+<a href="/">SAP Cloud Integration for data services</a><br>
+<a href="/">Cloud Operations</a><br>
+<a href="/">SAP Cloud Platform, industry edition, client libraries</a><br>
+<a href="/">SAP Cloud Portal service</a><br>
+<a href="/">SAP Cloud Logging service</a><br>
+<a href="/">SAP Cloud SDK</a><br>
+<a href="/">SAP Cloud Transport Management</a><br>
+<a href="/">SAP Code Vulnerability Analyzer</a><br>
+<a href="/">SAP CodeJam</a><br>
+<a href="/">Co-Innovation Lab</a><br>
+<a href="/">SAP Collections and Disbursements for Insurance</a><br>
+<a href="/">SAP Commerce</a><br>
+<a href="/">SAP Commerce Cloud</a><br>
+<a href="/">SAP Commercial Project Management</a><br>
+<a href="/">SAP Commercial Project Management for SAP S/4HANA</a><br>
+<a href="/">SAP Community</a><br>
+<a href="/">SAP Composition Environment</a><br>
+<a href="/">SAP Concur</a><br>
+<a href="/">SAP Connected Health platform</a><br>
+<a href="/">SAP Connectivity service</a><br>
+<a href="/">Connector for SAP Multi-Bank Connectivity</a><br>
+<a href="/">Consumer Products</a><br>
+<a href="/">SAP Contact Center</a><br>
+<a href="/">SAP Content Agent service</a><br>
+<a href="/">SAP Continuous Integration and Delivery</a><br>
+<a href="/">SAP Contract Accounts Receivable and Payable</a><br>
+<a href="/">SAP Convergent Charging</a><br>
+<a href="/">SAP Convergent Invoicing</a><br>
+<a href="/">SAP Convergent Mediation by DigitalRoute</a><br>
+<a href="/">SAP Conversational AI</a><br>
+<a href="/">SAP CoPilot</a><br>
+<a href="/">Corporate Social Responsibility</a><br>
+<a href="/">SAP CPQ</a><br>
+<a href="/">SAP CPQ, intelligent add-on</a><br>
+<a href="/">SAP cProject Suite</a><br>
+<a href="/">SAP Credential Store</a><br>
+<a href="/">CRM Analytics</a><br>
+<a href="/">CRM Billing</a><br>
+<a href="/">CRM Interaction Center</a><br>
+<a href="/">CRM Marketing</a><br>
+<a href="/">CRM Master Data</a><br>
+<a href="/">CRM Middleware</a><br>
+<a href="/">CRM Mobile Sales and Service</a><br>
+<a href="/">SAP CRM on-demand solution</a><br>
+<a href="/">CRM Pricing and Configuration</a><br>
+<a href="/">CRM Sales</a><br>
+<a href="/">SAP CRM Sales integration with SAP CRM</a><br>
+<a href="/">SAP CRM Sales integration with SAP ERP</a><br>
+<a href="/">CRM Service</a><br>
+<a href="/">SAP CRM Service Manager</a><br>
+<a href="/">CRM Web Channel</a><br>
+<a href="/">CRM WebClient UI</a><br>
+<a href="/">SAP CRM, GWI client plug-in</a><br>
+<a href="/">SAP Crystal Reports</a><br>
+<a href="/">SAP Crystal Reports - SDK</a><br>
+<a href="/">SAP Crystal Reports viewer</a><br>
+<a href="/">SAP Crystal Reports, version for Eclipse</a><br>
+<a href="/">SAP Crystal Reports, version for Visual Studio</a><br>
+<a href="/">SAP Crystal Server</a><br>
+<a href="/">SAP Customer Activity Repository</a><br>
+<a href="/">SAP Customer Checkout</a><br>
+<a href="/">SAP Customer Data Cloud</a><br>
+<a href="/">SAP Customer Data Platform</a><br>
+<a href="/">Customer Experience</a><br>
+<a href="/">SAP Customer Identity</a><br>
+<a href="/">Customer Influence</a><br>
+<a href="/">Customer Involvement</a><br>
+<a href="/">SAP Customer Loyalty</a><br>
+<a href="/">SAP Customer Loyalty Management</a><br>
+<a href="/">Customer Onboarding Services</a><br>
+<a href="/">SAP Customer Relationship Management</a><br>
+ 
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end c -->
+ 
+<!-- start d -->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>D</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/t5/data-and-analytics/gh-p/data-analytics">Data and Analytics</a><br>
+<a href="/">Data Attribute Recommendation</a><br>
+<a href="/">SAP Databricks</a><br>
+<a href="/">Data Management</a><br>
+<a href="/">SAP Data Custodian</a><br>
+<a href="/">SAP Data Federator</a><br>
+<a href="/">SAP Data Insight</a><br>
+<a href="/">SAP Data Integrator</a><br>
+<a href="/">SAP Data Intelligence</a><br>
+<a href="/">SAP Data Migration Acceleration by Palantir</a><br>
+<a href="/">SAP Data Migration by Syniti</a><br>
+<a href="/">SAP Data Migration Acceleration by Palantir, ABAP component</a><br>
+<a href="/">SAP Data Privacy Integration</a><br>
+<a href="/">SAP Data Quality Management</a><br>
+<a href="/">SAP Data Quality Management for SAP NetWeaver MDM</a><br>
+<a href="/">SAP Data Services</a><br>
+<a href="/">SAP Data Visualization</a><br>
+<a href="/">SAP Datasphere</a><br>
+<a href="/">SAP Dealer Business Management</a><br>
+<a href="/">SAP Decision Service Management</a><br>
+<a href="/">Defense and Security</a><br>
+<a href="/">SAP Demand Management</a><br>
+<a href="/">SAP Demand Signal Management</a><br>
+<a href="/">Design Thinking</a><br>
+<a href="/">Desktop Connection for SAP CRM</a><br>
+<a href="/">development tools for SAP BTP, Neo environment</a><br>
+<a href="/">DevOps</a><br>
+<a href="/">SAP Digital Content Processing by OpenText</a><br>
+<a href="/">SAP Digital Content Processing by OpenText for SAP S/4HANA</a><br>
+<a href="/">SAP Digital Currency Hub</a><br>
+<a href="/">SAP Digital Manufacturing</a><br>
+<a href="/">SAP Digital Manufacturing Insights</a><br>
+<a href="/">SAP digital supplier network membership</a><br>
+<a href="/">SAP digital payments add-on</a><br>
+<a href="/">SAP digital supplier network membership for Supply Chain</a><br>
+<a href="/">Digital Technologies</a><br>
+<a href="/">Digital Transformation</a><br>
+<a href="/">SAP Digital Vehicle Operations</a><br>
+<a href="/">SAP Digital Vehicle Suite</a><br>
+<a href="/">SAP Direct Store Delivery</a><br>
+<a href="/">SAP Disclosure Management</a><br>
+<a href="/">Diversity and Inclusion</a><br>
+<a href="/">SAP Document Access by OpenText</a><br>
+<a href="/">SAP Document and Reporting Compliance</a><br>
+<a href="/">SAP Document Builder</a><br>
+<a href="/">SAP Document Center</a><br>
+<a href="/">SAP Document AI</a><br>
+<a href="/">SAP Document Management service</a><br>
+<a href="/">SAP Document Presentment by OpenText</a><br>
+<a href="/">SAP Document Presentment by OpenText for SAP S/4HANA</a><br>
+<a href="/">SAP Document Presentment by OpenText for SAP S/4HANA, add-on for business correspondence</a><br>
+<a href="/">Duet Enterprise</a><br>
+<a href="/">SAP Dynamic Authorization Management by NextLabs, advanced edition</a><br>
+<a href="/">SAP Dynamic Forms</a><br>
+<a href="/">SAP Dynamic Pricing by GK</a><br>
+<a href="/">SAP Dynamic Pricing by GK, cloud edition</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end d -->
+ 
+<!-- start e-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>E</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP EAM Work Order</a><br>
+<a href="/">SAP EarlyWatch Alert</a><br>
+<a href="/">Earth Observation Analysis</a><br>
+<a href="/">SAP Easy Document Management</a><br>
+<a href="/">SAP Edge Services</a><br>
+<a href="/">SAP EHS Safety Issue</a><br>
+<a href="/">Electronic Signature</a><br>
+<a href="/">SAP Electronic Invoicing for Brazil (SAP Nota Fiscal Eletronica)</a><br>
+<a href="/">SAP Electronic Invoicing for Brazil (SAP Nota Fiscal Eletronica) for SAP S/4HANA</a><br>
+<a href="/">SAP Emarsys API</a><br>
+<a href="/">SAP Emarsys Commerce Cloud Integration</a><br>
+<a href="/">SAP Emarsys</a><br>
+<a href="/">SAP Emarsys Deliverability</a><br>
+<a href="/">SAP Emarsys Loyalty</a><br>
+<a href="/">SAP Emarsys Scripting Language</a><br>
+<a href="/">SAP Emarsys Tactics</a><br>
+<a href="/">SAP Emarsys web personalization</a><br>
+<a href="/">Emotional Intelligence</a><br>
+<a href="/">Employee Experience Management</a><br>
+<a href="/">SAP Enable Now</a><br>
+<a href="/">SAP Enable Now, author option</a><br>
+<a href="/">SAP Enable Now, cloud edition</a><br>
+<a href="/">SAP Engagement Cloud</a><br>    
+<a href="/">SAP Engineering Control Center</a><br>
+<a href="/">SAP Engineering Control Center for SAP S/4HANA</a><br>
+<a href="/">Engineering, Construction, and Operations</a><br>
+<a href="/">SAP Enhanced Maintenance and Service Planning</a><br>
+<a href="/">SAP enhancement package for SAP CRM</a><br>
+<a href="/">SAP enhancement package for SAP ERP</a><br>
+<a href="/">SAP enhancement package for SAP ERP, version for SAP HANA</a><br>
+<a href="/">SAP enhancement package for SAP Supplier Relationship Management</a><br>
+<a href="/">SAP enhancement package for SAP Supply Chain Management</a><br>
+<a href="/">SAP Enterprise Architecture Designer</a><br>
+<a href="/">SAP Enterprise Architecture Designer, cloud edition</a><br>
+<a href="/"> Enterprise Architecture - RISE </a><br>
+<a href="/">SAP Enterprise Contract Assembly</a><br>
+<a href="/">SAP Enterprise Inventory and Service-Level Optimization</a><br>
+<a href="/">SAP Enterprise Learning</a><br>
+<a href="/">SAP Enterprise Portal</a><br>
+<a href="/">SAP Enterprise Portal, enterprise workspaces</a><br>
+<a href="/">SAP Enterprise Product Engineering</a><br>
+<a href="/">SAP Enterprise Project Connection</a><br>
+<a href="/">Enterprise Services Repository for SAP NetWeaver Composition Environment</a><br>
+<a href="/"> SAP Enterprise Service Management </a><br>
+<a href="/">SAP Enterprise Store</a><br>
+<a href="/">SAP Enterprise Support
+</a><br>
+<a href="/">SAP Enterprise Support, cloud editions
+</a><br>
+<a href="/">SAP Enterprise Threat Detection</a><br>
+<a href="/">SAP Entitlement Management</a><br>
+<a href="/">SAP Environment, Health, and Safety Management</a><br>
+<a href="/">EPM Add-In for Excel</a><br>
+<a href="/">SAP EPM Unwired</a><br>
+<a href="/">SAP E-Recruiting</a><br>
+<a href="/">SAP ERP</a><br>
+<a href="/">SAP ERP add-on for financial accounting and operations</a><br>
+<a href="/">SAP ERP add-on for retail</a><br>
+<a href="/">SAP ERP Central Component</a><br>
+<a href="/">SAP ERP for Business All-in-One, manufacturing edition</a><br>
+<a href="/">SAP ERP integration with SAP Concur solutions</a><br>
+<a href="/">SAP ERP Order Status</a><br>
+<a href="/">SAP ERP, add-on for embedded production planning and detailed scheduling</a><br>
+<a href="/">SAP ERP, add-on for mobile integration</a><br>
+<a href="/">SAP ERP, add-on for SAP PLM</a><br>
+<a href="/">SAP ERP, enterprise services bundle</a><br>
+<a href="/">SAP ERP, supply chain integration add-on for SAP Integrated Business Planning</a><br>
+<a href="/">Event-driven architecture</a><br>
+<a href="/">SAP Event Management</a><br>
+<a href="/">SAP Event Mesh</a><br>
+<a href="/">SAP Event Stream Processor</a><br>
+<a href="/">EWM - Basic Functions</a><br>
+<a href="/">EWM - Basis</a><br>
+<a href="/">EWM - Delivery Processing</a><br>
+<a href="/">EWM - Goods Movement</a><br>
+<a href="/">EWM - Interfaces</a><br>
+<a href="/">EWM - Master Data</a><br>
+<a href="/">EWM - Quality Management</a><br>
+<a href="/">EWM - Radio Frequency</a><br>
+<a href="/">EWM - Shipping and Receiving</a><br>
+<a href="/">EWM - Warehouse Order Processing</a><br>
+<a href="/">SAP Exchange Infrastructure</a><br>
+<a href="/">SAP Extended Diagnostics by CA</a><br>
+<a href="/">SAP Extended Diagnostics by CA Wily</a><br>
+<a href="/">SAP Extended ECM by OpenText, cloud add-on for capital projects and operations</a><br>
+<a href="/">SAP Extended Enterprise Content Management by OpenText</a><br>
+<a href="/">SAP Extended Enterprise Content Management by OpenText for SAP S/4HANA</a><br>
+<a href="/">SAP Extended Enterprise Content Management by OpenText, add-on for Microsoft Office 365</a><br>
+<a href="/">SAP Extended Enterprise Content Management by OpenText, cloud edition</a><br>
+<a href="/">Extended Planning and Analysis</a><br>
+<a href="/">SAP Extended Warehouse Management</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end e-->
+ 
+<!-- start letter F-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>F</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Fashion Management</a><br>
+<a href="/">field masking for SAP GUI</a><br>
+<a href="/">field masking for SAPUI5 and SAP Fiori</a><br>
+<a href="/">field masking for Web Client UI</a><br>
+<a href="/">field masking for Web Dynpro for ABAP</a><br>
+<a href="/">SAP Field Service</a><br>
+<a href="/">SAP Field Service Management</a><br>
+<a href="/">SAP Field Service Management for Windows Mobile</a><br>
+<a href="/">SAP Field Service Management mobile app</a><br>
+<a href="/">SAP Field Service Management, connector for SAP Business One</a><br>
+<a href="/">SAP Field Service Management, connector for SAP ERP</a><br>
+<a href="/">SAP Fieldglass Services Procurement</a><br>
+<a href="/">SAP Fieldglass Contingent Workforce Management</a><br>
+<a href="/">SAP Fieldglass Vendor Management System</a><br>
+<a href="/">SAP File Lifecycle Management, localization for India</a><br>
+<a href="/">FIN (Finance)</a><br>
+<a href="/">FIN Accounts Receivable and Payable</a><br>
+<a href="/">FIN Asset Accounting</a><br>
+<a href="/">FIN Cash Management</a><br>
+<a href="/">FIN Controlling</a><br>
+<a href="/">FIN Cost Object Controlling</a><br>
+<a href="/">FIN General Ledger</a><br>
+<a href="/">FIN Globalization Services</a><br>
+<a href="/">FIN Material Ledger</a><br>
+<a href="/">FIN Posting and Taxes</a><br>
+<a href="/">FIN Product Cost Planning</a><br>
+<a href="/">FIN Profitability Analysis</a><br>
+<a href="/">FIN Real Estate</a><br>
+<a href="/">FIN Travel Management</a><br>
+<a href="/">FIN Treasury</a><br>
+<a href="/">SAP Financial Closing cockpit</a><br>
+<a href="/">SAP Financial Information Management</a><br>
+<a href="/">SAP Financial Services Data Management</a><br>
+<a href="/">SAP Financial Supply Chain Management</a><br>
+<a href="/">SAP Fiori</a><br>
+<a href="/">SAP Fiori Client</a><br>
+<a href="/">SAP Fiori Cloud</a><br>
+<a href="/">SAP Fiori Elements</a><br>
+<a href="/">SAP Fiori for SAP CRM</a><br>
+<a href="/">SAP Fiori for SAP ERP</a><br>
+<a href="/">SAP Fiori for SAP ERP HCM</a><br>
+<a href="/">SAP Fiori for request approvals</a><br>
+<a href="/">SAP Fiori for SAP S/4HANA</a><br>
+<a href="/">SAP Fiori for SAP Student Lifecycle Management, admissions portal</a><br>
+<a href="/">SAP Fiori front-end server</a><br>
+<a href="/">SAP Fiori Launchpad</a><br>
+<a href="/">SAP Fiori Makers</a><br>
+<a href="/">SAP Fiori tools</a><br>
+<a href="/">SAP Flexible Solution Billing</a><br>
+<a href="/">Focused Build for SAP Solution Manager</a><br>
+<a href="/">Focused Insights for SAP Solution Manager</a><br>
+<a href="/">SAP Focused Run</a><br>
+<a href="/">Foundational Success Plan </a><br>
+<a href="/">SAP Folders Management</a><br>
+<a href="/">SAP for Me</a><br>
+<a href="/">SAP Forecasting and Replenishment</a><br>
+<a href="/">SAP Forms service by Adobe</a><br>
+<a href="/">SAP Fortify by Micro Focus</a><br>
+<a href="/">SAP Funding Management</a><br>
+<a href="/">Future of Work</a><br>
+<a href="/">FUZZY! DataCare Tools</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter F -->
+ 
+ 
+<!-- start letter G-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>G</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Gateway</a><br>
+<a href="/">SAP General Ledger Migration</a><br>
+<a href="/">SAP Geographical Enablement Framework</a><br>
+<a href="/">SAP Global Batch Traceability</a><br>
+<a href="/">Global Trade Management</a><br>
+<a href="/">SAP Global Trade Services</a><br>
+<a href="/">Goods and Services Tax (GST India)</a><br>
+<a href="/">Governance, Risk, Compliance (GRC), and Cybersecurity</a><br>
+<a href="/">SAP Graph</a><br>
+<a href="/">SAP GRC Access Approver</a><br>
+<a href="/">SAP GRC Access Enforcer for SAP NetWeaver</a><br>
+<a href="/">SAP GRC Compliance Calibrator for SAP NetWeaver</a><br>
+<a href="/">SAP GRC Firefighter for SAP NetWeaver</a><br>
+<a href="/">SAP GRC Role Expert for SAP NetWeaver</a><br>
+<a href="/">SAP Green Ledger</a><br>
+<a href="/">SAP Green Token</a><br>
+<a href="/">SAP Group Reporting Data Collection</a><br>
+<a href="/">SAP Guided Buying for SAP S/4HANA</a><br>
+<a href="/">GxP</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter G -->
+ 
+<!-- start letter H-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>H</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP HANA</a><br>
+<a href="/">SAP HANA accelerator for SAP ASE</a><br>
+<a href="/">SAP HANA Cloud</a><br>
+<a href="/">SAP HANA Cloud, data lake</a><br>
+<a href="/">SAP HANA Cloud, SAP Adaptive Server Enterprise</a><br>
+<a href="/">SAP HANA Cloud, SAP Adaptive Server Enterprise replication</a><br>
+<a href="/">SAP HANA Cloud, SAP HANA database</a><br>
+<a href="/">SAP HANA dynamic tiering</a><br>
+<a href="/">SAP HANA Enterprise Cloud</a><br>
+<a href="/">SAP HANA Graph</a><br>
+<a href="/">SAP HANA Info Access</a><br>
+<a href="/">SAP HANA Live</a><br>
+<a href="/">SAP HANA multi-model processing</a><br>
+<a href="/">SAP HANA rules framework</a><br>
+<a href="/">SAP HANA service for SAP BTP</a><br>
+<a href="/">SAP HANA smart data integration</a><br>
+<a href="/">SAP HANA Spatial</a><br>
+<a href="/">SAP HANA streaming analytics</a><br>
+<a href="/">SAP HANA studio</a><br>
+<a href="/">SAP HANA, express edition</a><br>
+<a href="/">SAP HANA, platform edition</a><br>
+<a href="/">HCM (Human Capital Management)</a><br>
+<a href="/">HCM Employee Self-Service</a><br>
+<a href="/">HCM Fund/Position Management</a><br>
+<a href="/">HCM Manager Self-Service</a><br>
+<a href="/">HCM Payroll</a><br>
+<a href="/">HCM Payroll Argentina</a><br>
+<a href="/">HCM Payroll Brazil</a><br>
+<a href="/">HCM Payroll Canada</a><br>
+<a href="/">HCM Payroll Chile</a><br>
+<a href="/">HCM Payroll Colombia</a><br>
+<a href="/">HCM Payroll India</a><br>
+<a href="/">HCM Payroll Mexico</a><br>
+<a href="/">HCM Payroll Spain</a><br>
+<a href="/">HCM Payroll USA</a><br>
+<a href="/">HCM Pension Funds</a><br>
+<a href="/">HCM Personnel Administration</a><br>
+<a href="/">HCM Personnel Cost Planning</a><br>
+<a href="/">HCM Personnel Development</a><br>
+<a href="/">HCM Processes and Forms</a><br>
+<a href="/">HCM Talent Management</a><br>
+<a href="/">HCM Time Management</a><br>
+<a href="/">SAP Health</a><br>
+<a href="/">Healthcare</a><br>
+<a href="/">SAP Help Portal</a><br>
+<a href="/">High Tech</a><br>
+<a href="/">Education and Research</a><br>
+<a href="/">HP-UX</a><br>
+<a href="/">SAP HR Approvals</a><br>
+<a href="/">HR renewal</a><br>
+<a href="/">HTML5</a><br>
+<a href="/">SAP Hybris as a Service</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter H-->
+ 
+<!-- start letter I-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>I</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">IBM AIX</a><br>
+<a href="/">IBM Db2 for i</a><br>
+<a href="/">IBM Db2 for Linux, UNIX, and Windows</a><br>
+<a href="/">IBM Db2 for z/OS</a><br>
+<a href="/">IBM i</a><br>
+<a href="/">IBM z/OS</a><br>
+<a href="/">Identity and Access Management (IAM)</a><br>
+<a href="/">SAP Identity Management</a><br>
+<a href="/">Identity Provisioning</a><br>
+<a href="/">Implementation Methodologies</a><br>
+<a href="/">Industrial Manufacturing</a><br>
+<a href="/">SAP Industry Process Framework</a><br>
+<a href="/">SAP InfoMaker</a><br>
+<a href="/">SAP Information Lifecycle Management</a><br>
+<a href="/">SAP Information Collaboration Hub for Life Sciences</a><br>
+<a href="/">SAP Information Steward</a><br>
+<a href="/">SAP InnoJam</a><br>
+<a href="/">SAP Innovation Management</a><br>
+<a href="/">SAP Inside Track</a><br>
+<a href="/">Insurance</a><br>
+<a href="/">SAP Integrated Business Planning for demand</a><br>
+<a href="/">SAP Integrated Business Planning for demand-driven replenishment</a><br>
+<a href="/">SAP Integrated Business Planning for inventory</a><br>
+<a href="/">SAP Integrated Business Planning for response and supply</a><br>
+<a href="/">SAP Integrated Business Planning for sales and operations</a><br>
+<a href="/">SAP Integrated Business Planning</a><br>
+<a href="/">SAP Integrated Product Development</a><br>
+<a href="/">Integration and Certification Center</a><br>
+<a href="/">SAP Integration Strategy</a><br>
+<a href="/">SAP Integration Suite</a><br>
+<a href="/">SAP Integration Suite, managed gateway for spend management and SAP Business Network</a><br>
+<a href="/">SAP Intelligent Clinical Supply Management</a><br>
+<a href="/">SAP Intelligent Robotic Process Automation</a><br>
+<a href="/">Intelligent Scenario Lifecycle Management for SAP S/4HANA</a><br>
+<a href="/">SAP Interactive Forms by Adobe</a><br>
+<a href="/">SAP Intercompany Data Exchange</a><br>
+<a href="/">Internationalization and Unicode</a><br>
+<a href="/">SAP Internet of Things</a><br>
+<a href="/">Internet of Things</a><br>
+<a href="/">SAP Inventory Manager</a><br>
+<a href="/">SAP Invoice and Goods Receipt Reconciliation</a><br>
+<a href="/">SAP Invoice Management by OpenText</a><br>
+<a href="/">SAP Invoice Management by OpenText for SAP S/4HANA</a><br>
+<a href="/">iOS</a><br>
+<a href="/">IoT SIM management for SAP HANA</a><br>
+<a href="/">SAP IQ</a><br>
+<a href="/">SAP IT Infrastructure Management</a><br>
+<a href="/">SAP IT Operations Analytics</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter I-->
+ 
+<!-- start letter J-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>J</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Jam</a><br>
+<a href="/">SAP Jam Collaboration</a><br>
+<a href="/">SAP Jam integration with SAP CRM</a><br>
+<a href="/">Java</a><br>
+<a href="/">SAP Java Connector (JCo)</a><br>
+<a href="/">SAP Java Virtual Machine</a><br>
+<a href="/">JavaScript</a><br>
+<a href="/">SAP Joint Venture Accounting</a><br>
+<a href="/">SAP Job Scheduling service</a><br>
+<a href="/">Joule</a><br>
+<a href="/">Joule Studio</a><br>
+<a href="/"> Joule Studio, classic edition </a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter J-->
+ 
+<!-- start letter K-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>K</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Key Management Service</a><br>
+<a href="/">SAP Knowledge Warehouse</a><br>
+ 
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter K -->
+ 
+ 
+<!-- start letter L-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>L</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Landscape Management</a><br>
+<a href="/">SAP Landscape Management Cloud</a><br>
+<a href="/">SAP Landscape Management, enterprise edition</a><br>
+<a href="/">SAP Landscape Transformation</a><br>
+<a href="/">SAP Landscape Transformation replication server</a><br>
+<a href="/">LE (Logistics Execution)</a><br>
+<a href="/">LE Handling Unit Management</a><br>
+<a href="/">LE Shipping</a><br>
+<a href="/">LE Warehouse Management</a><br>
+<a href="/">SAP LeanIX solutions</a><br>
+<a href="/">SAP Learning Hub</a><br>
+<a href="/">SAP Learning Solution</a><br>
+<a href="/">SAP Lease Administration by Nakisa</a><br>
+<a href="/">SAP Leave Request</a><br>
+<a href="/">Life Sciences</a><br>
+<a href="/">Linux on z</a><br>
+<a href="/">SAP Liquidity Risk Management</a><br>
+<a href="/">SAP Live Link 365</a><br>
+<a href="/">SAP LoadRunner by Micro Focus</a><br>
+<a href="/"> SAP Logistics Management</a><br>
+<a href="/">Localization</a><br>
+<a href="/">Localization as a self-service for SAP S/4HANA Cloud</a><br>
+<a href="/">logging of RFC and Web services</a><br>
+<a href="/">Logging of SAP BW access</a><br>
+<a href="/">Logging of SAP GUI for Windows</a><br>
+<a href="/">Logging of SAP GUI for Windows UI</a><br>
+<a href="/">logging of Web Client UI</a><br>
+<a href="/">logging of Web Dynpro for ABAP</a><br>
+<a href="/">SAP Loyalty Marketing</a><br>
+<a href="/">SAP Lumira</a><br>
+<a href="/">SAP Lumira, desktop edition</a><br>
+<a href="/">SAP Lumira, server edition</a><br>
+<a href="/">SAP Lumira, server version for SAP HANA</a><br>
+<a href="/">SAP Lumira, server version for teams</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter L-->
+ 
+ 
+<!-- start letter M-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>M</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">Machine Learning</a><br>
+<a href="/"> SAP Maintenance Assistant </a><br>
+<a href="/">MAN (Manufacturing)</a><br>
+<a href="/">MAN Batch Management</a><br>
+<a href="/">MAN Material Requirements Planning</a><br>
+<a href="/">MAN Production Planning (PP)</a><br>
+<a href="/">SAP Manufacturing Execution</a><br>
+<a href="/">SAP Manufacturing Integration and Intelligence</a><br>
+<a href="/">SAP Marketing</a><br>
+<a href="/">SAP Marketing Cloud</a><br>
+<a href="/">SAP Master Data Governance</a><br>
+<a href="/">SAP MaxDB</a><br>
+<a href="/">Max Success Plan</a><br>
+<a href="/">SAP Meat and Fish Management by msg for SAP S/4HANA</a><br>
+<a href="/">Media</a><br>
+<a href="/">SAP Metadata Management</a><br>
+<a href="/">SAP Meter Data Management by Siemens</a><br>
+<a href="/">Microsoft SQL Server</a><br>
+<a href="/">Mill Products</a><br>
+<a href="/">Mining</a><br>
+<a href="/">MM (Materials Management)</a><br>
+<a href="/">MM Inventory Management</a><br>
+<a href="/">MM Invoice Verification</a><br>
+<a href="/">MM Purchasing</a><br>
+<a href="/">Mobile</a><br>
+<a href="/">SAP Mobile App Framework</a><br>
+<a href="/">Mobile Application Integration Framework</a><br>
+<a href="/">SAP Mobile Asset Management</a><br>
+<a href="/">SAP Mobile Cards</a><br>
+<a href="/">mobile development kit client</a><br>
+<a href="/">SAP Mobile Documents</a><br>
+<a href="/">SAP Mobile Platform</a><br>
+<a href="/">SAP Mobile Platform SDK</a><br>
+<a href="/">SAP Mobile Secure</a><br>
+<a href="/">SAP Mobile Services</a><br>
+<a href="/">SAP Mobile Start</a><br>
+<a href="/">SAP Multi-Bank Connectivity</a><br>
+<a href="/">SAP Multichannel Foundation for Utilities and Public Sector</a><br>
+<a href="/">SAP Multiresource Scheduling</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter M-->
+ 
+<!-- start letter N-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>N</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP NetWeaver</a><br>
+<a href="/">SAP NetWeaver Application Server</a><br>
+<a href="/">SAP NetWeaver Application Server for ABAP</a><br>
+<a href="/">SAP NetWeaver Application Server for ABAP for SAP Business Suite</a><br>
+<a href="/">SAP NetWeaver Application Server for ABAP for SAP S/4HANA Cloud</a><br>
+<a href="/">SAP NetWeaver Application Server for Java</a><br>
+<a href="/">SAP NetWeaver Application Server for SAP S/4HANA</a><br>
+<a href="/">SAP NetWeaver Enterprise Search</a><br>
+<a href="/">SAP NetWeaver for Java, support tool</a><br>
+<a href="/">SAP NetWeaver Master Data Management</a><br>
+<a href="/">SAP NetWeaver Process Integration, adapters</a><br>
+<a href="/">Node.js</a><br>
+<a href="/">SAP NOW</a><br>
+<a href="/">NW ABAP Business Address Service</a><br>
+<a href="/">NW ABAP Business Rule Framework (BRFplus)</a><br>
+<a href="/">NW ABAP Communication Services</a><br>
+<a href="/">NW ABAP Customizing Tools</a><br>
+<a href="/">NW ABAP Data Archiving</a><br>
+<a href="/">NW ABAP Gateway (OData)</a><br>
+<a href="/">NW ABAP Integration Technology (ALE)</a><br>
+<a href="/">NW ABAP Internet Communication Framework</a><br>
+<a href="/">NW ABAP Monitoring Tools</a><br>
+<a href="/">NW ABAP Print and Output Management</a><br>
+<a href="/">NW ABAP Remote Function Call (RFC)</a><br>
+<a href="/">NW ABAP Runtime Environment</a><br>
+<a href="/">NW ABAP User Administration and Authorization</a><br>
+<a href="/">NW ABAP User Authentication</a><br>
+<a href="/">NW ABAP Web Services</a><br>
+<a href="/">NW AS Java Administrator (NWA)</a><br>
+<a href="/">NW Client/Server Technology (CST)</a><br>
+<a href="/">NW Java Developer Studio (NWDS)</a><br>
+<a href="/">NW Java Development Infrastructure (NWDI)</a><br>
+<a href="/">NW Java Security and User Management</a><br>
+<a href="/">NW Java Web Services</a><br>
+<a href="/">NW TREX Search and Classification</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter N-->
+ 
+<!-- start letter O-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>O</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">Object Store on SAP BTP</a><br>
+<a href="/">OData</a><br>
+<a href="/">Oil, Gas, and Energy</a><br>
+<a href="/">SAP Omnichannel Sales Transfer and Audit</a><br>
+<a href="/">Open Connectors</a><br>
+<a href="/">Open Source</a><br>
+<a href="/">SAP Operational Process Intelligence</a><br>
+<a href="/">Oracle Database</a><br>
+<a href="/">Oracle Linux</a><br>
+<a href="/">Oracle Solaris</a><br>
+<a href="/">SAP Order Management foundation</a><br>
+<a href="/">SAP Organizational Visualization by Nakisa</a><br>
+<a href="/">SAP Overall Equipment Effectiveness Management</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter O-->
+ 
+ 
+<!-- start letter P-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>P</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">Partnership</a><br>
+<a href="/">SAP Patient Management</a><br>
+<a href="/">SAP Payment Approvals</a><br>
+<a href="/">SAP Payment Engine</a><br>
+<a href="/">SAP Payroll and Time Change Management</a><br>
+<a href="/">SAP People Connect 365</a><br>
+<a href="/">People Intelligence</a><br>
+<a href="/">Personalized Recommendation</a><br>
+<a href="/">SAP Plant Connectivity</a><br>
+<a href="/">PLM (Product Lifecycle Management)</a><br>
+<a href="/">PLM Classification</a><br>
+<a href="/">PLM Document Management System (DMS)</a><br>
+<a href="/">PLM Enterprise Asset Management (EAM)/Plant Maintenance (PM)</a><br>
+<a href="/">SAP PLM interface</a><br>
+<a href="/">PLM Project System (PS)</a><br>
+<a href="/">PLM Quality Management (QM)</a><br>
+<a href="/">PLM Variant Configuration</a><br>
+<a href="/">SAP Point-of-Sale</a><br>
+<a href="/">SAP Policy Management</a><br>
+<a href="/">PORTAL Administration and Development</a><br>
+<a href="/">PORTAL Application Integration</a><br>
+<a href="/">PORTAL Knowledge Management and Collaboration</a><br>
+<a href="/">PORTAL Migration and Upgrade</a><br>
+<a href="/">PORTAL Universal Worklist (UWL)</a><br>
+<a href="/">PORTAL Visual Composer</a><br>
+<a href="/">SAP Portfolio and Project Management</a><br>
+<a href="/">SAP Portfolio and Project Management for SAP S/4HANA</a><br>
+<a href="/">PostgreSQL on SAP BTP, hyperscaler option</a><br>
+<a href="/">SAP PowerBuilder</a><br>
+<a href="/">SAP PowerDesigner</a><br>
+<a href="/">SAP Predictive Analytics</a><br>
+<a href="/">SAP Predictive Analytics integrator</a><br>
+<a href="/">SAP Predictive Asset Insights</a><br>
+<a href="/">SAP Predictive Maintenance and Service, add-on for utilities</a><br>
+<a href="/">SAP Predictive Maintenance and Service, on-premise edition</a><br>
+<a href="/">SAP Predictive service</a><br>
+<a href="/">SAP Pricing and Costing for Utilities</a><br>
+<a href="/">SAP Process Control</a><br>
+<a href="/">SAP Process Control for SAP S/4HANA</a><br>
+<a href="/">SAP Process Integration</a><br>
+<a href="/">SAP Process Integration, business-to-business add-on</a><br>
+<a href="/">SAP Process Integration, connectivity add-on</a><br>
+<a href="/">SAP Process Integration, secure connectivity add-on</a><br>
+<a href="/">SAP Process Orchestration</a><br>
+<a href="/">SAP Product and Quotation Management for Insurance</a><br>
+<a href="/">SAP Product and REACH Compliance</a><br>
+<a href="/">SAP Product Lifecycle Costing</a><br>
+<a href="/">SAP Product Lifecycle Costing, cloud edition</a><br>
+<a href="/">SAP Product Safety</a><br>
+<a href="/">SAP Product, Quotation, and Underwriting Management</a><br>
+<a href="/">SAP Production and Revenue Accounting</a><br>
+<a href="/">SAP Productivity Pak by ANCILE</a><br>
+<a href="/">Professional Services</a><br>
+<a href="/">SAP Profitability and Cost Management</a><br>
+<a href="/">SAP Profitability and Performance Management</a><br>
+<a href="/">SAP Project Intelligence Network</a><br>
+<a href="/">Public Sector</a><br>
+<a href="/">SAP Public Sector Collection and Disbursement</a><br>
+<a href="/">Python</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter P-->
+ 
+ 
+<!-- start letter Q-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>Q</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Quality Center by Micro Focus</a><br>
+<a href="/">SAP Quality Issue Management</a><br>
+<a href="/">SAP Quality Issue Resolution</a><br>
+<a href="/">Qualtrics CoreXM</a><br>
+ <a href="/">Quote-to-Cash Management</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter Q-->
+ 
+<!-- start letter R-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>R</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP R/3</a><br>
+<a href="/">SAP Rapid Marts</a><br>
+<a href="/">SAP Readiness Check</a><br>
+<a href="/">SAP Real Estate Management</a><br>
+<a href="/">SAP RealSpend</a><br>
+<a href="/">SAP Receivables Manager</a><br>
+<a href="/">SAP Recipe Development</a><br>
+<a href="/">Red Hat Enterprise Linux</a><br>
+<a href="/">Redis on SAP BTP, hyperscaler option</a><br>
+<a href="/">SAP Replication Server</a><br>
+<a href="/">Research and Development</a><br>
+<a href="/">SAP Resource and Portfolio Management</a><br>
+<a href="/">regulatory change manager</a><br>
+<a href="/">Retail</a><br>
+<a href="/">SAP Retail Execution</a><br>
+<a href="/">SAP Reltio</a><br>
+<a href="/">SAP Returns Authorization</a><br>
+<a href="/">SAP Revenue Accounting and Reporting</a><br>
+<a href="/">SAP Revenue Growth Management</a><br>
+<a href="/">SAP Revenue Growth Optimization</a><br>
+<a href="/">RISE with SAP</a><br>
+<a href="/">SAP Risk and Assurance Management</a><br>
+<a href="/">SAP Risk Management</a><br>
+<a href="/">SAP Risk Management for SAP S/4HANA</a><br>
+<a href="/">SAP River Rapid Development Environment plug-in</a><br>
+<a href="/">SAP Road Map Explorer</a><br>
+<a href="/">SAP Rounds Manager</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter R-->
+ 
+<!-- start letter S-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>S</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP S/4HANA</a><br>
+<a href="/">SAP S/4HANA business partner</a><br>
+<a href="/">SAP S/4HANA Cloud ABAP Environment</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Data Migration</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Extensibility</a><br>
+<a href="/">SAP S/4HANA Cloud Edition, cash management</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition, contract accounting and invoicing</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition, contract and lease management</a><br>
+<a href="/">SAP S/4HANA Cloud for advanced payment management, public edition</a><br>
+<a href="/">SAP S/4HANA Cloud for credit integration (Foundry)</a><br>
+<a href="/">SAP S/4HANA Cloud for enterprise portfolio and project management</a><br>
+<a href="/">SAP S/4HANA Cloud for intelligent product selection</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Invoice Management</a><br>
+<a href="/">SAP Project and Resource Management</a><br>
+<a href="/">SAP S/4HANA Cloud front end</a><br>
+<a href="/">SAP S/4HANA Cloud integration with SAP Cloud for Customer</a><br>
+<a href="/"> SAP S/4HANA Cloud Public Edition Localization</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition General Ledger Accounting</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition, group reporting</a><br>
+<a href="/">SAP S/4HANA Cloud Logistics for Brazil</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Master Data </a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Asset Management</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Finance</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition, financial asset management</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Human Resources</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Localization</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Manufacturing</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Master Data</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Professional Services</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Research and Development</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Sales</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Service</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Sourcing and Procurement</a><br>
+<a href="/">SAP S/4HANA Cloud Private Edition Supply Chain</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Asset Management</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Finance</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Human Resources</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Manufacturing</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Professional Services</a><br>
+<a href="/">SAP S/4HANA Cloud Edition, receivables management</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Research and Development</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Sales</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Service</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Sourcing and Procurement</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition Supply Chain</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition, tax processing</a><br>
+<a href="/">SAP S/4HANA Cloud Edition, treasury and risk management</a><br>
+<a href="/">SAP S/4HANA Cloud Public Edition, 3-system landscape, parallel line</a><br>
+<a href="/">SAP S/4HANA Cloud, extended edition</a><br>
+<a href="/">SAP S/4HANA Embedded Analytics</a><br>
+<a href="/">SAP S/4HANA Finance</a><br>
+<a href="/">SAP S/4HANA Finance for group reporting</a><br>
+<a href="/">SAP S/4HANA for advanced ATP</a><br>
+<a href="/"> SAP S/4HANA for advanced variant configuration </a><br>
+<a href="/">SAP S/4HANA for Enterprise Contract Management</a><br>
+<a href="/">SAP S/4HANA for financial products subledger</a><br>
+<a href="/">SAP S/4HANA for Microsoft Teams</a><br>
+<a href="/">SAP S/4HANA for product compliance</a><br>
+<a href="/">SAP S/4HANA Manufacturing for planning and scheduling</a><br>
+<a href="/">SAP S/4HANA integration with SAP Concur solutions</a><br>
+<a href="/">SAP S/4HANA Logistics for Brazil</a><br>
+<a href="/">SAP S/4HANA migration cockpit</a><br>
+<a href="/">SAP-managed public cloud ERP</a><br>
+<a href="/">SAP S/4HANA Supply Chain for extended service parts planning</a><br>
+<a href="/">SAP Sales Analysis for Retail</a><br>
+<a href="/">SAP Sales Analysis for Retail, edition for SAP HANA</a><br>
+<a href="/">SAP Sales Cloud</a><br>
+<a href="/">SAP Sales Cloud Version 2</a><br>
+<a href="/">SAP Sales Manager</a><br>
+<a href="/">SAP Sales Order Notification</a><br>
+<a href="/">SAP Sanctioned-Party List</a><br>
+<a href="/">SAP Sapphire</a><br>
+<a href="/">SAP Solution Sales Configuration</a><br>
+<a href="/">SCM APO Demand Planning (FCS)</a><br>
+<a href="/">SCM APO Global ATP</a><br>
+<a href="/">SCM APO Integration (CIF)</a><br>
+<a href="/">SCM APO Master Data (MD)</a><br>
+<a href="/">SCM APO Production Planning and Detailed Scheduling (PP/DS)</a><br>
+<a href="/">SCM APO SAP LiveCache</a><br>
+<a href="/">SCM APO Service Parts Planning</a><br>
+<a href="/">SCM APO Supply Network Planning (SNP)</a><br>
+<a href="/">SCM BCS Business Consolidation</a><br>
+<a href="/">SCM Optimization</a><br>
+<a href="/">SAP Screen Personas</a><br>
+<a href="/">SD (Sales and Distribution)</a><br>
+<a href="/">SD Billing</a><br>
+<a href="/">SD Sales</a><br>
+<a href="/">search and classification engine (TREX) for SAP CRM</a><br>
+<a href="/">SAP Secure Login Service for SAP GUI</a><br>
+<a href="/">Security</a><br>
+<a href="/">SAP Select</a><br>
+<a href="/">Serverless Computing</a><br>
+<a href="/">SAP Service and Asset Manager</a><br>
+<a href="/">SAP Service Cloud</a><br>
+<a href="/">SAP Service Cloud Version 2</a><br>
+<a href="/">Service Ticket Intelligence</a><br>
+<a href="/">SAP Service Virtualization by Micro Focus</a><br>
+<a href="/">Settlement Management</a><br>
+<a href="/">SAP Signature Management by DocuSign, add-on for SAP Customer Experience solutions</a><br>
+<a href="/">SAP Signavio</a><br>
+<a href="/">SAP Signavio Journey Modeler</a><br>
+<a href="/">SAP Signavio Process Collaboration Hub</a><br>
+<a href="/">SAP Signavio Process Explorer</a><br>
+<a href="/">SAP Signavio Process Explorer</a><br>
+<a href="/">SAP Signavio Process Governance</a><br>
+<a href="/">SAP Signavio Process Insights</a><br>
+<a href="/">SAP Signavio Process Intelligence</a><br>
+<a href="/">SAP Signavio Process Manager</a><br>
+<a href="/">SAP Signavio Process Modeler</a><br>
+<a href="/">SAP Signavio Process Navigator</a><br>
+<a href="/">SAP Signavio Transformation Manager</a><br>
+<a href="/">SAP Signavio Value Accelerators</a><br>
+<a href="/">SAP Single Sign-On</a><br>
+<a href="/">Situation Handling</a><br>
+<a href="/">SAP Smart Business</a><br>
+<a href="/">SAP Smart Business, service discovery</a><br>
+<a href="/">  SmartRecruiters for SAP SuccessFactors </a><br>
+<a href="/">Software Logistics</a><br>
+<a href="/">Software Logistics - Change Control and Transport</a><br>
+<a href="/">Software Logistics - Front-End Installation</a><br>
+<a href="/">Software Logistics - Lifecycle Management Automation</a><br>
+<a href="/">Software Logistics - System Maintenance</a><br>
+<a href="/">Software Logistics - System Provisioning</a><br>
+<a href="/">software logistics toolset</a><br>
+<a href="/">SOLMAN Business Process Operations</a><br>
+<a href="/">SOLMAN Change Control Management</a><br>
+<a href="/">SOLMAN Custom Code Management</a><br>
+<a href="/">SOLMAN Data Volume Management</a><br>
+<a href="/">SOLMAN Diagnostics</a><br>
+<a href="/">SOLMAN IT Service Management</a><br>
+<a href="/">SOLMAN Process Management</a><br>
+<a href="/">SOLMAN Project Management</a><br>
+<a href="/">SOLMAN SAP Engagement and Service Delivery</a><br>
+<a href="/">SOLMAN Setup/Configuration/LMDB</a><br>
+<a href="/">SOLMAN System Monitoring</a><br>
+<a href="/">SOLMAN Test Suite</a><br>
+<a href="/">SAP Solution Manager</a><br>
+<a href="/">SAP solutions for quote-to-cash management</a><br>
+<a href="/">Sourcing and Procurement - Purchase Contract Management</a><br>
+<a href="/">SAP Sourcing and SAP Contract Lifecycle Management</a><br>
+<a href="/">SAP Spend Performance Management</a><br>
+<a href="/">Sports and Entertainment</a><br>
+<a href="/">SQL</a><br>
+<a href="/">SAP SQL Anywhere</a><br>
+<a href="/">SRM Account Assignment</a><br>
+<a href="/">SRM Bidding</a><br>
+<a href="/">SRM Catalog Management</a><br>
+<a href="/">SRM Confirmation</a><br>
+<a href="/">SRM Contracts</a><br>
+<a href="/">SRM External Requirements</a><br>
+<a href="/">SRM Live Auction</a><br>
+<a href="/">SRM Middleware</a><br>
+<a href="/">SRM Organization and Business Partner Assignment</a><br>
+<a href="/">SRM Performance, Upgrade, Security, Install</a><br>
+<a href="/">SRM Personalized Object Worklist</a><br>
+<a href="/">SAP Spend Control Tower</a><br>
+<a href="/">SRM Printing and Attachments</a><br>
+<a href="/">SRM Purchase Order</a><br>
+<a href="/">SAP Responsible Design and Production</a><br>
+<a href="/">SRM Shopping Cart</a><br>
+<a href="/">SRM Sourcing Cockpit</a><br>
+<a href="/">SRM Supplier Self-Service</a><br>
+<a href="/">SRM UI</a><br>
+<a href="/">SRM Workflow</a><br>
+<a href="/">SAP SRM, add-on for bid security and expert bid evaluation</a><br>
+<a href="/">SAP Strategy Management</a><br>
+<a href="/">SAP Student Lifecycle Management</a><br>
+<a href="/">SAP Subscription Billing</a><br>
+<a href="/">SuccessConnect</a><br>
+<a href="/">Success Plan</a><br>
+<a href="/">SAP SuccessFactors Agent Lifecycle Management</a><br>
+<a href="/">SAP SuccessFactors Career and Talent Development</a><br>
+<a href="/">SAP SuccessFactors Compensation</a><br>
+<a href="/">SAP SuccessFactors Document Management Core by Open Text</a><br>
+<a href="/">SAP SuccessFactors Employee Central</a><br>
+<a href="/">SAP SuccessFactors Employee Central - Employee Profile</a><br>
+<a href="/">SAP SuccessFactors Employee Central Global Benefits</a><br>
+<a href="/">SAP SuccessFactors Employee Central integration to SAP Business Suite</a><br>
+<a href="/">SAP SuccessFactors Employee Central Payroll</a><br>
+<a href="/">SAP SuccessFactors Employee Central Payroll, third-party data integration tool</a><br>
+<a href="/">SAP SuccessFactors Employee Central Service Center</a><br>
+<a href="/">SAP SuccessFactors Enterprise Service Management</a><br>
+<a href="/">SAP SuccessFactors Extended Enterprise Content Management by OpenText</a><br>
+<a href="/">SAP SuccessFactors HCM Core</a><br>
+<a href="/">SAP SuccessFactors HCM Suite</a><br>
+<a href="/">SAP Incentive Management</a><br>
+<a href="/">SAP SuccessFactors Learning</a><br>
+<a href="/">SAP SuccessFactors Learning Marketplace</a><br>
+<a href="/">SAP SuccessFactors Mobile</a><br>
+<a href="/">SAP SuccessFactors Onboarding</a><br>
+<a href="/">SAP SuccessFactors Onboarding 1.0</a><br>
+<a href="/">SAP SuccessFactors Opportunity Marketplace</a><br>
+<a href="/">SAP SuccessFactors People Analytics</a><br>
+<a href="/">SAP SuccessFactors People Central Hub</a><br>
+<a href="/">SAP SuccessFactors Performance &amp; Goals</a><br>
+<a href="/">SAP SuccessFactors platform</a><br>
+<a href="/">SAP SuccessFactors Recruiting</a><br>
+<a href="/">SAP SuccessFactors Recruiting Posting</a><br>
+<a href="/">SAP SuccessFactors Succession &amp; Development</a><br>
+<a href="/">SAP SuccessFactors Time Tracking</a><br>
+<a href="/">SAP SuccessFactors Visa and Permits Management</a><br>
+<a href="/">SAP SuccessFactors Work Zone</a><br>
+<a href="/">SAP SuccessFactors Workforce Analytics</a><br>
+<a href="/">SAP SuccessFactors Workforce Planning</a><br>
+<a href="/">SAP Summit</a><br>
+<a href="/">SAP Supplier Lifecycle Management</a><br>
+<a href="/">SAP Supplier Relationship Management</a><br>
+<a href="/">SAP Supplier Relationship Management for SAP ERP</a><br>
+<a href="/">SAP Supply Chain Control Tower</a><br>
+<a href="/">SAP Supply Chain Management</a><br>
+<a href="/">SAP Supply Chain Performance Management</a><br>
+<a href="/">SAP Supply Network Collaboration</a><br>
+<a href="/">Support Services</a><br>
+<a href="/">SUSE Linux Enterprise Server</a><br>
+<a href="/">Sustainability</a><br>
+<a href="/">SAP Sustainability Control Tower</a><br>
+<a href="/">SAP Sustainability Data Exchange</a><br>
+<a href="/">SAP Sustainability Footprint Management</a><br>
+<a href="/">SAP Sustainability Performance Management</a><br>
+<a href="/">SAP Sybase Mainframe Connect</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter S-->
+ 
+<!-- start letter T-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>T</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">Talent Management</a><br>
+<a href="/">SAP Talent Visualization by Nakisa</a><br>
+<a href="/">SAP Task Center</a><br>
+<a href="/">SAP Tax Classification and Reporting</a><br>
+<a href="/">SAP Tax Compliance</a><br>
+<a href="/">SAP Tax Declaration Framework for Brazil</a><br>
+<a href="/">SAP Tax Intelligence and Management by All Tax, IRPJ/CSLL module</a><br>
+<a href="/">SAP Tax Intelligence and Management by All Tax, TRABALHIST module</a><br>
+<a href="/">SAP Taulia Working Capital Management solutions</a><br>
+<a href="/">SAP Teamcenter by Siemens</a><br>
+<a href="/">SAP TechEd</a><br>
+<a href="/">Telecommunications</a><br>
+<a href="/">SAP Territory and Quota</a><br>
+<a href="/">SAP Test Acceleration and Optimization</a><br>
+<a href="/">test automation tool for SAP S/4HANA Cloud</a><br>
+<a href="/">SAP Test Data Migration Server</a><br>
+<a href="/">SAP Text Analysis</a><br>
+<a href="/">the intercompany integration solution for SAP Business One</a><br>
+<a href="/">SAP Timesheet</a><br>
+<a href="/">Training</a><br>
+<a href="/">SAP Transformation Navigator</a><br>
+<a href="/">SAP Translation Hub</a><br>
+<a href="/">SAP Transportation Management</a><br>
+<a href="/">Travel and Expense</a><br>
+<a href="/">Travel and Transportation</a><br>
+<a href="/">SAP Travel Expense Approval</a><br>
+<a href="/">SAP Travel Expense Report</a><br>
+<a href="/">SAP Travel Receipt Capture</a><br>
+<a href="/">SAP Treasury and Risk Management</a><br>
+<a href="/">SAP Treasury and Risk Management, version for the United States</a><br>
+<a href="/">Treasury Management</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter  T-->
+ 
+ 
+<!-- start letter U-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>U</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">UI Business Server Pages (BSP)</a><br>
+<a href="/">UI data protection logging for SAP S/4HANA</a><br>
+<a href="/">UI data protection masking for SAP S/4HANA</a><br>
+<a href="/">UI Floorplan Manager for Web Dynpro ABAP</a><br>
+<a href="/">UI SAP Business Client (NWBC)</a><br>
+<a href="/">UI SAP GUI for Java</a><br>
+<a href="/">UI SAP GUI for Windows</a><br>
+<a href="/">UI theme designer</a><br>
+<a href="/">UI Web Dynpro ABAP</a><br>
+<a href="/">UI Web Dynpro Java</a><br>
+<a href="/">UI WebGUI and Internet Transaction Server (ITS)</a><br>
+<a href="/">SAPUI5</a><br>
+<a href="/">SAP Universal ID</a><br>
+<a href="/">SAP University Alliances</a><br>
+<a href="/">User Experience</a><br>
+<a href="/">User Interface</a><br>
+<a href="/">Utilities</a><br>
+<a href="/">SAP Utilities Customer Engagement</a><br>
+<a href="/">SAP Utility Customer E-Services</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter U-->
+ 
+<!-- start letter V-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>V</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Variant Configuration and Pricing</a><br>
+<a href="/">Virtualization</a><br>
+<a href="/">SAP Visual Business</a><br>
+<a href="/">SAP Vora</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter V-->
+ 
+ 
+<!-- start letter W-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>W</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/"> WalkMe </a><br>
+
+<a href="/">WalkMe for SAP SuccessFactors HCM</a><br>
+<a href="/">SAP Waste and Recycling</a><br>
+<a href="/">SAP Watch List Screening</a><br>
+<a href="/">SAP Web Analytics (pilot)</a><br>
+<a href="/">SAP Web Application Server for SAP S/4HANA</a><br>
+<a href="/">SAP Web Channel Experience Management</a><br>
+<a href="/">SAP Web IDE</a><br>
+<a href="/">SAP Web IDE, hybrid app toolkit add-on</a><br>
+<a href="/">SAP Web IDE, personal edition</a><br>
+<a href="/">Wholesale Distribution</a><br>
+<a href="/">Windows Server</a><br>
+<a href="/">SAP Women in Tech</a><br>
+<a href="/">SAP Work Manager</a><br>
+<a href="/">WorkConnect by SAP</a><br>
+<a href="/">SAP Workflow Management</a><br>
+<a href="/">SAP Workflow Management, business rules capability</a><br>
+<a href="/">SAP Workflow Management, process visibility capability</a><br>
+<a href="/">SAP Workflow Management, workflow capability</a><br>
+<a href="/">SAP Workforce Management</a><br>
+<a href="/">SAP Workforce Performance Builder, desktop edition</a><br>
+<a href="/">SAP Workforce Performance Builder, enterprise edition</a><br>
+<a href="/">SAP Workforce Performance Builder, manager option</a><br>
+<a href="/">SAP Workforce Performance Builder, producer option</a><br>
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter W-->
+ 
+ 
+<!-- start letter Y-->
+<article class="custom-message-tile custom-thread-unread">
+<div style="overflow-x:auto;">             
+<table width="100%" padding="2">
+<tbody><tr><td colspan="3"><strong>Y</strong></td></tr>
+<tr>
+<td valign="top" width="33%">
+<a href="/">SAP Young Thinkers</a><br>
+ 
+ 
+ 
+ 
+</td></tr>
+</tbody></table>
+</div>
+</article>
+<!-- end letter Y-->
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="lia-decoration-border-bottom">
+      <div> </div>
+    </div>
+  </div>
+</div>
+
+		
+			
+		
+			
+		
+			
+		
+			
+		
+	
+	
+</div>
+		</div><div class="lia-quilt-column lia-quilt-column-08 lia-quilt-column-right lia-quilt-column-side-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-right lia-mark-empty">
+	
+		
+			
+		
+			
+		
+			
+		
+			
+		
+	
+	
+</div>
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-main-secondary">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-main-secondary-content lia-mark-empty">
+			
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-main-bottom">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-main-bottom-content lia-mark-empty">
+			
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-footer">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-common-footer">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single">
+	
+		
+			<div class="lia-quilt lia-quilt-footer lia-quilt-layout-custom-community-footer lia-component-quilt-footer">
+	<div class="lia-quilt-row lia-quilt-row-footer-top">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-footer-top-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single lia-mark-empty">
+	
+		
+			
+		
+	
+	
+</div>
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-footer-main">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-footer-main-content lia-mark-empty">
+			
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-footer-bottom">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-footer-bottom-content lia-mark-empty">
+			
+		</div>
+	</div><div class="lia-quilt-row lia-quilt-row-footer-external">
+		<div class="lia-quilt-column lia-quilt-column-24 lia-quilt-column-single lia-quilt-column-footer-external-content">
+			<div class="lia-quilt-column-alley lia-quilt-column-alley-single">
+	
+		
+			    <footer class="ds-footer" data-mode="light">
+        <div class="ds-footer__container">
+            <section class="hydrated">
+                <ul class="ds-footer-navigation">
+                        <li class="ds-footer-navigation__item">
+                            <a class="ds-footer-navigation__link" href="/" title="Privacy" target="_blank">Privacy
+                            </a>
+                        </li>
+                        <li class="ds-footer-navigation__item">
+                            <a class="ds-footer-navigation__link" href="/about/legal/terms-of-use" title="Terms of Use" target="_blank">Terms of Use
+                            </a>
+                        </li>
+                        <li class="ds-footer-navigation__item">
+                            <a class="ds-footer-navigation__link" href="/about/legal/copyright" title="Copyright" target="_blank">Copyright
+                            </a>
+                        </li>
+                        <li class="ds-footer-navigation__item">
+                            <a class="ds-footer-navigation__link" href="/about/legal/impressum" title="Legal Disclosure" target="_blank">Legal Disclosure
+                            </a>
+                        </li>
+                        <li class="ds-footer-navigation__item">
+                            <a class="ds-footer-navigation__link" href="/about/legal/trademark" title="Trademark" target="_blank">Trademark
+                            </a>
+                        </li>
+                        <li class="ds-footer-navigation__item">
+                            <a class="ds-footer-navigation__link" href="/" title="Support" target="_blank">Support
+                            </a>
+                        </li>
+                    <li class="ds-footer-navigation__item">
+                        <a class="ds-footer-navigation__link cookiePreference" href="#">Cookie Preferences</a>
+                    </li>
+                </ul>
+            </section>
+            <div class="ds-footer__social-links">
+                <section class="hydrated">
+                    <div class="ds-social-links">
+                        <h4 class="ds-social-links__headline">Follow</h4>
+                        <ul class="ds-social-links__list">
+                                <li class="ds-social-links__item">
+                                    <a class="ds-social-link" href="https://www.facebook.com/sapcommunity" title="Visit the SAP Facebook page for SAP Community" target="_blank" rel="noopener noreferrer" data-share-channel="facebook" data-share-tracking-analytics="FOLLOW">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 512">
+                                            <path d="M76.7 512V283H0v-91h76.7v-71.7C76.7 42.4 124.3 0 193.8 0c33.3 0 61.9 2.5 70.2 3.6V85h-48.2c-37.8 0-45.1 18-45.1 44.3V192H256l-11.7 91h-73.6v229"></path>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li class="ds-social-links__item">
+                                    <a class="ds-social-link" href="https://bsky.app/profile/sapcommunity.bsky.social" title="Follow SAP Community on Bluesky" target="_blank" rel="noopener noreferrer" data-share-channel="bluesky" data-share-tracking-analytics="FOLLOW">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 501">
+                                            <path d="M123.121 33.6637C188.241 82.5526 258.281 181.681 284 234.873C309.719 181.681 379.759 82.5526 444.879 33.6637C491.866 -1.61183 568 -28.9064 568 57.9464C568 75.2916 558.055 203.659 552.222 224.501C531.947 296.954 458.067 315.434 392.347 304.249C507.222 323.8 536.444 388.56 473.333 453.32C353.473 576.312 301.061 422.461 287.631 383.039C285.169 375.812 284.017 372.431 284 375.306C283.983 372.431 282.831 375.812 280.369 383.039C266.939 422.461 214.527 576.312 94.6667 453.32C31.5556 388.56 60.7778 323.8 175.653 304.249C109.933 315.434 36.0535 296.954 15.7778 224.501C9.94525 203.659 0 75.2916 0 57.9464C0 -28.9064 76.1345 -1.61183 123.121 33.6637Z"></path>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li class="ds-social-links__item">
+                                    <a class="ds-social-link" href="https://www.youtube.com/@SAPCommunity" title="Subscribe to the SAP Community channel on YouTube" target="_blank" rel="noopener noreferrer" data-share-channel="youtube" data-share-tracking-analytics="FOLLOW">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                            <path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li class="ds-social-links__item">
+                                    <a class="ds-social-link" href="https://www.linkedin.com/showcase/sap-developers" title="Follow SAP Developers on LinkedIn" target="_blank" rel="noopener noreferrer" data-share-channel="linkedin" data-share-tracking-analytics="FOLLOW">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448.1 512">
+                                            <path d="M100.3 448H7.4V148.9h92.9V448zM53.8 108.1C24.1 108.1 0 83.5 0 53.8S24.1 0 53.8 0s53.8 24.1 53.8 53.8-24.1 54.3-53.8 54.3zM448 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448h-.1z"></path>
+                                        </svg>
+                                    </a>
+                                </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </footer>
+    
+
+
+
+
+		
+	
+	
+</div>
+		</div>
+	</div>
+</div>
+		
+	
+	
+</div>
+		</div>
+	</div>
+</div>
+	
+
+	
+						<div style="display: none;"><div></div></div></div>
+					
+			</div>								
+		</div>
+	</div>
+
+				
+
+			
+		</center>
+	</div>

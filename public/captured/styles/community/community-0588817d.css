@@ -1,0 +1,5 @@
+:host { --udex-accordion-heading-color: var(--sapTitleColor, var(--udexColorNeutralBlack)); font-family: var(--sapFontFamily, sans-serif); font-size: var(--sapFontSize, 16px); }
+.udex-accordion__head { display: flex; justify-content: space-between; margin-bottom: var(--udexSpacer16, 16px); }
+.udex-accordion__headline { font-size: var(--sapFontHeader3Size,var(--udexTypographyHeadingRegularXSFontSize, 24px)); font-weight: var(--udexTypographyFontWeightRegular, 400); line-height: var(--udexTypographyHeadingLineHeight, 26px); margin: var(--udexSpacer8, 8px); color: var(--udex-accordion-heading-color); }
+.udex-accordion__btn { height: 42px; margin-inline-start: auto; }
+.udex-accordion__btn::part(button) { padding-inline: var(--udexSpacer12,12px); }

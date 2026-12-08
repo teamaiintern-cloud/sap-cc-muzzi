@@ -1,0 +1,50 @@
+/* Fonts SAP ID loads from its own CDN, plus small helpers for the clone's
+   edit mode, dialogs and popovers (SAP ID renders these with Ember). */
+@font-face { font-family: "72"; src: url("/sapid/72-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "72"; src: url("/sapid/72-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "SAP-icons"; src: url("/sapid/SAP-icons.woff2") format("woff2"); font-display: block; }
+
+.sapid-profile-page { min-height: 100vh; }
+.sapid-loading { padding: 4rem 1rem; text-align: center; }
+
+.sapid-head { display: flex; align-items: center; padding: 0 1rem; }
+.sapid-head-name { flex: 1 1 auto; }
+.sapid-mydata { text-align: start; }
+.sapid-mydata .fn-button + .fn-button { margin-inline-start: .25rem; }
+.sapid-mydata-menu { display: none; position: relative; }
+@media (max-width: 599px) {
+  .sapid-mydata { display: none; }
+  .sapid-mydata-menu { display: block; }
+}
+.sapid-popover {
+  position: absolute; inset-inline-end: 0; top: calc(100% + .25rem); z-index: 20;
+  display: flex; flex-direction: column; gap: .25rem; min-width: 10rem; padding: .5rem;
+  background: #fff; border-radius: .75rem;
+  box-shadow: 0 0 2px rgba(34,53,72,.2), 0 8px 16px rgba(34,53,72,.2);
+}
+
+.sapid-edit-item { margin-bottom: .75rem; }
+.sapid-edit-item .fn-input { width: 100%; }
+.sapid-select { appearance: auto; cursor: pointer; background: transparent; }
+.sapid-phone { display: flex; gap: .5rem; align-items: center; }
+.sapid-phone .fd-input-group { flex: 1 1 auto; }
+.sapid-dial { flex: 0 0 7.5rem; }
+.sapid-savebar { display: flex; justify-content: flex-end; gap: .5rem; margin-top: 1rem; }
+.sapid-savebar .sap-icon--save { margin-inline-end: .25rem; color: inherit; }
+.sapid-checkbox { display: flex; align-items: center; gap: .5rem; margin: .5rem 0; cursor: pointer; }
+.sapid-hint { color: #5b738b; margin: 0 0 .5rem; }
+.sapid-flash { margin-bottom: .75rem; }
+.sapid-sublist { list-style: none; padding: .5rem 0 .75rem 2rem; display: flex; flex-direction: column; gap: .5rem; align-items: flex-start; }
+
+.sapid-dialog-backdrop {
+  position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.4);
+  display: flex; align-items: center; justify-content: center; padding: 1rem;
+}
+.sapid-dialog { width: min(52rem, 100%); max-height: 85vh; display: flex; flex-direction: column; }
+.sapid-dialog-body {
+  margin: 0; padding: 1rem; overflow: auto; font: 12px/1.5 Consolas, Menlo, monospace;
+  background: #f5f6f7; border-radius: .5rem; white-space: pre-wrap; word-break: break-word;
+}
+
+/* Section titles ("Profile", "Authentication") sit 24px in from the cards, as on SAP ID. */
+.sapid-profile-page .fd-section__header { padding: 0 1.5rem; margin-top: 1rem; }

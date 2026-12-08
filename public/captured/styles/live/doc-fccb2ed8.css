@@ -1,0 +1,10 @@
+/* scoped-for-clone v2 */
+
+    .captured-body #teconsent {
+        display: none !important;
+    }
+
+    .truste-messageColumn:is(.captured-body, .captured-body *) a {
+        font-size: inherit;
+        text-underline-offset: inherit;
+    }

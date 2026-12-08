@@ -1,0 +1,90 @@
+/* scoped-for-clone v2 */
+[role="tablist"]:is(.captured-body, .captured-body *) {
+    /*margin: 0 0 -.1em;*/
+    /*overflow: visible;*/
+}
+
+[role="tab"]:is(.captured-body, .captured-body *) {
+    /*position: relative;*/
+    /*margin: 0;*/
+    /*padding: .3em .5em .4em;*/
+    /*border: 1px solid hsl(219, 1%, 72%);*/
+    /*border-radius: .2em .2em 0 0;*/
+    /*box-shadow: 0 0 .2em hsl(219, 1%, 72%);*/
+    /*overflow: visible;*/
+    /*font-family: inherit;*/
+    /*font-size: inherit;*/
+    /*background: hsl(220, 20%, 94%);*/
+}
+
+[role="tab"]:hover:is(.captured-body, .captured-body *)::before,
+[role="tab"]:focus:is(.captured-body, .captured-body *)::before,
+[role="tab"][aria-selected="true"]:is(.captured-body, .captured-body *)::before {
+    /*position: absolute;*/
+    /*bottom: 100%;*/
+    /*right: -1px;*/
+    /*left: -1px;*/
+    /*border-radius: 0.2em 0.2em 0 0;*/
+    /*border-top: 3px solid hsl(20, 96%, 48%);*/
+    /*content: '';*/
+}
+
+[role="tab"][aria-selected="true"]:is(.captured-body, .captured-body *) {
+    /*border-radius: 0;*/
+    /*background: hsl(220, 43%, 99%);*/
+    /*outline: 0;*/
+}
+
+[role="tab"][aria-selected="true"]:not(:focus):not(:hover):is(.captured-body, .captured-body *)::before {
+    /*border-top: 5px solid hsl(218, 96%, 48%);*/
+}
+
+[role="tab"][aria-selected="true"]:is(.captured-body, .captured-body *)::after {
+    /*position: absolute;*/
+    /*z-index: 3;*/
+    /*bottom: -1px;*/
+    /*right: 0;*/
+    /*left: 0;*/
+    /*height: .3em;*/
+    /*background: hsl(220, 43%, 99%);*/
+    /*box-shadow: none;*/
+    /*content: '';*/
+}
+
+[role="tab"]:hover:is(.captured-body, .captured-body *),
+[role="tab"]:focus:is(.captured-body, .captured-body *),
+[role="tab"]:active:is(.captured-body, .captured-body *) {
+    /*outline: 0;*/
+    /*border-radius: 0;*/
+    /*color: inherit;*/
+}
+
+[role="tab"]:hover:is(.captured-body, .captured-body *)::before,
+[role="tab"]:focus:is(.captured-body, .captured-body *)::before {
+    /*border-color: hsl(20, 96%, 48%);*/
+}
+
+[role="tabpanel"]:is(.captured-body, .captured-body *) {
+    position: relative;
+    z-index: 2;
+}
+
+[role="tabpanel"]:focus:is(.captured-body, .captured-body *) {
+    outline: 0;
+}
+
+[role="tabpanel"]:focus:is(.captured-body, .captured-body *)::after {
+    position: absolute;
+    bottom: 0;
+    right: -1px;
+    left: -1px;
+    content: '';
+}
+
+[role="tabpanel"]:is(.captured-body, .captured-body *) p {
+    margin: 0;
+}
+
+[role="tabpanel"]:is(.captured-body, .captured-body *) * + p {
+    margin-top: 1em;
+}

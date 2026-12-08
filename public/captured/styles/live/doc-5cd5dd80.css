@@ -1,0 +1,2 @@
+/* scoped-for-clone v2 */
+.sinch-event:is(.captured-body, .captured-body *){clear:both;margin:0 auto;padding:.4rem .5rem;border-radius:16px;max-width:85%;line-height:1.2;display:block;align-self:center;width:fit-content}.sinch-event.animate:is(.captured-body, .captured-body *){animation:appear .3s normal forwards ease-in-out}.sinch-event:is(.captured-body, .captured-body *) p{text-align:center;margin:0;padding-block:0;color:#556b82;font-weight:400;font-size:10px;letter-spacing:.02rem;word-break:break-word;overflow-wrap:break-word;white-space:normal}

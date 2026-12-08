@@ -1,0 +1,38 @@
+:host { --udexHeroBannerMinHeight: 200px; --udexHeroBannerHeight: auto; --udexHeroBannerBackgroundImageObjectFit: contain; --udexHeroBannerVerticalLayoutBackgroundImageAlignment: bottom right; --udexHeroBannerHorizontalLayoutBackgroundImageAlignment: top right; --udexHeroBannerBackroundImageZIndex: 1; --udexHeroBannerBackroundVideoZIndex: 1; --udexHeroBannerContentZIndex: 2; --udexHeroBannerContentPaddingHorizontal: var(--udexGridXSMargins, 24px); --udexHeroBannerContentPaddingVertical: var(--udexGridXSMargins, 24px); --udexHeroBannerContentPaddingVerticalXLtoM: var(--udexSpacer56, 56px); --udexHeroBannerPaddingHorizontalLandM: var(--udexSpacer72); --udexHeroBannerPaddingHorizontalS: var(--udexSpacer48); --udexHeroBannerPaddingHorizontalXS: var(--udexSpacer24); --udexHeroBannerBackgroundVideoColor: trasparent; --udexHeroBannerContainerPosition: relative; --udexHeroBannerSlotMaxHeight: calc(100% - (2 * var(--udexHeroBannerContentPaddingHorizontal))); --udex-hero-banner-container-xl-max-width: 1432px; --udex-hero-banner-container-l-max-width: 1456px; }
+.udex-hero-banner { position: relative; container-type: inline-size; min-height: var(--udexHeroBannerMinHeight, 200px); height: var(--udexHeroBannerHeight, auto); }
+.udex-hero-banner__container { position: var(--udexHeroBannerContainerPosition); max-width: var(--udex-hero-banner-container-xl-max-width); padding: var(--udexHeroBannerContentPaddingVerticalXLtoM) var(--udexSpacer84); margin: 0px auto; height: 100%; box-sizing: border-box; }
+.udex-hero-banner--video { color: var(--udexColorNeutralWhite); justify-content: center; }
+.udex-hero-banner__background-image { position: absolute; width: 100%; height: 100%; object-fit: var(--udexHeroBannerBackgroundImageObjectFit, contain); object-position: var(--udexHeroBannerVerticalLayoutBackgroundImageAlignment, bottom right); z-index: var(--udexHeroBannerBackroundImageZIndex, 1); top: 0px; left: 0px; }
+.udex-hero-banner__background-video-wrapper { position: relative; width: 100%; padding: var(--udexHeroBannerContentPaddingVerticalXLtoM) var(--udexSpacer84); height: 100%; box-sizing: border-box; }
+.udex-hero-banner__background-video-wrapper .udex-hero-banner__background-image { display: none; }
+.udex-hero-banner__media-button:dir(rtl) { left: 0px; right: initial; }
+.udex-hero-banner__media-button:hover { cursor: pointer; background: var(--udexColorNeutralBlack70); }
+.udex-hero-banner__media-button ui5-icon { color: var(--udexColorNeutralWhite); display: flex; align-items: center; justify-content: center; height: 1.5rem; width: 1.5rem; }
+.udex-hero-banner__background-image:dir(rtl), .udex-hero-banner__background-video-overlay:dir(rtl) { transform: scaleX(-1); }
+.udex-hero-banner__background-video, .udex-hero-banner__background-video-overlay, .udex-hero-banner__media-button { display: none; }
+#udex-hero-banner__content, #udex-hero-banner__additionalContent { position: relative; display: flex; max-height: var(--udexHeroBannerSlotMaxHeight); flex-basis: 100%; flex-grow: 1; z-index: var(--udexHeroBannerContentZIndex, 2); padding: 0px; }
+.udex-hero-banner__content-container { display: flex; gap: var(--udexSpacer48, 48px); padding: 0px; }
+#udex-hero-banner__content, #udex-hero-banner__additionalContent { height: var(--udexHeroBannerHeight, auto); }
+@media (max-width: 1599px) {
+  .udex-hero-banner__container { padding: var(--udexHeroBannerContentPaddingVerticalXLtoM) var(--udexHeroBannerPaddingHorizontalLandM); max-width: var(--udex-hero-banner-container-l-max-width); }
+  .udex-hero-banner__background-video-wrapper { padding: var(--udexHeroBannerContentPaddingVerticalXLtoM) var(--udexHeroBannerPaddingHorizontalLandM); }
+}
+@media (max-width: 979px) {
+  .udex-hero-banner__container { padding: var(--udexHeroBannerContentPaddingVertical) var(--udexHeroBannerPaddingHorizontalS); max-width: 100%; }
+  .udex-hero-banner__content-container { display: flex; flex-direction: column; gap: var(--udexSpacer32, 32px); }
+  .udex-hero-banner__background-video-wrapper { padding: var(--udexHeroBannerContentPaddingVertical) var(--udexHeroBannerPaddingHorizontalS); background-color: var(--udexHeroBannerBackgroundVideoColor); }
+  .udex-hero-banner__background-video-wrapper .udex-hero-banner__background-image { display: block; }
+  .udex-hero-banner, #udex-hero-banner__content, #udex-hero-banner__additionalContent { height: auto; }
+}
+@media (max-width: 639px) {
+  .udex-hero-banner__container { max-width: 100%; padding: var(--udexHeroBannerContentPaddingVertical) var(--udexHeroBannerPaddingHorizontalXS); }
+  .udex-hero-banner__background-video-wrapper { padding: var(--udexHeroBannerContentPaddingVertical) var(--udexHeroBannerPaddingHorizontalXS); }
+  .udex-hero-banner__background-video-wrapper .udex-hero-banner__background-image { display: none; }
+}
+@media (min-width: 980px) {
+  .udex-hero-banner--video { height: 28.125rem; }
+  .udex-hero-banner__media-button { border: 3px solid var(--udexColorNeutralWhite); color: var(--udexColorNeutralWhite); background: var(--udexColorNeutralBlack40); display: flex; justify-content: center; align-items: center; border-radius: 50%; padding: 0px; width: 3rem; height: 3rem; position: absolute; bottom: 0px; right: 0px; margin: var(--udexHeroBannerContentPaddingHorizontal); z-index: 3; }
+  .udex-hero-banner__background-video { position: absolute; display: block; width: 100%; object-fit: cover; object-position: center center; height: 100%; top: 0px; left: 0px; }
+  .udex-hero-banner__background-video-overlay { position: absolute; display: block; width: 100%; height: 100%; background: linear-gradient(90deg, rgba(18, 23, 28, 0.765) 0%, rgba(18, 23, 28, 0.09) 100%); top: 0px; left: 0px; }
+  .udex-hero-banner__background-image { object-position: var(--udexHeroBannerHorizontalLayoutBackgroundImageAlignment, top right); }
+}

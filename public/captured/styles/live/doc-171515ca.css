@@ -1,0 +1,2 @@
+/* scoped-for-clone v2 */
+.fluid-width-video-wrapper:is(.captured-body, .captured-body *){width:100%;position:relative;padding:0;}.fluid-width-video-wrapper:is(.captured-body, .captured-body *) iframe,.fluid-width-video-wrapper:is(.captured-body, .captured-body *) object,.fluid-width-video-wrapper:is(.captured-body, .captured-body *) embed {position:absolute;top:0;left:0;width:100%;height:100%;}

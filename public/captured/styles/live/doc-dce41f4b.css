@@ -1,0 +1,9 @@
+/* scoped-for-clone v2 */
+.udex-media-player-dimensions:is(.captured-body, .captured-body *) {
+        width: 854px;
+        height: 479.99999999999994px;
+      }
+
+      .udex-media-player-dimensions.vjs-fluid:not(.vjs-audio-only-mode):is(.captured-body, .captured-body *) {
+        padding-top: 56.20608899297424%;
+      }

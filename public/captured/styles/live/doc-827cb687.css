@@ -1,0 +1,82 @@
+/* scoped-for-clone v2 */
+
+	.interactiveInfographic:is(.captured-body, .captured-body *) {
+		position: relative;
+		display: block;
+		width: 100%;
+	}
+	/* altering demo component layout -------------------- */
+	[data-component="Demo"]:is(.captured-body, .captured-body *) > div, [data-component-name="Demo"]:is(.captured-body, .captured-body *) > div {
+		flex-wrap: wrap;
+		justify-content: center;
+		text-align: center;
+	}
+	@media only screen and (min-width: 980px) {
+		[data-component="Demo"]:is(.captured-body, .captured-body *) > div > div, [data-component-name="Demo"]:is(.captured-body, .captured-body *) > div > div {
+			width: 66%;
+		}
+	}
+    @media screen and (max-width: 979px) {
+		[data-component="Demo"]:is(.captured-body, .captured-body *) > div > div, [data-component-name="Demo"]:is(.captured-body, .captured-body *) > div > div {
+			width: 80%;
+		}
+	}	
+    @media screen and (max-width: 639px) {
+ 		[data-component="Demo"]:is(.captured-body, .captured-body *) > div > div, [data-component-name="Demo"]:is(.captured-body, .captured-body *) > div > div {
+			width: 100%;
+		}
+	}	
+	/* custom background section --------------- */
+	/* tied to a specific section ID number */
+	/* change sections and it WILL break */
+	[data-component-id="Section_8"]:is(.captured-body, .captured-body *) > section {
+		position:relative;
+		background-color: rgb(248 245 254); /* indigo 1 @ 50% opacity */
+		overflow: hidden;
+		padding-block-end: 10rem;
+	}
+	[data-component-id="Section_8"]:is(.captured-body, .captured-body *) > section > div::after {
+		content: '';
+		position: absolute;
+		left: 0;
+		bottom: -50rem;
+		background-image: url(https://www.sap.com/content/dam/site/sapcom/infographics/visual-uplift/joule/joule-l1/demos/jewel-whole.webp);
+		background-size: contain;
+		background-repeat: no-repeat;
+		filter: blur(70px);
+		width: 100vw;
+		height: 868px;
+	}
+	[data-component-id="Section_8"]:is(.captured-body, .captured-body *) > section::before {
+		content:'';
+		position: absolute;
+		left:0;
+		top:26%;
+		background-image: url('https://www.sap.com/content/dam/site/sapcom/infographics/visual-uplift/joule/joule-l1/demos/spark-left.webp');
+		background-size:contain;
+		background-repeat:no-repeat;
+		width: 121px;
+		height: 240px;
+	}
+	[data-component-id="Section_8"]:is(.captured-body, .captured-body *) > section::after {
+		content:'';
+		position: absolute;
+		right:0;
+		top:56%;
+		background-image: url('https://www.sap.com/content/dam/site/sapcom/infographics/visual-uplift/joule/joule-l1/demos/spark-right.webp');
+		background-size:contain;
+		background-repeat:no-repeat;
+		width: 118px;
+		height: 240px;
+	}
+	/* reducing margin on text standard components in section */
+	[data-component-id="Section_8"]:is(.captured-body, .captured-body *) .textStandard.section {
+		margin-top:6rem!important;
+		margin-bottom:1rem!important;
+	}
+	@media only screen and (min-width: 980px) {
+		[data-component-id="Section_8"]:is(.captured-body, .captured-body *) .textStandard.section {
+			margin-top:6rem!important;
+			margin-bottom:1rem!important;
+		}
+	}

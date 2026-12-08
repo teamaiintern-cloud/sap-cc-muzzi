@@ -1,0 +1,3 @@
+/* scoped-for-clone v2 */
+#page.sticky-section-visible:is(.captured-body, .captured-body *){overflow:visible}
+#main.sticky-section-visible:is(.captured-body, .captured-body *){overflow:visible}

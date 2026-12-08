@@ -1,0 +1,2 @@
+/* scoped-for-clone v2 */
+@keyframes faux-glow-drift{20%{translate:-50% -50%}70%{translate:calc(-50% - 30px) calc(60px - 50%)}to{translate:-50% -50%}}@keyframes faux-glow-pulse{0%,to{opacity:.6}50%{opacity:1}}@keyframes core-pulse{0%,to{opacity:.7;transform:translate(-50%,-50%)scale(.9)}50%{opacity:1;transform:translate(-50%,-50%)scale(1)}}

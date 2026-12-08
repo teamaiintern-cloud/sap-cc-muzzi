@@ -1,0 +1,7 @@
+/* scoped-for-clone v2 */
+
+  .person-hero.ad_hide:is(.captured-body, .captured-body *) {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }

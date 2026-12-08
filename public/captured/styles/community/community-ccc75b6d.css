@@ -1,0 +1,5 @@
+.udex-input-group__content { display: flex; flex-direction: column; gap: var(--udexSpacer20); }
+.udex-input-group__item { display: inline-flex; }
+:host([orientation="Horizontal"]) .udex-input-group__content { flex-flow: wrap; column-gap: ; row-gap: var(--udexSpacer20); }
+.hidden-text { display: none; }
+udex-status-message { --udex-status-message-supporting-text-paddings: var(--udexSpacer12) 0 0; }

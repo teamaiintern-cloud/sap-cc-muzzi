@@ -1,0 +1,2 @@
+/* scoped-for-clone v2 */
+.dialog-error:is(.captured-body, .captured-body *){clear:both;float:left}.dialog-error:is(.captured-body, .captured-body *) p{color:var(--sapField_InvalidColor);margin:0;padding:.5rem .75rem;font-size:1rem;font-weight:400;line-height:1.5;background-color:var(--udexColorGrey1);border-radius:8px 8px 8px 0}

@@ -1,0 +1,17 @@
+/* scoped-for-clone v2 */
+
+.c-topics-slider:is(.captured-body, .captured-body *) .c-topic__icon img {
+width: auto;
+}
+
+
+
+.captured-body.home .c-hero-post:not(.is-style-additional-hero-banner):after {
+    content: '';
+    width: 2px;
+    height: 100%;
+    background: white;
+    top: 0;
+    right: -2px;
+    position: absolute;
+}

@@ -1,0 +1,2 @@
+/* scoped-for-clone v2 */
+.recentcomments:is(.captured-body, .captured-body *) a{display:inline !important;padding:0 !important;margin:0 !important;}

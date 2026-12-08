@@ -1,0 +1,258 @@
+/* scoped-for-clone v2 */
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) {
+  --digital-platforms-contact-us-footer-icon-color: var(
+    --udexColorGrey7,
+    #475e75
+  );
+  --digital-platforms-contact-us-link-color: var(--udexColorGrey8, #556b82);
+  --digital-platforms-contact-us-link-hover-color: var(
+    --udexColorGrey11,
+    #12171c
+  );
+  --digital-platforms-contact-us-link-active-color: var(
+    --udexColorBlue9,
+    #0057d2
+  );
+  display: block;
+  width: 100%;
+  border-radius: 0;
+  color: var(--sapShell_InteractiveTextColor);
+  box-sizing: border-box;
+  margin-inline: -24px;
+  padding-top: 0;
+  padding-bottom: 0;
+  line-height: var(--udexTypographyBodyLineHeight);
+  font-family: var(--sapFontFamily);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) a {
+  color: var(--digital-platforms-contact-us-link-color);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) a:hover {
+  color: var(--digital-platforms-contact-us-link-hover-color);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) a:active {
+  color: var(--digital-platforms-contact-us-link-active-color);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-service-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--udexSpacer20);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  padding-inline: 24px;
+  margin: 0;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile--phone {
+  align-items: flex-start;
+}
+
+@media (min-width: 980px) and (max-width: 1279px) {
+  .digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-service-container {
+    gap: var(--udexSpacer48);
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile {
+    flex: 0 1 calc((100% - 2 * var(--udexSpacer48)) / 3);
+    width: auto;
+  }
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  flex: 1 1 0;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__title {
+  color: var(--digital-platforms-contact-us-link-color);
+  cursor: pointer;
+  font-size: var(--udexTypographyBodyXSFontSize);
+  font-weight: 400;
+  text-decoration: none;
+  line-height: var(--udexTypographyBodyLineHeight);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) a.digital-platforms-contact-us-tile__title:hover {
+  color: var(--digital-platforms-contact-us-link-hover-color);
+  text-decoration: underline;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) a.digital-platforms-contact-us-tile__title:active {
+  color: var(--digital-platforms-contact-us-link-active-color);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__title--static:hover {
+  text-decoration: none;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile.digital-platforms-contact-us-tile--chat .digital-platforms-contact-us-tile__body > a.digital-platforms-contact-us-tile__title:focus:not(:focus-visible),
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile.digital-platforms-contact-us-tile--advisor .digital-platforms-contact-us-tile__body > a.digital-platforms-contact-us-tile__title:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile--phone .digital-platforms-contact-us-tile__title {
+  display: none;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__title--static {
+  cursor: default;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__icon {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  margin-inline-end: 16px;
+  color: var(--digital-platforms-contact-us-footer-icon-color);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__icon svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: 4px;
+  color: var(--digital-platforms-contact-us-footer-icon-color);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__icon--image {
+  position: relative;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__icon--image::before {
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: 4px;
+  background-color: var(--digital-platforms-contact-us-footer-icon-color);
+  content: '';
+  -webkit-mask-image: var(--digital-platforms-contact-us-footer-icon-image);
+  mask-image: var(--digital-platforms-contact-us-footer-icon-image);
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-tile__icon-image {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__invitation {
+  display: none;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__country {
+  color: var(--sapShell_InteractiveTextColor);
+  font-size: var(--udexTypographyBodyXSFontSize);
+  margin: 0;
+  line-height: var(--udexTypographyBodyLineHeight);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__phone-second {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0;
+  justify-content: flex-start;
+  margin: 0;
+  line-height: var(--udexTypographyHeadingLineHeight);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__country--second {
+  padding-top: var(--udexSpacer20);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__phone {
+  color: var(--digital-platforms-contact-us-link-color);
+  font-size: var(--udexTypographyBodyLFontSize);
+  font-weight: 500;
+  margin-top: var(--udexSpacer2);
+  text-decoration: none;
+  display: block;
+  line-height: var(--udexTypographyHeadingLineHeight);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__phone-second .digital-platforms-contact-us-call-container__phone {
+  display: inline;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__phone-divider {
+  padding-inline: var(--udexSpacer4);
+  font-size: var(--udexTypographyBodyLFontSize);
+  font-weight: 500;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__phone:hover {
+  color: var(--digital-platforms-contact-us-link-hover-color);
+  text-decoration: underline;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__phone:active {
+  color: var(--digital-platforms-contact-us-link-active-color);
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__hours {
+  color: var(--sapShell_InteractiveTextColor);
+  font-size: var(--udexTypographyBodyXXSFontSize);
+  font-weight: 400;
+  padding-top: var(--udexSpacer2);
+  margin: 0;
+  line-height: var(--udexTypographyBodyLineHeight);
+  overflow-wrap: break-word;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__hours p {
+  margin: 0;
+  font-weight: 400;
+  overflow-wrap: break-word;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__hours span,
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__hours a {
+  font-weight: 400;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__hours strong,
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__hours b {
+  font-weight: 700;
+}
+
+.digital-platforms-contact-us-footer-contact:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__hours a {
+  text-decoration: underline;
+  overflow-wrap: break-word;
+}
+
+.digital-platforms-contact-us-footer-contact[dir='rtl']:is(.captured-body, .captured-body *) .digital-platforms-contact-us-call-container__phone {
+  display: inline-block;
+  font-family: '72 Brand Variable', var(--sapFontFamily);
+}

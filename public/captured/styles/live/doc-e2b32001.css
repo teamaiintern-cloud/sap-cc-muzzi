@@ -1,0 +1,4 @@
+/* scoped-for-clone v2 */
+
+img:is([sizes=auto i],[sizes^="auto," i]):is(.captured-body, .captured-body *){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */

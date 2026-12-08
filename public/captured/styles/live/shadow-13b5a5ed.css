@@ -1,0 +1,113 @@
+:host { --udex-input-color-standard-default-border: var(--sapField_BorderColor, var(--udexColorGrey6)); --udex-input-color-standard-default-label: var(--sapField_PlaceholderTextColor, var(--udexColorGrey7)); --udex-input-color-standard-default-supporting-text: var(--sapField_PlaceholderTextColor, var(--udexColorGrey7)); --udex-input-color-standard-default-typed-text: var(--sapField_TextColor, var(--udexColorGrey9)); --udex-input-color-standard-default-background-light: var(--sapField_Background, var(--udexColorNeutralWhite)); --udex-input-color-standard-hover-border: var(--sapField_Hover_BorderColor, var(--udexColorBlue6)); --udex-input-color-standard-active-border: var(--sapField_Active_BorderColor, var(--udexColorBlue9)); --udex-input-color-error-default-border: var(--udexColorRed6, #EE3939); --udex-input-color-error-hover-border: var(--sapField_InvalidColor, var(--udexColorRed7)); --udex-input-color-error-active-border: var(--udexColorRed9, #840606); --udex-input-color-error-default-supporting-text: var(--sapField_InvalidColor, var(--udexColorRed7)); --udex-input-color-warning-default-border: var(--udexColorMango6, #E76500); --udex-input-color-warning-hover-border: var(--sapField_WarningColor, var(--udexColorMango7)); --udex-input-color-warning-active-border: var(--udexColorMango9, #8D2A00); --udex-input-color-warning-default-supporting-text: var(--sapField_WarningColor, var(--udexColorMango7)); --udex-input-color-success-default-border: var(--udexColorGreen6, #36A41D); --udex-input-color-success-hover-border: var(--sapField_SuccessColor, var(--udexColorGreen7)); --udex-input-color-success-active-border: var(--udexColorGreen9, #1E592F); --udex-input-color-success-default-supporting-text: var(--sapField_SuccessColor, var(--udexColorGreen7)); --udex-input-color-disabled-border: var(--udexColorGrey6, #5B738B); --udex-input-color-disabled-label: var(--sapField_PlaceholderTextColor, var(--udexColorGrey7)); --udex-input-color-read-only-default-border: var(--sapField_ReadOnly_BorderColor, var(--udexColorGrey6)); --udex-input-color-read-only-default-background: var(--sapField_ReadOnly_Background, var(--udexColorGrey2)); --udex-input-padding: 0 var(--udexSpacer12, 12px); --udex-input-min-width-xs-and-s: 100%; --udex-input-max-width: 100%; }
+.udex-text-field__wrap { display: flex; position: relative; border-radius: var(--udexRadiusXS, 4px); border: 1px solid var(--udex-input-color-standard-default-border); background-color: var(--udex-input-color-standard-default-background-light); }
+.udex-text-field__wrap:hover { border-color: var(--udex-input-color-standard-hover-border); }
+.udex-text-field__container { position: relative; font-family: var(--sapFontFamily, sans-serif); max-width: var(--udex-input-max-width); width: 100%; }
+@media (width < 640px) {
+  .udex-text-field__container { min-width: var(--udex-input-min-width-xs-and-s); }
+}
+:host([disabled]) .udex-text-field__container { opacity: var(--sapContent_DisabledOpacity); }
+.udex-text-field__input { width: 100%; height: 40px; font-size: var(--sapProgress_FontSize, 16px); font-family: inherit; line-height: 24px; color: var(--udex-input-color-standard-default-typed-text); padding: var(--udex-input-padding); border-radius: var(--udexRadiusXS, 4px); box-sizing: border-box; font-weight: var(--udexTypographyFontWeightRegular, 400); background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; text-overflow: ellipsis; }
+.udex-text-field__input:focus { outline: none; }
+:host(:not([_is-touched]):not([aria-expanded="true"])[active]) .udex-text-field__wrap::before { content: ""; position: absolute; z-index: var(--udexZIndexNegative, -1); inset: -5px; border: 2px solid var(--udexColorBlue10); border-radius: var(--udexRadiusS, 6px); }
+.udex-text-field__wrap[open], :host([active]) .udex-text-field__wrap { border-color: var(--udex-input-color-standard-active-border); outline: 0px; }
+.udex-text-field__wrap[open]:hover { border-color: var(--udex-input-color-standard-active-border); }
+:host([disabled]) .udex-text-field__wrap { border-color: var(--udex-input-color-disabled-border); background-color: var(--udex-input-color-standard-default-background-light); }
+:host([readonly]) .udex-text-field__wrap { border-color: var(--udex-input-color-read-only-default-border); background-color: var(--udex-input-color-read-only-default-background); }
+:host([value-state="Success"][displayonly]) .udex-text-field__wrap, :host([value-state="Warning"][displayonly]) .udex-text-field__wrap, :host([value-state="Error"][displayonly]) .udex-text-field__wrap { border: 0px; background-color: transparent; font-family: inherit; }
+:host([displayonly]) .udex-text-field__wrap[open], :host([displayonly]) .udex-text-field__wrap { outline: 0px; background-color: transparent; border-color: transparent; }
+:host([displayonly][value-state="Success"]) .udex-text-field__wrap:hover, :host([displayonly][value-state="Warning"]) .udex-text-field__wrap:hover, :host([displayonly][value-state="Error"]) .udex-text-field__wrap:hover { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
+:host([value-state="Error"]) .udex-text-field__wrap { border: 1px solid var(--udex-input-color-error-default-border); }
+:host([value-state="Error"]) .udex-text-field__wrap:hover { border: 1px solid var(--udex-input-color-error-hover-border); }
+:host([value-state="Error"]) .udex-text-field__wrap[open], :host([value-state="Error"][active]) .udex-text-field__wrap { border: 1px solid var(--udex-input-color-error-active-border); outline: 0px; }
+:host([value-state="Warning"]) .udex-text-field__wrap { border: 1px solid var(--udex-input-color-warning-default-border); }
+:host([value-state="Warning"]) .udex-text-field__wrap:hover { border: 1px solid var(--udex-input-color-warning-hover-border); }
+:host([value-state="Warning"]) .udex-text-field__wrap[open], :host([value-state="Warning"][active]) .udex-text-field__wrap { border: 1px solid var(--udex-input-color-warning-active-border); outline: 0px; }
+:host([value-state="Success"]) .udex-text-field__wrap { border: 1px solid var(--udex-input-color-success-default-border); }
+:host([value-state="Success"]) .udex-text-field__wrap:hover { border: 1px solid var(--udex-input-color-success-hover-border); }
+:host([value-state="Success"]) .udex-text-field__wrap[open], :host([value-state="Success"][active]) .udex-text-field__wrap { border: 1px solid var(--udex-input-color-success-active-border); outline: 0px; }
+.udex-text-field__label { position: absolute; z-index: 2; color: var(--udex-input-color-standard-default-label); transition: transform 0.15s ease-out, font-size 0.15s ease-out; line-height: 24px; font-weight: var(--udexTypographyFontWeightRegular, 400); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: calc(100% - var(--udexSpacer12) * 2); padding: 0 var(--udexSpacer4); }
+.udex-text-field__container:dir(rtl) .udex-text-field__icon-container { left: 1px; right: auto; }
+.udex-text-field__container:dir(ltr) .udex-text-field__label, .udex-text-field__container:dir(rtl) .udex-text-field__label { top: 9px; }
+.udex-text-field__container:dir(ltr) .udex-text-field__label { left: var(--udexSpacer8); }
+.udex-text-field__container:dir(rtl) .udex-text-field__label { right: var(--udexSpacer8); left: auto; }
+.udex-text-field__label.udex-text-field__label_active, :host:has(.udex-text-field__input:-webkit-autofill) .udex-text-field__label { line-height: 18px; transform: translateY(-110%); font-size: 12px; background: var(--udex-input-color-standard-default-background-light); }
+:host([readonly]) .udex-text-field__label.udex-text-field__label_active { background: linear-gradient(var(--udex-input-color-standard-default-background-light) 65%,var(--udex-input-color-read-only-default-background) 65%); }
+:host([displayonly][readonly]) .udex-text-field__label.udex-text-field__label_active, :host([displayonly]) .udex-text-field__label.udex-text-field__label_active { background: none; }
+:host([disabled]) .udex-text-field__label { color: var(--udex-input-color-disabled-label); }
+.udex-text-field__icon-container { --sapContent_DisabledOpacity: 1; --sapButton_BorderWidth: 0 0 0 1px; --udex-control-button-large-height: 40px; --udex-control-button-large-width: 40px; position: relative; padding: var(--udexSpacer4, 4px); }
+:host(:dir(rtl):not([readonly]):not([displayonly]):not([disabled])) .udex-text-field__wrap:hover .udex-text-field__icon-container { --udex-control-button-border-color: var(--udexColorGrey4, #A9B4BE); --sapButton_BorderWidth: 0 1px 0 0; }
+:host(:dir(rtl):not([readonly]):not([displayonly]):not([disabled])) .udex-text-field__wrap .udex-text-field__icon-container { --sapButton_BorderWidth: 0 1px 0 0; }
+.udex-text-field__supporting-text { font-size: 12px; line-height: 18px; color: var(--udex-input-color-standard-default-supporting-text); padding: 4px 12px; display: block; position: relative; }
+:host([value-state="Error"]) .udex-text-field__supporting-text { color: var(--udex-input-color-error-default-supporting-text); }
+:host([value-state="Warning"]) .udex-text-field__supporting-text { color: var(--udex-input-color-warning-default-supporting-text); }
+:host([value-state="Success"]) .udex-text-field__supporting-text { color: var(--udex-input-color-success-default-supporting-text); }
+.udex-text-field__icon { color: inherit; vertical-align: top; margin-inline-end: var(--udexSpacer4, 4px); }
+.udex-text-field__supporting-text-icon { color: inherit; vertical-align: top; margin-inline-end: var(--udexSpacer4, 4px); width: var(--sapContent_IconHeight, 16px); height: var(--sapContent_IconHeight, 16px); }
+.udex-text-field__input[type="number"]::-webkit-outer-spin-button, .udex-text-field__input[type="number"]::-webkit-inner-spin-button { appearance: none; margin: 0px; }
+.udex-text-field__input[type="number"] { appearance: textfield; }
+.hidden-text { display: none; }
+:host([displayonly][mode="MultiSelect"]) .udex-text-field__input { min-width: inherit; }
+:host([mode="MultiSelect"]) .udex-text-field__input { min-width: 20%; }
+.udex-tag-group + .udex-text-field__input .udex-text-field__text-holder { inset: 0 var(--udexSpacer12) 0 1px; }
+.udex-tag-group + .udex-text-field__input .udex-text-field__search { padding: var(--udexSpacer8) var(--udexSpacer12) var(--udexSpacer8) 0; }
+.udex-text-field__wrap { align-items: center; }
+.udex-tag-group { display: flex; max-width: 70%; }
+:host([displayonly]) .udex-tag-group { margin-inline-start: calc(var(--udexSpacer20)* -1); max-width: 100%; }
+.udex-truncatable-tag-content { display: flex; align-items: center; padding: var(--udexSpacer12, 12px); }
+.udex-truncatable-tag-content__label { font-size: var(--udexTypographyBodySFontSize); font-family: var(--sapFontFamily); font-weight: var(--udexTypographyFontWeightRegular); line-height: var(--udexTypographyBodyLineHeight); padding-inline-end: var(--udexSpacer8, 8px); color: var(--udexColorGrey9, #223548); }
+.udex-truncatable-tag-content__icon { min-width: 1.2rem; height: 1.2rem; font-size: 1.5rem; fill: var(--udexColorBlue7, #0070F2); cursor: pointer; }
+::slotted([slot="footer"]) { height: auto; }
+:host([_navigating]) .udex-text-field__wrap::before { content: none; }
+:host([_navigating]) .udex-text-field__wrap { outline: none; border-color: var(--udex-input-color-standard-active-border); }
+:host { --udex-select-box-popover-min-width: 0px; --udex-select-box-popover-shadow: var(--sapContent_Shadow1, 0 2px 8px 0 rgba(34,54,73,.3)); --udex-select-box-popover-border-color: var(--sapField_BorderColor, var(--udexColorGrey6)); --udex-select-box-popover-border-width: var(--sapElement_BorderWidth, 1px); --udex-select-box-popover-border-radius: var(--udexRadiusM, 8px); --udex-select-box-input-color-typed-text: var(--sapField_TextColor, var(--udexColorGrey9)); --udex-select-box-input-background: var(--sapField_Background, var(--udexColorNeutralWhite)); --udex-select-box-input-autocomplete-background: transparent; }
+:host([displayonly]) .udex-text-field__search, :host([readonly]) .udex-text-field__search, :host([disabled]) .udex-text-field__search, :host([disabled]) .udex-text-field__trigger, :host([readonly]) .udex-text-field__trigger { cursor: inherit; }
+:host([mode="SingleSelect"]) .udex-text-field__input { position: relative; }
+:host([_focused]) .udex-text-field__wrap::before, :host([_open]) .udex-text-field__wrap::before { content: ""; position: absolute; inset: -5px; border: 2px solid var(--udexColorBlue10); border-radius: var(--udexRadiusXS); pointer-events: none; }
+:host([readonly]) .udex-text-field__search { background: inherit; border: inherit; }
+.udex-text-field__input:not([readonly]):not([disabled]) .udex-text-field__trigger:hover { border-left: 1px solid var(--udexColorGrey4, #A9B4BE); }
+.udex-text-field__input[open]:not([readonly]):not([disabled]) .udex-text-field__trigger:hover, .udex-text-field__input[open]:not([readonly]) .udex-text-field__trigger { border-left: 1px solid var(--udexColorBlue4, #89D1FF); cursor: pointer; }
+:host(:dir(rtl)) .udex-text-field__input:not([readonly]) .udex-text-field__trigger:hover { border-right: 1px solid var(--udexColorGrey4, #A9B4BE); border-left-width: medium; border-left-style: none; border-left-color: currentcolor; }
+:host(:dir(rtl)) .udex-text-field__input[open]:not([readonly]) .udex-text-field__trigger { border-right: 1px solid var(--udexColorBlue4, #89D1FF); border-left-width: medium; border-left-style: none; border-left-color: currentcolor; }
+:host([value-state="Error"]) .udex-text-field__input[open] .udex-text-field__trigger:hover, :host([value-state="Error"]) .udex-text-field__input[open] .udex-text-field__trigger { border-left: 1px solid var(--udexColorRed4, #FF8CB2); color: var(--udexColorRed9, #840606); }
+:host([value-state="Error"]:dir(rtl)) .udex-text-field__input[open] .udex-text-field__trigger { border-right: 1px solid var(--udexColorRed4, #FF8CB2); color: var(--udexColorRed9, #840606); border-left-width: medium; border-left-style: none; border-left-color: currentcolor; }
+:host([value-state="Success"]) .udex-text-field__input[open] .udex-text-field__trigger:hover, :host([value-state="Success"]) .udex-text-field__input[open] .udex-text-field__trigger { border-left: 1px solid var(--udexColorGreen6, #36a41d); color: var(--udexColorGreen9, #1E592F); }
+:host([value-state="Success"]:dir(rtl)) .udex-text-field__input[open] .udex-text-field__trigger { border-right: 1px solid var(--udexColorGreen6, #36a41d); color: var(--udexColorGreen9, #1E592F); border-left-width: medium; border-left-style: none; border-left-color: currentcolor; }
+:host([value-state="Warning"]) .udex-text-field__input[open] .udex-text-field__trigger:hover, :host([value-state="Warning"]) .udex-text-field__input[open] .udex-text-field__trigger { border-left: 1px solid var(--udexColorMango6, #E76500); color: var(--udexColorMango9, #8D2A00); }
+:host([value-state="Warning"]:dir(rtl)) .udex-text-field__input[open] .udex-text-field__trigger { border-right: 1px solid var(--udexColorMango6, #E76500); color: var(--udexColorMango9, #8D2A00); border-left-width: medium; border-left-style: none; border-left-color: currentcolor; }
+.udex-text-field__trigger:hover, :host([mode="SingleSelect"]:not([readonly]):not([displayonly]):not([disabled])) .udex-text-field__container:hover { cursor: pointer; }
+:host([mode="SingleSelect"]) .udex-text-field__search { position: absolute; inset: 0px 42px 0px 0px; }
+.udex-text-field__holder { height: 100%; width: 100%; position: relative; }
+.udex-text-field__label { pointer-events: none; max-width: calc(100% - 56px); }
+.udex-text-field__label_active { position: absolute; top: 9px; left: 12px; }
+.udex-text-field__input { display: flex; align-items: center; padding: 0px; }
+.udex-text-field__trigger { display: flex; align-items: center; justify-content: center; background: none; border-style: solid; box-sizing: border-box; border-width: var(--sapButton_BorderWidth); border-color: transparent; border-radius: var(--udexRadiusXS); padding: var(--udexSpacer4); z-index: var(--udexZIndex1, 1); height: 42px; width: 42px; min-width: 42px; color: var(--udexColorGrey7, #475E75); outline: none; }
+:host([mode="SingleSelect"]) .udex-text-field__trigger { margin-inline-start: auto; }
+:host([_open]) .udex-text-field__trigger [ui5-icon] { transform: rotate(180deg); }
+.udex-text-field__trigger [ui5-icon] { height: 18px; width: 18px; color: inherit; }
+.udex-text-field__text-holder { background: var(--udex-select-box-input-background); position: absolute; inset: 0px 13px; padding: var(--udexSpacer8) 0; pointer-events: none; z-index: var(--udexZIndex1, 1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+:host([readonly]) .udex-text-field__text-holder { background: inherit; }
+.udex-text-field__single-label { text-overflow: ellipsis; overflow: hidden; white-space: nowrap; background-color: var(--udex-select-box-input-autocomplete-background); }
+.udex-text-field__single-label b { font-weight: 400; }
+:host .udex-text-field__input[open] .udex-text-field__trigger { color: var(--udexColorBlue9, #0040B0); }
+.udex-select-box__dropdown { --udex-dropdown-pane-min-width: var(--udex-select-box-popover-min-width); width: var(--udex-dropdown-pane-width); border: var(--udex-select-box-popover-border-width) solid var(--udex-select-box-popover-border-color); border-radius: var(--udex-select-box-popover-border-radius); box-shadow: var(--udex-select-box-popover-shadow); }
+.udex-select-box__dropdown::part(content) { padding: 0px; overflow: auto; }
+.udex-select-box__dropdown::part(footer) { justify-content: flex-start; background: none; padding: var(--udexSpacer16, 16px) var(--udexSpacer12, 12px) var(--udexSpacer16, 16px) var(--udexSpacer16, 16px); border-color: var(--udex-select-box-popover-border-color); }
+.udex-text-field__search { font-family: var(--sapFontFamily); font-size: 16px; line-height: 24px; display: block; color: var(--udex-select-box-input-color-typed-text); padding: var(--udexSpacer8) var(--udexSpacer12); box-sizing: border-box; font-weight: var(--udexTypographyFontWeightRegular, 400); background: var(--udex-select-box-input-background); border-radius: var(--udexRadiusXS); cursor: pointer; border: 0px; width: 100%; }
+.udex-text-field__trigger:focus, .udex-text-field__search:focus { outline: none; }
+@media (width < 640px) {
+  .udex-select-box__dropdown { --udex-dropdown-pane-min-width-xs: var(--udex-select-box-popover-min-width); }
+}
+:host([prevent-page-scroll]) [ui5-popover]::part(content) { overscroll-behavior: contain; }
+[udex-list-item]::part(checkbox) { pointer-events: none; }
+.udex-searchable-list__header { display: block; }
+.udex-searchable-list__header:only-child, .udex-searchable-list__header.udex-searchable-list__header_no-margin { margin-top: 0px; }
+.udex-busy-indicator { padding-block: var(--udexSpacer32, 32px); margin: 0px auto; display: block; }
+.udex-filter-menu__search + .udex-busy-indicator { padding-top: 0px; }
+.hidden { position: absolute; width: 0px; height: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); border: 0px; padding: 0px; }
+.udex-no-result { font-family: var(--sapFontFamily); font-weight: var(--udexTypographyFontWeightRegular, 400); font-size: var(--udexTypographyBodyXSFontSize, 14px); line-height: var(--udexTypographyBodyLineHeight, 1.5); color: var(--sapContent_TitleColor, #000000); padding: var(--udexSpacer16, 16px) var(--udexSpacer12, 12px) var(--udexSpacer16, 16px); text-align: center; }
+[ui5-illustrated-message] { padding: 0 0 var(--udexSpacer4, 4px); min-height: 0px; }
+::part(content)::-webkit-scrollbar:vertical, ::-webkit-scrollbar:vertical { width: calc(var(--sapScrollBar_Dimension) + 4px); }
+::part(content)::-webkit-scrollbar, ::-webkit-scrollbar { background-color: var(--sapScrollBar_TrackColor); border-left-width: medium; border-left-style: none; border-left-color: currentcolor; }
+::part(content)::-webkit-scrollbar-thumb, ::-webkit-scrollbar-thumb { background-color: var(--sapScrollBar_FaceColor); border: 4px solid var(--sapScrollBar_TrackColor); border-radius: 8px; }
+::part(content)::-webkit-scrollbar-thumb:hover, ::-webkit-scrollbar-thumb:hover { border: 2px solid var(--sapScrollBar_TrackColor); background-color: var(--sapScrollBar_Hover_FaceColor); }
+::part(content)::-webkit-scrollbar-corner, ::-webkit-scrollbar-corner { background-color: var(--sapScrollBar_TrackColor); }

@@ -1,0 +1,700 @@
+<link rel="stylesheet" href="https://community.sap.com/skins/2061141/b7edf49b5577a545e15abe53775466ad/sapglow.css">
+<link rel="stylesheet" href="https://community.sap.com/html/@F29E03718864DE2E89353DC9E96C0CEF/assets/prism-kh.css">
+<link rel="stylesheet" href="https://contextualnavigation.api.community.sap.com/static/1.47.5/cxs-designsystem/cxs-designsystem.css">
+<link rel="stylesheet" href="/assets/event-organizer-base.css">
+<!--style:75239b3d123b3b67-->
+<link rel="stylesheet" href="/assets/event-organizer-grid.css">
+<link rel="stylesheet" href="/assets/event-organizer-components.css">
+
+
+
+<div id="__next"><div id="page"><div id="main"><div class="PageShell_root__KRpA4"><div class="custom-local-header-wrapper">
+    <header class="custom-local-header">
+        <section class="logo-navigation">
+            <div class="logo-link">
+                <a class="logo" href="/"><img src="data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNDEyLjM4IDIwNCI+PGRlZnM+PHN0eWxlPi5jbHMtMSwuY2xzLTJ7ZmlsbC1ydWxlOmV2ZW5vZGQ7fS5jbHMtMXtmaWxsOnVybCgjbGluZWFyLWdyYWRpZW50KTt9LmNscy0ye2ZpbGw6I2ZmZjt9PC9zdHlsZT48bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudCIgeDE9IjIwNi4xOSIgeDI9IjIwNi4xOSIgeTI9IjIwNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzAwYjhmMSIvPjxzdG9wIG9mZnNldD0iMC4wMiIgc3RvcC1jb2xvcj0iIzAxYjZmMCIvPjxzdG9wIG9mZnNldD0iMC4zMSIgc3RvcC1jb2xvcj0iIzBkOTBkOSIvPjxzdG9wIG9mZnNldD0iMC41OCIgc3RvcC1jb2xvcj0iIzE3NzVjOCIvPjxzdG9wIG9mZnNldD0iMC44MiIgc3RvcC1jb2xvcj0iIzFjNjViZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzFlNWZiYiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjx0aXRsZT5TQVBfZ3JhZF9SX3Njcm5fWmVpY2hlbmZsw6RjaGUgMTwvdGl0bGU+PHBvbHlsaW5lIGNsYXNzPSJjbHMtMSIgcG9pbnRzPSIwIDIwNCAyMDguNDEgMjA0IDQxMi4zOCAwIDAgMCAwIDIwNCIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTI0NC43MywzOC4zNmwtNDAuNiwwdjk2LjUyTDE2OC42NywzOC4zM0gxMzMuNTFsLTMwLjI3LDgwLjcyQzEwMCw5OC43LDc5LDkxLjY3LDYyLjQsODYuNCw1MS40Niw4Mi44OSwzOS44NSw3Ny43Miw0MCw3MmMuMDktNC42OCw2LjIzLTksMTguMzgtOC4zOCw4LjE3LjQzLDE1LjM3LDEuMDksMjkuNzEsOGwxNC4xLTI0LjU1Qzg5LjA2LDQwLjQyLDcxLDM2LjIxLDU2LjE3LDM2LjE5aC0uMDljLTE3LjI4LDAtMzEuNjgsNS42LTQwLjYsMTQuODNBMzQuMjMsMzQuMjMsMCwwLDAsNS43Nyw3NC43QzUuNTQsODcuMTUsMTAuMTEsOTYsMTkuNzEsMTAzYzguMSw1Ljk0LDE4LjQ2LDkuNzksMjcuNiwxMi42MiwxMS4yNywzLjQ5LDIwLjQ3LDYuNTMsMjAuMzYsMTNBOS41Nyw5LjU3LDAsMCwxLDY1LDEzNWMtMi44MSwyLjktNy4xMyw0LTEzLjA5LDQuMS0xMS40OS4yNC0yMC0xLjU2LTMzLjYxLTkuNTlMNS43NywxNTQuNDJhOTMuNzcsOTMuNzcsMCwwLDAsNDYsMTIuMjJsMi4xMSwwYzE0LjI0LS4yNSwyNS43NC00LjMxLDM0LjkyLTExLjcxLjUzLS40MSwxLS44NCwxLjQ5LTEuMjhMODYuMTcsMTY0LjVIMTIzbDYuMTktMTguODJhNjcuNDYsNjcuNDYsMCwwLDAsMjEuNjgsMy40Myw2OC4zMyw2OC4zMywwLDAsMCwyMS4xNi0zLjI1bDYsMTguNjRoNjAuMTR2LTM5aDEzLjExYzMxLjcxLDAsNTAuNDYtMTYuMTUsNTAuNDYtNDMuMkMzMDEuNzQsNTIuMTksMjgzLjUyLDM4LjM2LDI0NC43MywzOC4zNlpNMTUwLjkxLDEyMWEzNi45MywzNi45MywwLDAsMS0xMy0yLjI4bDEyLjg3LTQwLjU5SDE1MWwxMi42NSw0MC43MUEzOC41LDM4LjUsMCwwLDEsMTUwLjkxLDEyMVptOTYuMi0yMy4zM2gtOC45NFY2NC45MWg4Ljk0YzExLjkzLDAsMjEuNDQsNCwyMS40NCwxNi4xNCwwLDEyLjYtOS41MSwxNi41Ny0yMS40NCwxNi41NyIvPjwvc3ZnPg=="></a>
+                <a class="link" href="/community">Community</a>
+            </div>
+            <div class="navigation">
+                <ul>			<li class="has-submenu ">
+				<a href="#">Products and Technology</a>
+					<div class="sub-menu" style="grid-template-columns: 250px 250px;">
+							<div class="menu-body">
+									<h3>By Category</h3>
+								<ul>
+										<li>
+											<a href="/t5/crm-and-customer-experience/ct-p/crm">CRM and Customer Experience</a>
+										</li>
+										<li>
+											<a href="/t5/enterprise-resource-planning/ct-p/erp">Enterprise Resource Planning</a>
+										</li>
+										<li>
+											<a href="/t5/financial-management/ct-p/financial-management">Financial Management</a>
+										</li>
+										<li>
+											<a href="/t5/human-capital-management/ct-p/hcm">Human Capital Management</a>
+										</li>
+										<li>
+											<a href="/t5/product-lifecycle-management/ct-p/plm">Product Lifecycle Management</a>
+										</li>
+										<li>
+											<a href="/t5/spend-management/ct-p/spend-management">Spend Management</a>
+										</li>
+										<li>
+											<a href="/t5/supply-chain-management/ct-p/scm">Supply Chain Management</a>
+										</li>
+										<li>
+											<a href="/t5/technology/ct-p/technology">Technology</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>Related Content</h3>
+								<ul>
+										<li>
+											<a href="/t5/all-sap-community-blogs/ct-p/all-blogs">All Blogs</a>
+										</li>
+										<li>
+											<a href="/t5/questions-about-sap-websites/qa-p/website-questions">Questions about SAP Websites</a>
+										</li>
+										<li>
+											<a href="/t5/blogs-about-sap-websites/bg-p/website-blog">Blogs about SAP Websites</a>
+										</li>
+										<li>
+											<a href="/t5/all-sap-managed-tags/ct-p/managed-tags">All SAP Managed Tags</a>
+										</li>
+										<li>
+											<a href="/t5/archived-content/ct-p/archive">Archived Content</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			
+			<li class=" ">
+				<a href="/t5/groups/ct-p/groups">Groups</a>
+			</li>
+			<li class="has-submenu ">
+				<a href="#">Developers</a>
+					<div class="sub-menu" style="grid-template-columns: 250px 250px;">
+							<div class="menu-body">
+									<h3>Forums</h3>
+								<ul>
+										<li>
+											<a href="/t5/abap/gh-p/abap">ABAP</a>
+										</li>
+										<li>
+											<a href="/t5/artificial-intelligence-and-machine-learning/gh-p/ai">Artificial Intelligence</a>
+										</li>
+										<li>
+											<a href="/t5/sap-cap/gh-p/cap">CAP</a>
+										</li>
+										<li>
+											<a href="/t5/data-and-analytics/gh-p/data-analytics">Data and Analytics</a>
+										</li>
+										<li>
+											<a href="/t5/devops-and-system-administration/gh-p/devops-sysadmin">DevOps and System Administration</a>
+										</li>
+										<li>
+											<a href="/t5/frontend-ui5-sap-fiori/gh-p/frontend-ui5-fiori">Frontend / UI5 / Fiori</a>
+										</li>
+										<li>
+											<a href="/t5/integration/gh-p/integration">Integration</a>
+										</li>
+										<li>
+											<a href="/t5/tooling-build/gh-p/tooling">Tooling (+ Build)</a>
+										</li>
+										<li>
+											<a href="/t5/developer-news/bg-p/developer-news">Developer News</a>
+										</li>
+										<li>
+											<a href="/t5/developers/ct-p/developers">All Developer Forums</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>Related Resources</h3>
+								<ul>
+										<li>
+											<a href="/learning">Learning</a>
+										</li>
+										<li>
+											<a href="/t5/developer-tutorials/ct-p/tutorials">Tutorials</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			<li class=" ">
+				<a href="/community/resources/partners">Partners</a>
+			</li>
+			<li class="has-submenu ">
+				<a href="#">Events</a>
+					<div class="sub-menu" style="grid-template-columns: 250px;">
+							<div class="menu-body">
+								<ul>
+										<li>
+											<a href="/community/events/event-organizer">Become an Event Organizer</a>
+										</li>
+										<li>
+											<a href="/t5/application-lifecycle-management/eb-p/alm-events">Application Lifecycle Management</a>
+										</li>
+										<li>
+											<a href="/t5/devtoberfest/eb-p/devtoberfest-events">Devtoberfest</a>
+										</li>
+										<li>
+											<a href="/t5/industries/eb-p/industries">Industries</a>
+										</li>
+										<li>
+											<a href="/t5/sap-codejam/eb-p/codejam-events">SAP CodeJam</a>
+										</li>
+										<li>
+											<a href="/t5/sap-community/eb-p/community-events">SAP Community</a>
+										</li>
+										<li>
+											<a href="/t5/sap-successfactors/eb-p/successfactorsevents">SAP SuccessFactors</a>
+										</li>
+										<li>
+											<a href="/t5/user-groups/eb-p/user-groups">User Groups</a>
+										</li>
+										<li>
+											<a href="/t5/events/ct-p/events">All Location Events</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			<li class="has-submenu ">
+				<a href="#">Help Center</a>
+					<div class="sub-menu" style="grid-template-columns: 250px;">
+							<div class="menu-body">
+								<ul>
+										<li>
+											<a href="/t5/what-s-new/bg-p/whats-new">What's New</a>
+										</li>
+										<li>
+											<a href="/t5/welcome-corner/gh-p/welcome-corner">Welcome Corner</a>
+										</li>
+										<li>
+											<a href="/t5/help/faqpage">FAQs</a>
+										</li>
+										<li>
+											<a href="/community/help/resources">Help Resources</a>
+										</li>
+										<li>
+											<a href="/community/help/legal-resources">Legal Resources</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+			<li class=" ">
+				<a href="/community/topics">Topic Pages</a>
+			</li>
+</ul>
+				<div class="desktop-sap-search">
+	<input class="execute-search" placeholder="Search the SAP Community" aria-label="Search">
+	<button class="execute-search">
+		<svg viewBox="0 0 18 17" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+			<path d="M17.1914 15.3281C17.3555 15.4922 17.4375 15.7031 17.4375 15.9609C17.4375 16.2188 17.3438 16.4414 17.1562 16.6289C16.9922 16.793 16.7812 16.875 16.5234 16.875C16.2656 16.875 16.0547 16.793 15.8906 16.6289L12.375 13.1133C11.7656 13.582 11.0742 13.957 10.3008 14.2383C9.55078 14.4961 8.74219 14.625 7.875 14.625C6.84375 14.625 5.88281 14.4375 4.99219 14.0625C4.10156 13.6875 3.32812 13.1719 2.67188 12.5156C2.01562 11.8594 1.5 11.0859 1.125 10.1953C0.75 9.30469 0.5625 8.34375 0.5625 7.3125C0.5625 6.28125 0.75 5.32031 1.125 4.42969C1.5 3.53906 2.01562 2.76562 2.67188 2.10938C3.32812 1.45312 4.10156 0.9375 4.99219 0.5625C5.88281 0.1875 6.84375 0 7.875 0C8.90625 0 9.86719 0.1875 10.7578 0.5625C11.6484 0.9375 12.4219 1.45312 13.0781 2.10938C13.7344 2.76562 14.25 3.53906 14.625 4.42969C15 5.32031 15.1875 6.28125 15.1875 7.3125C15.1875 8.17969 15.0469 9 14.7656 9.77344C14.5078 10.5234 14.1445 11.2031 13.6758 11.8125L17.1914 15.3281ZM7.875 12.832C8.64844 12.832 9.36328 12.6914 10.0195 12.4102C10.6992 12.1289 11.2852 11.7422 11.7773 11.25C12.293 10.7344 12.6914 10.1484 12.9727 9.49219C13.2539 8.8125 13.3945 8.08594 13.3945 7.3125C13.3945 6.53906 13.2539 5.82422 12.9727 5.16797C12.6914 4.48828 12.293 3.90234 11.7773 3.41016C11.2852 2.89453 10.6992 2.49609 10.0195 2.21484C9.36328 1.93359 8.64844 1.79297 7.875 1.79297C7.10156 1.79297 6.375 1.93359 5.69531 2.21484C5.03906 2.49609 4.45312 2.89453 3.9375 3.41016C3.44531 3.90234 3.05859 4.48828 2.77734 5.16797C2.49609 5.82422 2.35547 6.53906 2.35547 7.3125C2.35547 8.08594 2.49609 8.8125 2.77734 9.49219C3.05859 10.1484 3.44531 10.7344 3.9375 11.25C4.45312 11.7422 5.03906 12.1289 5.69531 12.4102C6.375 12.6914 7.10156 12.832 7.875 12.832Z"></path>
+		</svg>
+	</button>
+				</div>
+            </div>
+        </section>
+        <section class="user-menu">
+            <ul>
+			<li class="has-submenu explore-menu">
+				<a href="#">Explore SAP</a>
+					<div class="sub-menu" style="grid-template-columns: 250px 250px 250px;">
+							<div class="menu-body">
+									<h3>Products</h3>
+								<ul>
+										<li>
+											<a href="/products/business-suite">Autonomous Enterprise</a>
+										</li>
+										<li>
+											<a href="/products/artificial-intelligence">Artificial intelligence</a>
+										</li>
+										<li>
+											<a href="/products/data-cloud">Data and analytics</a>
+										</li>
+										<li>
+											<a href="/products/business-applications">Autonomous Suite</a>
+										</li>
+										<li>
+											<a href="/products/ai-platform">AI platform</a>
+										</li>
+										<li>
+											<a href="/products/business-transformation-management">Transformation management</a>
+										</li>
+										<li>
+											<a href="/products/erp/grow">Midsize business solutions</a>
+										</li>
+										<li>
+											<a href="/products/financial-management">Financial management</a>
+										</li>
+										<li>
+											<a href="/products/spend-management">Spend management</a>
+										</li>
+										<li>
+											<a href="/products/scm">Supply chain management</a>
+										</li>
+										<li>
+											<a href="/products/hcm">Human capital management</a>
+										</li>
+										<li>
+											<a href="/products/crm">Customer experience</a>
+										</li>
+										<li>
+											<a href="/products/erp">Enterprise resource planning</a>
+										</li>
+										<li>
+											<a href="/products/business-network">Business network</a>
+										</li>
+										<li>
+											<a href="/products/sustainability">Sustainability management</a>
+										</li>
+										<li>
+											<a href="/store">SAP Store</a>
+										</li>
+										<li>
+											<a href="/products/try-sap">Try SAP</a>
+										</li>
+										<li>
+											<a href="/industries">View all industries</a>
+										</li>
+										<li>
+											<a href="/partners">Partners</a>
+										</li>
+										<li>
+											<a href="/services-support">Services</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>Learning and Support</h3>
+								<ul>
+										<li>
+											<a href="/">Learning and certification</a>
+										</li>
+										<li>
+											<a href="/">Support</a>
+										</li>
+										<li>
+											<a href="/">Documentation</a>
+										</li>
+										<li>
+											<a href="/community">Community</a>
+										</li>
+								</ul>
+							</div>
+							<div class="menu-body">
+									<h3>About</h3>
+								<ul>
+										<li>
+											<a href="/about/company">Company Information</a>
+										</li>
+										<li>
+											<a href="/">Careers</a>
+										</li>
+										<li>
+											<a href="/about/customer-stories">Customer Stories</a>
+										</li>
+										<li>
+											<a href="/events">Events</a>
+										</li>
+										<li>
+											<a href="/investors/en">Investor Relations</a>
+										</li>
+										<li>
+											<a href="/">News Center</a>
+										</li>
+										<li>
+											<a href="/about/trust-center">SAP Trust Center</a>
+										</li>
+								</ul>
+							</div>
+					</div>
+			</li>
+                <li class="user-menu-search">
+                    <a class="search" href="#">
+                        <svg viewBox="0 0 18 17" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.1914 15.3281C17.3555 15.4922 17.4375 15.7031 17.4375 15.9609C17.4375 16.2188 17.3438 16.4414 17.1562 16.6289C16.9922 16.793 16.7812 16.875 16.5234 16.875C16.2656 16.875 16.0547 16.793 15.8906 16.6289L12.375 13.1133C11.7656 13.582 11.0742 13.957 10.3008 14.2383C9.55078 14.4961 8.74219 14.625 7.875 14.625C6.84375 14.625 5.88281 14.4375 4.99219 14.0625C4.10156 13.6875 3.32812 13.1719 2.67188 12.5156C2.01562 11.8594 1.5 11.0859 1.125 10.1953C0.75 9.30469 0.5625 8.34375 0.5625 7.3125C0.5625 6.28125 0.75 5.32031 1.125 4.42969C1.5 3.53906 2.01562 2.76562 2.67188 2.10938C3.32812 1.45312 4.10156 0.9375 4.99219 0.5625C5.88281 0.1875 6.84375 0 7.875 0C8.90625 0 9.86719 0.1875 10.7578 0.5625C11.6484 0.9375 12.4219 1.45312 13.0781 2.10938C13.7344 2.76562 14.25 3.53906 14.625 4.42969C15 5.32031 15.1875 6.28125 15.1875 7.3125C15.1875 8.17969 15.0469 9 14.7656 9.77344C14.5078 10.5234 14.1445 11.2031 13.6758 11.8125L17.1914 15.3281ZM7.875 12.832C8.64844 12.832 9.36328 12.6914 10.0195 12.4102C10.6992 12.1289 11.2852 11.7422 11.7773 11.25C12.293 10.7344 12.6914 10.1484 12.9727 9.49219C13.2539 8.8125 13.3945 8.08594 13.3945 7.3125C13.3945 6.53906 13.2539 5.82422 12.9727 5.16797C12.6914 4.48828 12.293 3.90234 11.7773 3.41016C11.2852 2.89453 10.6992 2.49609 10.0195 2.21484C9.36328 1.93359 8.64844 1.79297 7.875 1.79297C7.10156 1.79297 6.375 1.93359 5.69531 2.21484C5.03906 2.49609 4.45312 2.89453 3.9375 3.41016C3.44531 3.90234 3.05859 4.48828 2.77734 5.16797C2.49609 5.82422 2.35547 6.53906 2.35547 7.3125C2.35547 8.08594 2.49609 8.8125 2.77734 9.49219C3.05859 10.1484 3.44531 10.7344 3.9375 11.25C4.45312 11.7422 5.03906 12.1289 5.69531 12.4102C6.375 12.6914 7.10156 12.832 7.875 12.832Z"></path>
+                        </svg>
+                    </a>
+                </li>
+                <li class="user-menu-avatar ">
+                    <a href="/" class="avatar">
+							<svg width="100%" height="100%" viewBox="0 0 18 18" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12.5684 8.50769C13.8809 8.99988 14.9355 9.83191 15.7324 11.0038C16.5527 12.1522 16.9629 13.4764 16.9629 14.9764V16.9803C16.9629 17.285 16.8691 17.5311 16.6816 17.7186C16.5176 17.9061 16.2832 17.9999 15.9785 17.9999H1.98633C1.68164 17.9999 1.43555 17.9061 1.24805 17.7186C1.08398 17.5311 1.00195 17.285 1.00195 16.9803V14.9764C1.00195 13.4764 1.40039 12.1522 2.19727 11.0038C3.01758 9.83191 4.08398 8.99988 5.39648 8.50769C4.45898 7.57019 3.99023 6.41003 3.99023 5.02722C3.99023 4.3241 4.11914 3.66785 4.37695 3.05847C4.63477 2.4491 4.98633 1.92175 5.43164 1.47644C5.90039 1.03113 6.42773 0.679565 7.01367 0.421753C7.62305 0.16394 8.2793 0.0350342 8.98242 0.0350342C9.68555 0.0350342 10.3418 0.16394 10.9512 0.421753C11.5605 0.679565 12.0879 1.03113 12.5332 1.47644C12.9785 1.92175 13.3301 2.4491 13.5879 3.05847C13.8457 3.66785 13.9746 4.3241 13.9746 5.02722C13.9746 6.41003 13.5059 7.57019 12.5684 8.50769ZM8.98242 2.00378C8.13867 2.00378 7.42383 2.29675 6.83789 2.88269C6.27539 3.44519 5.99414 4.16003 5.99414 5.02722C5.99414 5.87097 6.27539 6.58582 6.83789 7.17175C7.42383 7.73425 8.13867 8.0155 8.98242 8.0155C9.82617 8.0155 10.5293 7.73425 11.0918 7.17175C11.6777 6.58582 11.9707 5.87097 11.9707 5.02722C11.9707 4.16003 11.6777 3.44519 11.0918 2.88269C10.5293 2.29675 9.82617 2.00378 8.98242 2.00378ZM14.959 14.9764C14.959 14.2733 14.8301 13.6288 14.5723 13.0428C14.3145 12.4335 13.9629 11.9061 13.5176 11.4608C13.0723 10.9921 12.5449 10.6288 11.9355 10.371C11.3496 10.1132 10.7051 9.98425 10.002 9.98425H7.99805C7.29492 9.98425 6.63867 10.1132 6.0293 10.371C5.41992 10.6288 4.89258 10.9921 4.44727 11.4608C4.00195 11.9061 3.65039 12.4335 3.39258 13.0428C3.13477 13.6288 3.00586 14.2733 3.00586 14.9764V15.996H14.959V14.9764Z"></path>
+							</svg>
+
+                    </a>
+	<div class="sub-menu">
+		<div class="avatar-email">
+			<img src="https://community.sap.com/skins/images/B3306F7C80EA150B6C118BA721EE90DD/responsive_peak/images/icon_anonymous_message.png" title="" alt="Former Member">
+			<h2> </h2>
+			<p></p>
+		</div>
+		<div class="menu-body">
+			<h3><a href="/">My SAP Profile</a></h3>
+			<ul>
+				<li><a href="/">Settings</a></li>
+				<li><a href="/">Subscriptions</a></li>
+				<li><a href="/">Notification Center</a></li>
+			</ul>
+			<a class="lia-button lia-button-primary" href="/">Logout</a>
+		</div>
+	</div>
+                </li>
+				<li class="user-menu-mobile">
+					<a href="#" class="mobile-menu-toggle">
+						<svg width="100%" height="100%" viewBox="0 0 18 18" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+							<path d="M1.125 4.40552C0.796875 4.40552 0.527344 4.31177 0.316406 4.12427C0.105469 3.91333 0 3.6438 0 3.31567C0 2.96411 0.105469 2.69458 0.316406 2.50708C0.527344 2.29614 0.796875 2.19067 1.125 2.19067H16.8398C17.5898 2.19067 17.9648 2.56567 17.9648 3.31567C17.9648 4.04224 17.5898 4.40552 16.8398 4.40552H1.125ZM16.8398 7.78052C17.1914 7.78052 17.4609 7.88599 17.6484 8.09692C17.8594 8.30786 17.9648 8.57739 17.9648 8.90552C17.9648 9.23364 17.8594 9.50317 17.6484 9.71411C17.4609 9.92505 17.1914 10.0305 16.8398 10.0305H1.125C0.796875 10.0305 0.527344 9.92505 0.316406 9.71411C0.105469 9.50317 0 9.23364 0 8.90552C0 8.57739 0.105469 8.30786 0.316406 8.09692C0.527344 7.88599 0.796875 7.78052 1.125 7.78052H16.8398ZM16.8398 13.4055C17.1914 13.4055 17.4609 13.511 17.6484 13.7219C17.8594 13.9329 17.9648 14.2024 17.9648 14.5305C17.9648 14.8586 17.8594 15.1282 17.6484 15.3391C17.4609 15.55 17.1914 15.6555 16.8398 15.6555H1.125C0.796875 15.6555 0.527344 15.55 0.316406 15.3391C0.105469 15.1282 0 14.8586 0 14.5305C0 14.2024 0.105469 13.9329 0.316406 13.7219C0.527344 13.511 0.796875 13.4055 1.125 13.4055H16.8398Z"></path>
+						</svg>
+					</a>
+					<div class="sub-menu-mobile">
+						<div class="user-menu-avatar has-submenu">
+	<div class="sub-menu">
+		<div class="avatar-email">
+			<img src="https://community.sap.com/skins/images/B3306F7C80EA150B6C118BA721EE90DD/responsive_peak/images/icon_anonymous_message.png" title="" alt="Former Member">
+			<h2> </h2>
+			<p></p>
+		</div>
+		<div class="menu-body">
+			<h3><a href="/">My SAP Profile</a></h3>
+			<ul>
+				<li><a href="/">Settings</a></li>
+				<li><a href="/">Subscriptions</a></li>
+				<li><a href="/">Notification Center</a></li>
+			</ul>
+			<a class="lia-button lia-button-primary" href="/">Logout</a>
+		</div>
+	</div>
+						</div>
+						<div class="shadow-menu">
+							<ul>		<li class="">
+			<a class="has-submenu " data-id="1" href="#">Products and Technology</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Products and Technology</span></a></li>
+							<li>
+								<a class="has-submenu " href="#" data-id="2">By Category</a>
+								<ul>
+									<li><a class="go-back " data-id="1" href="#"><span>By Category</span></a></li>
+										<li>
+											<a data-id="3" href="/t5/crm-and-customer-experience/ct-p/crm">CRM and Customer Experience</a>
+										</li>
+										<li>
+											<a data-id="4" href="/t5/enterprise-resource-planning/ct-p/erp">Enterprise Resource Planning</a>
+										</li>
+										<li>
+											<a data-id="5" href="/t5/financial-management/ct-p/financial-management">Financial Management</a>
+										</li>
+										<li>
+											<a data-id="6" href="/t5/human-capital-management/ct-p/hcm">Human Capital Management</a>
+										</li>
+										<li>
+											<a data-id="7" href="/t5/product-lifecycle-management/ct-p/plm">Product Lifecycle Management</a>
+										</li>
+										<li>
+											<a data-id="8" href="/t5/spend-management/ct-p/spend-management">Spend Management</a>
+										</li>
+										<li>
+											<a data-id="9" href="/t5/supply-chain-management/ct-p/scm">Supply Chain Management</a>
+										</li>
+										<li>
+											<a data-id="10" href="/t5/technology/ct-p/technology">Technology</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu " href="#" data-id="11">Related Content</a>
+								<ul>
+									<li><a class="go-back " data-id="1" href="#"><span>Related Content</span></a></li>
+										<li>
+											<a data-id="12" href="/t5/all-sap-community-blogs/ct-p/all-blogs">All Blogs</a>
+										</li>
+										<li>
+											<a data-id="13" href="/t5/questions-about-sap-websites/qa-p/website-questions">Questions about SAP Websites</a>
+										</li>
+										<li>
+											<a data-id="14" href="/t5/blogs-about-sap-websites/bg-p/website-blog">Blogs about SAP Websites</a>
+										</li>
+										<li>
+											<a data-id="15" href="/t5/all-sap-managed-tags/ct-p/managed-tags">All SAP Managed Tags</a>
+										</li>
+										<li>
+											<a data-id="16" href="/t5/archived-content/ct-p/archive">Archived Content</a>
+										</li>
+								</ul>
+							</li>
+				</ul>
+		</li>
+		
+		<li class="">
+			<a class=" " data-id="17" href="/t5/groups/ct-p/groups">Groups</a>
+		</li>
+		<li class="">
+			<a class="has-submenu " data-id="46" href="#">Developers</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Developers</span></a></li>
+							<li>
+								<a class="has-submenu " href="#" data-id="47">Forums</a>
+								<ul>
+									<li><a class="go-back " data-id="46" href="#"><span>Forums</span></a></li>
+										<li>
+											<a data-id="48" href="/t5/abap/gh-p/abap">ABAP</a>
+										</li>
+										<li>
+											<a data-id="49" href="/t5/artificial-intelligence-and-machine-learning/gh-p/ai">Artificial Intelligence</a>
+										</li>
+										<li>
+											<a data-id="50" href="/t5/sap-cap/gh-p/cap">CAP</a>
+										</li>
+										<li>
+											<a data-id="51" href="/t5/data-and-analytics/gh-p/data-analytics">Data and Analytics</a>
+										</li>
+										<li>
+											<a data-id="52" href="/t5/devops-and-system-administration/gh-p/devops-sysadmin">DevOps and System Administration</a>
+										</li>
+										<li>
+											<a data-id="53" href="/t5/frontend-ui5-sap-fiori/gh-p/frontend-ui5-fiori">Frontend / UI5 / Fiori</a>
+										</li>
+										<li>
+											<a data-id="54" href="/t5/integration/gh-p/integration">Integration</a>
+										</li>
+										<li>
+											<a data-id="55" href="/t5/tooling-build/gh-p/tooling">Tooling (+ Build)</a>
+										</li>
+										<li>
+											<a data-id="56" href="/t5/developer-news/bg-p/developer-news">Developer News</a>
+										</li>
+										<li>
+											<a data-id="57" href="/t5/developers/ct-p/developers">All Developer Forums</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu " href="#" data-id="58">Related Resources</a>
+								<ul>
+									<li><a class="go-back " data-id="46" href="#"><span>Related Resources</span></a></li>
+										<li>
+											<a data-id="59" href="/learning">Learning</a>
+										</li>
+										<li>
+											<a data-id="60" href="/t5/developer-tutorials/ct-p/tutorials">Tutorials</a>
+										</li>
+								</ul>
+							</li>
+				</ul>
+		</li>
+		<li class="">
+			<a class=" " data-id="61" href="/community/resources/partners">Partners</a>
+		</li>
+		<li class="">
+			<a class="has-submenu " data-id="62" href="#">Events</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Events</span></a></li>
+								<li>
+									<a data-id="64" href="/community/events/event-organizer">Become an Event Organizer</a>
+								</li>
+								<li>
+									<a data-id="65" href="/t5/application-lifecycle-management/eb-p/alm-events">Application Lifecycle Management</a>
+								</li>
+								<li>
+									<a data-id="66" href="/t5/devtoberfest/eb-p/devtoberfest-events">Devtoberfest</a>
+								</li>
+								<li>
+									<a data-id="67" href="/t5/industries/eb-p/industries">Industries</a>
+								</li>
+								<li>
+									<a data-id="68" href="/t5/sap-codejam/eb-p/codejam-events">SAP CodeJam</a>
+								</li>
+								<li>
+									<a data-id="69" href="/t5/sap-community/eb-p/community-events">SAP Community</a>
+								</li>
+								<li>
+									<a data-id="70" href="/t5/sap-successfactors/eb-p/successfactorsevents">SAP SuccessFactors</a>
+								</li>
+								<li>
+									<a data-id="71" href="/t5/user-groups/eb-p/user-groups">User Groups</a>
+								</li>
+								<li>
+									<a data-id="72" href="/t5/events/ct-p/events">All Location Events</a>
+								</li>
+				</ul>
+		</li>
+		<li class="">
+			<a class="has-submenu " data-id="73" href="#">Help Center</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Help Center</span></a></li>
+								<li>
+									<a data-id="75" href="/t5/what-s-new/bg-p/whats-new">What's New</a>
+								</li>
+								<li>
+									<a data-id="76" href="/t5/welcome-corner/gh-p/welcome-corner">Welcome Corner</a>
+								</li>
+								<li>
+									<a data-id="77" href="/t5/help/faqpage">FAQs</a>
+								</li>
+								<li>
+									<a data-id="78" href="/community/help/resources">Help Resources</a>
+								</li>
+								<li>
+									<a data-id="79" href="/community/help/legal-resources">Legal Resources</a>
+								</li>
+				</ul>
+		</li>
+		<li class="">
+			<a class=" " data-id="80" href="/community/topics">Topic Pages</a>
+		</li>
+		<li class="custom-explore-menu">
+			<a class="has-submenu trigger-explore-menu" data-id="81" href="#">Explore SAP</a>
+				<ul>
+					<li><a class="go-back" data-id="0" href="#"><span>Explore SAP</span></a></li>
+							<li>
+								<a class="has-submenu trigger-explore-menu" href="#" data-id="82">Products</a>
+								<ul>
+									<li><a class="go-back trigger-explore-menu" data-id="81" href="#"><span>Products</span></a></li>
+										<li>
+											<a data-id="83" href="/products/business-suite">Autonomous Enterprise</a>
+										</li>
+										<li>
+											<a data-id="84" href="/products/artificial-intelligence">Artificial intelligence</a>
+										</li>
+										<li>
+											<a data-id="85" href="/products/data-cloud">Data and analytics</a>
+										</li>
+										<li>
+											<a data-id="86" href="/products/business-applications">Autonomous Suite</a>
+										</li>
+										<li>
+											<a data-id="87" href="/products/ai-platform">AI platform</a>
+										</li>
+										<li>
+											<a data-id="88" href="/products/business-transformation-management">Transformation management</a>
+										</li>
+										<li>
+											<a data-id="89" href="/products/erp/grow">Midsize business solutions</a>
+										</li>
+										<li>
+											<a data-id="90" href="/products/financial-management">Financial management</a>
+										</li>
+										<li>
+											<a data-id="91" href="/products/spend-management">Spend management</a>
+										</li>
+										<li>
+											<a data-id="92" href="/products/scm">Supply chain management</a>
+										</li>
+										<li>
+											<a data-id="93" href="/products/hcm">Human capital management</a>
+										</li>
+										<li>
+											<a data-id="94" href="/products/crm">Customer experience</a>
+										</li>
+										<li>
+											<a data-id="95" href="/products/erp">Enterprise resource planning</a>
+										</li>
+										<li>
+											<a data-id="96" href="/products/business-network">Business network</a>
+										</li>
+										<li>
+											<a data-id="97" href="/products/sustainability">Sustainability management</a>
+										</li>
+										<li>
+											<a data-id="98" href="/store">SAP Store</a>
+										</li>
+										<li>
+											<a data-id="99" href="/products/try-sap">Try SAP</a>
+										</li>
+										<li>
+											<a data-id="100" href="/industries">View all industries</a>
+										</li>
+										<li>
+											<a data-id="101" href="/partners">Partners</a>
+										</li>
+										<li>
+											<a data-id="102" href="/services-support">Services</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu trigger-explore-menu" href="#" data-id="103">Learning and Support</a>
+								<ul>
+									<li><a class="go-back trigger-explore-menu" data-id="81" href="#"><span>Learning and Support</span></a></li>
+										<li>
+											<a data-id="104" href="/">Learning and certification</a>
+										</li>
+										<li>
+											<a data-id="105" href="/">Support</a>
+										</li>
+										<li>
+											<a data-id="106" href="/">Documentation</a>
+										</li>
+										<li>
+											<a data-id="107" href="/community">Community</a>
+										</li>
+								</ul>
+							</li>
+							<li>
+								<a class="has-submenu trigger-explore-menu" href="#" data-id="108">About</a>
+								<ul>
+									<li><a class="go-back trigger-explore-menu" data-id="81" href="#"><span>About</span></a></li>
+										<li>
+											<a data-id="109" href="/about/company">Company Information</a>
+										</li>
+										<li>
+											<a data-id="110" href="/">Careers</a>
+										</li>
+										<li>
+											<a data-id="111" href="/about/customer-stories">Customer Stories</a>
+										</li>
+										<li>
+											<a data-id="112" href="/events">Events</a>
+										</li>
+										<li>
+											<a data-id="113" href="/investors/en">Investor Relations</a>
+										</li>
+										<li>
+											<a data-id="114" href="/">News Center</a>
+										</li>
+										<li>
+											<a data-id="115" href="/about/trust-center">SAP Trust Center</a>
+										</li>
+								</ul>
+							</li>
+				</ul>
+		</li>
+</ul>
+						</div>
+						<div class="visible-menu">
+							<div>
+								<div class="mobile-sap-search">
+	<input class="execute-search" placeholder="Search the SAP Community" aria-label="Search">
+	<button class="execute-search">
+		<svg viewBox="0 0 18 17" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+			<path d="M17.1914 15.3281C17.3555 15.4922 17.4375 15.7031 17.4375 15.9609C17.4375 16.2188 17.3438 16.4414 17.1562 16.6289C16.9922 16.793 16.7812 16.875 16.5234 16.875C16.2656 16.875 16.0547 16.793 15.8906 16.6289L12.375 13.1133C11.7656 13.582 11.0742 13.957 10.3008 14.2383C9.55078 14.4961 8.74219 14.625 7.875 14.625C6.84375 14.625 5.88281 14.4375 4.99219 14.0625C4.10156 13.6875 3.32812 13.1719 2.67188 12.5156C2.01562 11.8594 1.5 11.0859 1.125 10.1953C0.75 9.30469 0.5625 8.34375 0.5625 7.3125C0.5625 6.28125 0.75 5.32031 1.125 4.42969C1.5 3.53906 2.01562 2.76562 2.67188 2.10938C3.32812 1.45312 4.10156 0.9375 4.99219 0.5625C5.88281 0.1875 6.84375 0 7.875 0C8.90625 0 9.86719 0.1875 10.7578 0.5625C11.6484 0.9375 12.4219 1.45312 13.0781 2.10938C13.7344 2.76562 14.25 3.53906 14.625 4.42969C15 5.32031 15.1875 6.28125 15.1875 7.3125C15.1875 8.17969 15.0469 9 14.7656 9.77344C14.5078 10.5234 14.1445 11.2031 13.6758 11.8125L17.1914 15.3281ZM7.875 12.832C8.64844 12.832 9.36328 12.6914 10.0195 12.4102C10.6992 12.1289 11.2852 11.7422 11.7773 11.25C12.293 10.7344 12.6914 10.1484 12.9727 9.49219C13.2539 8.8125 13.3945 8.08594 13.3945 7.3125C13.3945 6.53906 13.2539 5.82422 12.9727 5.16797C12.6914 4.48828 12.293 3.90234 11.7773 3.41016C11.2852 2.89453 10.6992 2.49609 10.0195 2.21484C9.36328 1.93359 8.64844 1.79297 7.875 1.79297C7.10156 1.79297 6.375 1.93359 5.69531 2.21484C5.03906 2.49609 4.45312 2.89453 3.9375 3.41016C3.44531 3.90234 3.05859 4.48828 2.77734 5.16797C2.49609 5.82422 2.35547 6.53906 2.35547 7.3125C2.35547 8.08594 2.49609 8.8125 2.77734 9.49219C3.05859 10.1484 3.44531 10.7344 3.9375 11.25C4.45312 11.7422 5.03906 12.1289 5.69531 12.4102C6.375 12.6914 7.10156 12.832 7.875 12.832Z"></path>
+		</svg>
+	</button>
+								</div>
+								<ul></ul>
+							</div>
+							<div class="explore-sap">
+								<a href="#" class="mobile-explore-button">Explore SAP</a>
+							</div>
+						</div>
+					</div>
+
+				</li>
+				<li class="user-menu-close">
+					<a href="#" class="user-menu-close-button">
+						<svg width="100%" height="100%" viewBox="0 0 18 18" fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
+							<path d="M10.2656 9L14.3789 13.1133C14.543 13.2773 14.625 13.4883 14.625 13.7461C14.625 14.0039 14.5312 14.2148 14.3438 14.3789C14.1797 14.543 13.9688 14.625 13.7109 14.625C13.4531 14.625 13.2422 14.543 13.0781 14.3789L9 10.3008L4.92188 14.3789C4.75781 14.543 4.54688 14.625 4.28906 14.625C4.03125 14.625 3.80859 14.543 3.62109 14.3789C3.45703 14.2148 3.375 14.0039 3.375 13.7461C3.375 13.4883 3.45703 13.2773 3.62109 13.1133L7.73438 9L3.62109 4.92188C3.45703 4.75781 3.375 4.54688 3.375 4.28906C3.375 4.03125 3.45703 3.82031 3.62109 3.65625C3.80859 3.46875 4.03125 3.375 4.28906 3.375C4.52344 3.375 4.73438 3.46875 4.92188 3.65625L9 7.73438L13.0781 3.65625C13.2656 3.46875 13.4766 3.375 13.7109 3.375C13.9688 3.375 14.1797 3.46875 14.3438 3.65625C14.5312 3.82031 14.625 4.03125 14.625 4.28906C14.625 4.54688 14.543 4.75781 14.3789 4.92188L10.2656 9Z"></path>
+						</svg>
+					</a>
+				</li>
+            </ul>
+        </section>
+    </header>
+</div><div class="Header_container__Q9KhP"><udex-masthead-shell body-overflow="" home-url="/" logo-title="SAP" site-label-aria-label="Community" homepage-aria-label="SAP Homepage" close-button-accessible-name="Close Search" mobile-close-button-accessible-name="Close Menu" logo-alt="SAP Logo" logo-url="https://cdn.udex.services.sap.com/dds/design-tokens/assets/logos/sap-logo.svg" site-label="Community" site-label-url="https://community.sap.com/" udex-masthead-shell="" desktop="" style="--udex-masthead-shell-mobile-menu-height: 640px;"><udex-masthead-item accessible-name="Products and Technology" href="/t5/products-and-technology/ct-p/products" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Products and Technology" _direction="ltr" desktop="" slot="default-1">Products and Technology<udex-masthead-menu sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;By Category&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;CRM and Customer Experience&quot;,&quot;url&quot;:&quot;/t5/customer-relationship-management/ct-p/crm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Enterprise Resource Planning&quot;,&quot;url&quot;:&quot;/t5/enterprise-resource-planning/ct-p/erp&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Financial Management&quot;,&quot;url&quot;:&quot;/t5/financial-management/ct-p/financial-management&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Human Capital Management&quot;,&quot;url&quot;:&quot;/t5/human-capital-management/ct-p/hcm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Product Lifecycle Management&quot;,&quot;url&quot;:&quot;/t5/product-lifecycle-management/ct-p/plm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Spend Management&quot;,&quot;url&quot;:&quot;/t5/spend-management/ct-p/spend-management&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Supply Chain Management&quot;,&quot;url&quot;:&quot;/t5/supply-chain-management/ct-p/scm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Technology&quot;,&quot;url&quot;:&quot;/t5/technology/ct-p/technology&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Related Content&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;All Blogs&quot;,&quot;url&quot;:&quot;/t5/all-sap-community-blogs/ct-p/all-blogs&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Questions about SAP Websites&quot;,&quot;url&quot;:&quot;/t5/questions-about-sap-websites/qa-p/website-questions&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Blogs about SAP Websites&quot;,&quot;url&quot;:&quot;/t5/blogs-about-sap-websites/bg-p/website-blog&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;All SAP Managed Tags&quot;,&quot;url&quot;:&quot;/t5/all-sap-managed-tags/ct-p/managed-tags&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Archived Content&quot;,&quot;url&quot;:&quot;/t5/archived-content/ct-p/Archive&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" slot="dropdown" udex-masthead-menu="" menu-title=""></udex-masthead-menu></udex-masthead-item><udex-masthead-item accessible-name="Groups" href="/t5/groups/ct-p/groups" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Groups" _direction="ltr" desktop="" slot="default-2">Groups<udex-masthead-menu sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Activity Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Devtoberfest&quot;,&quot;url&quot;:&quot;/t5/devtoberfest/gh-p/Devtoberfest&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP CodeJam&quot;,&quot;url&quot;:&quot;/t5/sap-codejam/gh-p/code-jam&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP TechEd&quot;,&quot;url&quot;:&quot;/t5/sap-teched/gh-p/SAP-TechEd-Group&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Industry Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Oil, Gas, and Energy&quot;,&quot;url&quot;:&quot;/t5/sap-for-oil-gas-and-energy/gh-p/oil-gas&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP for Healthcare&quot;,&quot;url&quot;:&quot;/t5/sap-for-healthcare/gh-p/healthcare&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Utilities&quot;,&quot;url&quot;:&quot;/t5/sap-for-utilities/gh-p/utilities&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Influence and Feedback Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;SAP Community Event Organizers&quot;,&quot;url&quot;:&quot;/t5/sap-community-event-organizers/gh-p/community-event-organizers&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Community Leaders and SAP Advocates&quot;,&quot;url&quot;:&quot;/t5/sap-community-leaders-and-sap-advocates/ct-p/sap-influencers-and-advocates&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Meet our SAP Champions and Mentors&quot;,&quot;url&quot;:&quot;/t5/sap-community-leaders-finder/bg-p/influencers-directory&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]},{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Interest Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Business Transformation&quot;,&quot;url&quot;:&quot;/t5/business-transformation/gh-p/business-transformation-champions&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Community Corner&quot;,&quot;url&quot;:&quot;/t5/community-corner/gh-p/Coffee-Corner&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Data and AI Professionals&quot;,&quot;url&quot;:&quot;/t5/data-professionals/gh-p/data-professionals&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Enterprise Architecture&quot;,&quot;url&quot;:&quot;/t5/enterprise-architecture/gh-p/Enterprise-Architecture&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Learning Groups&quot;,&quot;url&quot;:&quot;/t5/sap-learning-groups/ct-p/SAP-Learning&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Welcome Corner&quot;,&quot;url&quot;:&quot;/t5/welcome-corner/gh-p/welcome-corner&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;All Interest Groups&quot;,&quot;url&quot;:&quot;/t5/interest-groups/ct-p/interests&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Location Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Americas&quot;,&quot;url&quot;:&quot;/t5/americas/ct-p/americas&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Asia Pacific&quot;,&quot;url&quot;:&quot;/t5/asia-pacific/ct-p/asia-pacific&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Europe&quot;,&quot;url&quot;:&quot;/t5/europe/ct-p/europe&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Middle East and Africa&quot;,&quot;url&quot;:&quot;/t5/middle-east-and-africa/ct-p/middle-east-and-africa&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Customer Only Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;SAP SuccessFactors&quot;,&quot;url&quot;:&quot;/t5/sap-successfactors-user-groups/ct-p/successfactors-user-groups&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Enterprise Support Value Maps&quot;,&quot;url&quot;:&quot;/community/resources/enterprise-support-value-maps&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" slot="dropdown" udex-masthead-menu="" menu-title=""></udex-masthead-menu></udex-masthead-item><udex-masthead-item accessible-name="Developers" href="/t5/developers/ct-p/developers" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Developers" _direction="ltr" desktop="" slot="default-3">Developers<udex-masthead-menu sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Forums&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;ABAP&quot;,&quot;url&quot;:&quot;/t5/abap-general/gh-p/abap&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Artificial Intelligence&quot;,&quot;url&quot;:&quot;/t5/artificial-intelligence-and-machine-learning/gh-p/ai&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP CAP&quot;,&quot;url&quot;:&quot;/t5/sap-cap/gh-p/cap&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Data and Analytics&quot;,&quot;url&quot;:&quot;/t5/data-and-analytics/gh-p/data-analytics&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;DevOps and System Administration&quot;,&quot;url&quot;:&quot;/t5/devops-and-system-administration/gh-p/devops-sysadmin&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Frontend / UI5 / Fiori&quot;,&quot;url&quot;:&quot;/t5/frontend-ui5-fiori/gh-p/frontend-ui5-fiori&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Integration&quot;,&quot;url&quot;:&quot;/t5/integration/gh-p/integration&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Tooling (+ SAP Build)&quot;,&quot;url&quot;:&quot;/t5/tooling-build/gh-p/tooling&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Developer News&quot;,&quot;url&quot;:&quot;/t5/developer-news/bg-p/developer-news&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;All Developer Forums&quot;,&quot;url&quot;:&quot;/t5/developers/ct-p/developers&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Related Resources&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Learning&quot;,&quot;url&quot;:&quot;&quot;,&quot;externalLink&quot;:true},{&quot;title&quot;:&quot;Tutorials&quot;,&quot;url&quot;:&quot;&quot;,&quot;externalLink&quot;:true}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" slot="dropdown" udex-masthead-menu="" menu-title=""></udex-masthead-menu></udex-masthead-item><udex-masthead-item accessible-name="Partners" href="/community/resources/partners" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Partners" _direction="ltr" desktop="" slot="default-4">Partners</udex-masthead-item><udex-masthead-item accessible-name="Events" href="/t5/events/ct-p/events" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Events" _direction="ltr" desktop="" slot="default-5">Events<udex-masthead-menu sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Become an Event Organizer&quot;,&quot;url&quot;:&quot;/community/resources/event-organizer&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Application Lifecycle Management&quot;,&quot;url&quot;:&quot;/t5/application-lifecycle-management/eb-p/alm-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Devtoberfest&quot;,&quot;url&quot;:&quot;/t5/devtoberfest/eb-p/devtoberfest-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Industries&quot;,&quot;url&quot;:&quot;/t5/industries/eb-p/Industries&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP CodeJam&quot;,&quot;url&quot;:&quot;/t5/sap-codejam/eb-p/codejam-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Community&quot;,&quot;url&quot;:&quot;/t5/sap-community/eb-p/community-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP SuccessFactors&quot;,&quot;url&quot;:&quot;/t5/sap-successfactors/eb-p/successfactorsevents&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;User Groups&quot;,&quot;url&quot;:&quot;/t5/user-groups/eb-p/user-groups&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;View all Location Events&quot;,&quot;url&quot;:&quot;/t5/events/ct-p/events&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" slot="dropdown" udex-masthead-menu="" menu-title=""></udex-masthead-menu></udex-masthead-item><udex-masthead-item accessible-name="Help Center​" href="" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Help Center​" _direction="ltr" desktop="" slot="default-6">Help Center​<udex-masthead-menu sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;What's New&quot;,&quot;url&quot;:&quot;/t5/what-s-new/bg-p/whats-new&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Welcome Corner&quot;,&quot;url&quot;:&quot;/t5/welcome-corner/gh-p/welcome-corner&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;FAQs&quot;,&quot;url&quot;:&quot;/t5/help/faqpage&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Help Resources&quot;,&quot;url&quot;:&quot;/community/resources&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Legal Resources&quot;,&quot;url&quot;:&quot;/community/resources-legal&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" slot="dropdown" udex-masthead-menu="" menu-title=""></udex-masthead-menu></udex-masthead-item><udex-masthead-item accessible-name="Topic Pages" href="/community/topics" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Topic Pages" _direction="ltr" desktop="" slot="default-7">Topic Pages</udex-masthead-item><udex-masthead-item hide-arrow-icon="" accessible-name="Explore SAP" label="Explore SAP" target="_self" slot="exploreSAP" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" _direction="ltr" desktop="">Explore SAP<udex-masthead-menu menu-title="Explore SAP" sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Products&quot;,&quot;url&quot;:&quot;//products.html&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Autonomous Enterprise&quot;,&quot;url&quot;:&quot;//products/business-suite.html&quot;},{&quot;title&quot;:&quot;Artificial intelligence&quot;,&quot;url&quot;:&quot;//products/artificial-intelligence.html&quot;},{&quot;title&quot;:&quot;Data and analytics&quot;,&quot;url&quot;:&quot;//products/data-cloud.html&quot;},{&quot;title&quot;:&quot;Autonomous Suite&quot;,&quot;url&quot;:&quot;//products/business-applications.html&quot;},{&quot;title&quot;:&quot;AI platform&quot;,&quot;url&quot;:&quot;//products/ai-platform.html&quot;},{&quot;title&quot;:&quot;Transformation management&quot;,&quot;url&quot;:&quot;//products/business-transformation-management.html&quot;},{&quot;title&quot;:&quot;Midsize business solutions&quot;,&quot;url&quot;:&quot;//products/erp/grow.html&quot;},{&quot;title&quot;:&quot;Financial management&quot;,&quot;url&quot;:&quot;//products/financial-management.html&quot;},{&quot;title&quot;:&quot;Spend management&quot;,&quot;url&quot;:&quot;//products/spend-management.html&quot;},{&quot;title&quot;:&quot;Supply chain management&quot;,&quot;url&quot;:&quot;//products/scm.html&quot;},{&quot;title&quot;:&quot;Human capital management&quot;,&quot;url&quot;:&quot;//products/hcm.html&quot;},{&quot;title&quot;:&quot;Customer experience&quot;,&quot;url&quot;:&quot;//products/crm.html&quot;},{&quot;title&quot;:&quot;Enterprise resource planning&quot;,&quot;url&quot;:&quot;//products/erp.html&quot;},{&quot;title&quot;:&quot;Business network&quot;,&quot;url&quot;:&quot;//products/business-network.html&quot;},{&quot;title&quot;:&quot;Sustainability management&quot;,&quot;url&quot;:&quot;//products/sustainability.html&quot;},{&quot;title&quot;:&quot;-&quot;},{&quot;title&quot;:&quot;SAP Store&quot;,&quot;url&quot;:&quot;//store.html&quot;},{&quot;title&quot;:&quot;Try SAP&quot;,&quot;url&quot;:&quot;//products/try-sap.html&quot;},{&quot;title&quot;:&quot;View all industries&quot;,&quot;url&quot;:&quot;//industries.html&quot;},{&quot;title&quot;:&quot;-&quot;},{&quot;title&quot;:&quot;Partners&quot;,&quot;url&quot;:&quot;//partners.html&quot;},{&quot;title&quot;:&quot;-&quot;},{&quot;title&quot;:&quot;Services&quot;,&quot;url&quot;:&quot;//services-support.html&quot;}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Learning and support&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Learning and certification&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;Support&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;Documentation&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;Community&quot;,&quot;url&quot;:&quot;/&quot;}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;About&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Company information&quot;,&quot;url&quot;:&quot;//about/company.html&quot;},{&quot;title&quot;:&quot;Careers&quot;,&quot;url&quot;:&quot;&amp;utm_campaign=CorpSite_HD&quot;},{&quot;title&quot;:&quot;Customer stories&quot;,&quot;url&quot;:&quot;//about/customer-stories.html&quot;},{&quot;title&quot;:&quot;Ethics and compliance&quot;,&quot;url&quot;:&quot;//about/ethics-and-compliance.html&quot;},{&quot;title&quot;:&quot;Events&quot;,&quot;url&quot;:&quot;//events.html&quot;},{&quot;title&quot;:&quot;Investor Relations&quot;,&quot;url&quot;:&quot;//investors/en.html&quot;},{&quot;title&quot;:&quot;News center&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;SAP Trust Center&quot;,&quot;url&quot;:&quot;//about/trust-center.html&quot;}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" slot="dropdown" class="Header_explore-sap__3LvsJ" udex-masthead-menu=""></udex-masthead-menu></udex-masthead-item><udex-search show-submit-button="" mode="Home Search" slot="search" class="Header_search__akd_w" udex-search="" value="" label-animation-disabled="" language-voice="en-US" no-result-text="No matches found." unsuccessful-retry-message="UdexSearchSuggestionsPopover couldn`t be opened" retry-delay="200" max-retry-attempts="5" _search-width="0"></udex-search><udex-masthead-mobile-menu slot="mobileMenu" udex-masthead-mobile-menu=""><udex-masthead-item accessible-name="Products and Technology" href="/t5/products-and-technology/ct-p/products" sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;By Category&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;CRM and Customer Experience&quot;,&quot;url&quot;:&quot;/t5/customer-relationship-management/ct-p/crm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Enterprise Resource Planning&quot;,&quot;url&quot;:&quot;/t5/enterprise-resource-planning/ct-p/erp&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Financial Management&quot;,&quot;url&quot;:&quot;/t5/financial-management/ct-p/financial-management&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Human Capital Management&quot;,&quot;url&quot;:&quot;/t5/human-capital-management/ct-p/hcm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Product Lifecycle Management&quot;,&quot;url&quot;:&quot;/t5/product-lifecycle-management/ct-p/plm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Spend Management&quot;,&quot;url&quot;:&quot;/t5/spend-management/ct-p/spend-management&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Supply Chain Management&quot;,&quot;url&quot;:&quot;/t5/supply-chain-management/ct-p/scm&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Technology&quot;,&quot;url&quot;:&quot;/t5/technology/ct-p/technology&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Related Content&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;All Blogs&quot;,&quot;url&quot;:&quot;/t5/all-sap-community-blogs/ct-p/all-blogs&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Questions about SAP Websites&quot;,&quot;url&quot;:&quot;/t5/questions-about-sap-websites/qa-p/website-questions&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Blogs about SAP Websites&quot;,&quot;url&quot;:&quot;/t5/blogs-about-sap-websites/bg-p/website-blog&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;All SAP Managed Tags&quot;,&quot;url&quot;:&quot;/t5/all-sap-managed-tags/ct-p/managed-tags&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Archived Content&quot;,&quot;url&quot;:&quot;/t5/archived-content/ct-p/Archive&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" target="_self" udex-masthead-item="" menu-title="" icon="" icon-alt="" label="Products and Technology" _direction="ltr" desktop="">Products and Technology</udex-masthead-item><udex-masthead-item accessible-name="Groups" href="/t5/groups/ct-p/groups" sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Activity Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Devtoberfest&quot;,&quot;url&quot;:&quot;/t5/devtoberfest/gh-p/Devtoberfest&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP CodeJam&quot;,&quot;url&quot;:&quot;/t5/sap-codejam/gh-p/code-jam&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP TechEd&quot;,&quot;url&quot;:&quot;/t5/sap-teched/gh-p/SAP-TechEd-Group&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Industry Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Oil, Gas, and Energy&quot;,&quot;url&quot;:&quot;/t5/sap-for-oil-gas-and-energy/gh-p/oil-gas&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP for Healthcare&quot;,&quot;url&quot;:&quot;/t5/sap-for-healthcare/gh-p/healthcare&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Utilities&quot;,&quot;url&quot;:&quot;/t5/sap-for-utilities/gh-p/utilities&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Influence and Feedback Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;SAP Community Event Organizers&quot;,&quot;url&quot;:&quot;/t5/sap-community-event-organizers/gh-p/community-event-organizers&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Community Leaders and SAP Advocates&quot;,&quot;url&quot;:&quot;/t5/sap-community-leaders-and-sap-advocates/ct-p/sap-influencers-and-advocates&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Meet our SAP Champions and Mentors&quot;,&quot;url&quot;:&quot;/t5/sap-community-leaders-finder/bg-p/influencers-directory&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]},{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Interest Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Business Transformation&quot;,&quot;url&quot;:&quot;/t5/business-transformation/gh-p/business-transformation-champions&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Community Corner&quot;,&quot;url&quot;:&quot;/t5/community-corner/gh-p/Coffee-Corner&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Data and AI Professionals&quot;,&quot;url&quot;:&quot;/t5/data-professionals/gh-p/data-professionals&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Enterprise Architecture&quot;,&quot;url&quot;:&quot;/t5/enterprise-architecture/gh-p/Enterprise-Architecture&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Learning Groups&quot;,&quot;url&quot;:&quot;/t5/sap-learning-groups/ct-p/SAP-Learning&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Welcome Corner&quot;,&quot;url&quot;:&quot;/t5/welcome-corner/gh-p/welcome-corner&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;All Interest Groups&quot;,&quot;url&quot;:&quot;/t5/interest-groups/ct-p/interests&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Location Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Americas&quot;,&quot;url&quot;:&quot;/t5/americas/ct-p/americas&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Asia Pacific&quot;,&quot;url&quot;:&quot;/t5/asia-pacific/ct-p/asia-pacific&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Europe&quot;,&quot;url&quot;:&quot;/t5/europe/ct-p/europe&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Middle East and Africa&quot;,&quot;url&quot;:&quot;/t5/middle-east-and-africa/ct-p/middle-east-and-africa&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Customer Only Groups&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;SAP SuccessFactors&quot;,&quot;url&quot;:&quot;/t5/sap-successfactors-user-groups/ct-p/successfactors-user-groups&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Enterprise Support Value Maps&quot;,&quot;url&quot;:&quot;/community/resources/enterprise-support-value-maps&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" target="_self" udex-masthead-item="" menu-title="" icon="" icon-alt="" label="Groups" _direction="ltr" desktop="">Groups</udex-masthead-item><udex-masthead-item accessible-name="Developers" href="/t5/developers/ct-p/developers" sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Forums&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;ABAP&quot;,&quot;url&quot;:&quot;/t5/abap-general/gh-p/abap&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Artificial Intelligence&quot;,&quot;url&quot;:&quot;/t5/artificial-intelligence-and-machine-learning/gh-p/ai&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP CAP&quot;,&quot;url&quot;:&quot;/t5/sap-cap/gh-p/cap&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Data and Analytics&quot;,&quot;url&quot;:&quot;/t5/data-and-analytics/gh-p/data-analytics&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;DevOps and System Administration&quot;,&quot;url&quot;:&quot;/t5/devops-and-system-administration/gh-p/devops-sysadmin&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Frontend / UI5 / Fiori&quot;,&quot;url&quot;:&quot;/t5/frontend-ui5-fiori/gh-p/frontend-ui5-fiori&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Integration&quot;,&quot;url&quot;:&quot;/t5/integration/gh-p/integration&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Tooling (+ SAP Build)&quot;,&quot;url&quot;:&quot;/t5/tooling-build/gh-p/tooling&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Developer News&quot;,&quot;url&quot;:&quot;/t5/developer-news/bg-p/developer-news&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;All Developer Forums&quot;,&quot;url&quot;:&quot;/t5/developers/ct-p/developers&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Related Resources&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Learning&quot;,&quot;url&quot;:&quot;&quot;,&quot;externalLink&quot;:true},{&quot;title&quot;:&quot;Tutorials&quot;,&quot;url&quot;:&quot;&quot;,&quot;externalLink&quot;:true}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" target="_self" udex-masthead-item="" menu-title="" icon="" icon-alt="" label="Developers" _direction="ltr" desktop="">Developers</udex-masthead-item><udex-masthead-item accessible-name="Partners" href="/community/resources/partners" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Partners" _direction="ltr" desktop="">Partners</udex-masthead-item><udex-masthead-item accessible-name="Events" href="/t5/events/ct-p/events" sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Become an Event Organizer&quot;,&quot;url&quot;:&quot;/community/resources/event-organizer&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Application Lifecycle Management&quot;,&quot;url&quot;:&quot;/t5/application-lifecycle-management/eb-p/alm-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Devtoberfest&quot;,&quot;url&quot;:&quot;/t5/devtoberfest/eb-p/devtoberfest-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Industries&quot;,&quot;url&quot;:&quot;/t5/industries/eb-p/Industries&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP CodeJam&quot;,&quot;url&quot;:&quot;/t5/sap-codejam/eb-p/codejam-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP Community&quot;,&quot;url&quot;:&quot;/t5/sap-community/eb-p/community-events&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;SAP SuccessFactors&quot;,&quot;url&quot;:&quot;/t5/sap-successfactors/eb-p/successfactorsevents&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;User Groups&quot;,&quot;url&quot;:&quot;/t5/user-groups/eb-p/user-groups&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;View all Location Events&quot;,&quot;url&quot;:&quot;/t5/events/ct-p/events&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" target="_self" udex-masthead-item="" menu-title="" icon="" icon-alt="" label="Events" _direction="ltr" desktop="">Events</udex-masthead-item><udex-masthead-item accessible-name="Help Center​" href="" sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;What's New&quot;,&quot;url&quot;:&quot;/t5/what-s-new/bg-p/whats-new&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Welcome Corner&quot;,&quot;url&quot;:&quot;/t5/welcome-corner/gh-p/welcome-corner&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;FAQs&quot;,&quot;url&quot;:&quot;/t5/help/faqpage&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Help Resources&quot;,&quot;url&quot;:&quot;/community/resources&quot;,&quot;externalLink&quot;:false},{&quot;title&quot;:&quot;Legal Resources&quot;,&quot;url&quot;:&quot;/community/resources-legal&quot;,&quot;externalLink&quot;:false}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" target="_self" udex-masthead-item="" menu-title="" icon="" icon-alt="" label="Help Center​" _direction="ltr" desktop="">Help Center​</udex-masthead-item><udex-masthead-item accessible-name="Topic Pages" href="/community/topics" target="_self" udex-masthead-item="" sub-items="" menu-title="" icon="" icon-alt="" label="Topic Pages" _direction="ltr" desktop="">Topic Pages</udex-masthead-item><udex-search show-submit-button="" mode="Home Search" slot="search" class="Header_search__akd_w" udex-search="" value="" label-animation-disabled="" language-voice="en-US" no-result-text="No matches found." unsuccessful-retry-message="UdexSearchSuggestionsPopover couldn`t be opened" retry-delay="200" max-retry-attempts="5" _search-width="0"></udex-search><udex-masthead-item accessible-name="Explore SAP" label="Explore SAP" sub-items="[{&quot;subMenuLinkItems&quot;:[{&quot;category&quot;:&quot;Products&quot;,&quot;url&quot;:&quot;//products.html&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Autonomous Enterprise&quot;,&quot;url&quot;:&quot;//products/business-suite.html&quot;},{&quot;title&quot;:&quot;Artificial intelligence&quot;,&quot;url&quot;:&quot;//products/artificial-intelligence.html&quot;},{&quot;title&quot;:&quot;Data and analytics&quot;,&quot;url&quot;:&quot;//products/data-cloud.html&quot;},{&quot;title&quot;:&quot;Autonomous Suite&quot;,&quot;url&quot;:&quot;//products/business-applications.html&quot;},{&quot;title&quot;:&quot;AI platform&quot;,&quot;url&quot;:&quot;//products/ai-platform.html&quot;},{&quot;title&quot;:&quot;Transformation management&quot;,&quot;url&quot;:&quot;//products/business-transformation-management.html&quot;},{&quot;title&quot;:&quot;Midsize business solutions&quot;,&quot;url&quot;:&quot;//products/erp/grow.html&quot;},{&quot;title&quot;:&quot;Financial management&quot;,&quot;url&quot;:&quot;//products/financial-management.html&quot;},{&quot;title&quot;:&quot;Spend management&quot;,&quot;url&quot;:&quot;//products/spend-management.html&quot;},{&quot;title&quot;:&quot;Supply chain management&quot;,&quot;url&quot;:&quot;//products/scm.html&quot;},{&quot;title&quot;:&quot;Human capital management&quot;,&quot;url&quot;:&quot;//products/hcm.html&quot;},{&quot;title&quot;:&quot;Customer experience&quot;,&quot;url&quot;:&quot;//products/crm.html&quot;},{&quot;title&quot;:&quot;Enterprise resource planning&quot;,&quot;url&quot;:&quot;//products/erp.html&quot;},{&quot;title&quot;:&quot;Business network&quot;,&quot;url&quot;:&quot;//products/business-network.html&quot;},{&quot;title&quot;:&quot;Sustainability management&quot;,&quot;url&quot;:&quot;//products/sustainability.html&quot;},{&quot;title&quot;:&quot;-&quot;},{&quot;title&quot;:&quot;SAP Store&quot;,&quot;url&quot;:&quot;//store.html&quot;},{&quot;title&quot;:&quot;Try SAP&quot;,&quot;url&quot;:&quot;//products/try-sap.html&quot;},{&quot;title&quot;:&quot;View all industries&quot;,&quot;url&quot;:&quot;//industries.html&quot;},{&quot;title&quot;:&quot;-&quot;},{&quot;title&quot;:&quot;Partners&quot;,&quot;url&quot;:&quot;//partners.html&quot;},{&quot;title&quot;:&quot;-&quot;},{&quot;title&quot;:&quot;Services&quot;,&quot;url&quot;:&quot;//services-support.html&quot;}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;Learning and support&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Learning and certification&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;Support&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;Documentation&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;Community&quot;,&quot;url&quot;:&quot;/&quot;}],&quot;displayItemsAsCategoryLink&quot;:false},{&quot;category&quot;:&quot;About&quot;,&quot;url&quot;:&quot;&quot;,&quot;items&quot;:[{&quot;title&quot;:&quot;Company information&quot;,&quot;url&quot;:&quot;//about/company.html&quot;},{&quot;title&quot;:&quot;Careers&quot;,&quot;url&quot;:&quot;&amp;utm_campaign=CorpSite_HD&quot;},{&quot;title&quot;:&quot;Customer stories&quot;,&quot;url&quot;:&quot;//about/customer-stories.html&quot;},{&quot;title&quot;:&quot;Ethics and compliance&quot;,&quot;url&quot;:&quot;//about/ethics-and-compliance.html&quot;},{&quot;title&quot;:&quot;Events&quot;,&quot;url&quot;:&quot;//events.html&quot;},{&quot;title&quot;:&quot;Investor Relations&quot;,&quot;url&quot;:&quot;//investors/en.html&quot;},{&quot;title&quot;:&quot;News center&quot;,&quot;url&quot;:&quot;&quot;},{&quot;title&quot;:&quot;SAP Trust Center&quot;,&quot;url&quot;:&quot;//about/trust-center.html&quot;}],&quot;displayItemsAsCategoryLink&quot;:false}]}]" target="_self" slot="exploreSapMobileButton" udex-masthead-item="" menu-title="" icon="" icon-alt="" _direction="ltr" desktop="">Explore SAP</udex-masthead-item></udex-masthead-mobile-menu></udex-masthead-shell></div><div class="Grid_grid__nYQy4 "><div class="Grid_row__PRJ5D "><div class="Grid_col-lg-12__5TGf6"><nav data-testid="bread-crumb-nav" class="Subheader_root__6CPpW"><ul class="Subheader_list__Fux4w" title="Breadcrumbs"><li class="Subheader_listItem__9dDFw Subheader_dropdownListItem__nuw_B"><udex-link accessible-role="Button" icon="slim-arrow-down" id="_R_1al6_" aria-haspopup="true" class="Subheader_link___qmE3 Subheader_dropdownTrigger__mlHUD" udex-link="" design="Default" interactive-area-size="Normal" wrapping-type="Normal" desktop=""></udex-link></li><li class="Subheader_listItem__9dDFw" data-testid="bread-crumb-nav-item-0"><span class="Subheader_separator__bauzw" aria-hidden="true"></span><udex-link href="/community" class="Subheader_link___qmE3" udex-link="" design="Default" interactive-area-size="Normal" wrapping-type="Normal" accessible-role="Link" desktop="">SAP Community</udex-link></li><li class="Subheader_listItem__9dDFw" data-testid="bread-crumb-nav-item-1"><span class="Subheader_separator__bauzw" aria-hidden="true"></span><span class="Subheader_link___qmE3">Resources</span></li></ul><udex-dropdown horizontal-align="Start" opener="_R_1al6_" placement="Bottom" class="Subheader_dropdown__YJa8g" udex-dropdown="" accessible-role="Dialog" on-desktop="" vertical-align="Center" hide-arrow="" actual-placement="Right" popover="manual" desktop="" tabindex="-1" data-sap-ui-fastnavgroup-container="true" media-range="S"><ul class="Subheader_list__Fux4w Subheader_dropdownContent__BVT4u"><li class="Subheader_dropdownItem__zHrFQ"><udex-link href="/community" icon="home" class="Subheader_link___qmE3" udex-link="" design="Default" interactive-area-size="Normal" wrapping-type="Normal" accessible-role="Link" desktop="">SAP Community</udex-link></li><li class="Subheader_dropdownItem__zHrFQ" style="--data-index:1"><span class="Subheader_link___qmE3">Resources</span></li></ul></udex-dropdown></nav></div></div></div><div class="PageShell_hero__q8am2" role="banner" aria-label="Resources overview"><div class="Grid_grid__nYQy4 "><div class="Grid_row__PRJ5D PageShell_hero__row__yJMHf"><div class="Grid_col-lg-12__5TGf6"><div id="hero-unit" class="HeroUnit_hero-unit__maDQ0" role="group" aria-label="Hero unit"><h1 class="Title_title__GSkiG Title_H1_SemiboldDuplex__MlS_k Title_H1__yUXu9">Legal Resources</h1></div></div></div></div></div><div class="PageShell_content__u_yAf"><div class="Grid_grid__nYQy4 "><div class="Grid_row__PRJ5D PageShell_row__4_1VL"><div class="Grid_col-sm-12__ACESy Grid_col-md-12__nTBJS Grid_col-lg-12__5TGf6 PageShell_col__AHiVO"><div class="ResourcesRootPageTemplate_content-wrapper__kiKP_" title="Legal Resources" role="list"><a role="listitem" class="ResourcesContentCard_root__yaMmy Card_root__GBo_8 Card_interactive__64na_ Card_clickable__0vIeO" aria-label="Card" href="/"><div data-ui5-styles="true"><h4 class="Title_title__GSkiG Title_H4_SemiboldDuplex__0nufb Title_H4__QdDO4">Monthly Active Recipients According to the DSA</h4><p data-testid="resource-description" class="ResourcesContentCard_description__GooRg">See the average monthly active recipients of the service in the Union (average over the period of the past six months) according to Article 24 (2) of the Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19 October 2022 on a Single Market For Digital Services and amending Directive 2000/31/EC (Digital Services Act).</p></div></a><a role="listitem" class="ResourcesContentCard_root__yaMmy Card_root__GBo_8 Card_interactive__64na_ Card_clickable__0vIeO" aria-label="Card" href="/"><div data-ui5-styles="true"><h4 class="Title_title__GSkiG Title_H4_SemiboldDuplex__0nufb Title_H4__QdDO4">DSA Transparency Report 2025</h4><p data-testid="resource-description" class="ResourcesContentCard_description__GooRg">In accordance with Articles 15, 24 and 42 of the EU's Digital Services Act (DSA), this transparency report provides information on orders and notices of illegal content received by SAP Community, SAP Concur Community and SAP Profile, and content moderation that SAP has undertaken on its own initiative. This report covers the reporting period between February 17, 2025, December 31, 2025.</p></div></a><a role="listitem" class="ResourcesContentCard_root__yaMmy Card_root__GBo_8 Card_interactive__64na_ Card_clickable__0vIeO" aria-label="Card" href="/"><div data-ui5-styles="true"><h4 class="Title_title__GSkiG Title_H4_SemiboldDuplex__0nufb Title_H4__QdDO4">SAP Community Cookie Statement</h4><p data-testid="resource-description" class="ResourcesContentCard_description__GooRg">This Cookie Statement was updated on February 17, 2025.</p></div></a><a role="listitem" class="ResourcesContentCard_root__yaMmy Card_root__GBo_8 Card_interactive__64na_ Card_clickable__0vIeO" aria-label="Card" href="/"><div data-ui5-styles="true"><h4 class="Title_title__GSkiG Title_H4_SemiboldDuplex__0nufb Title_H4__QdDO4">DSA Transparency Report 2024</h4><p data-testid="resource-description" class="ResourcesContentCard_description__GooRg">In accordance with Articles 15, 24 and 42 of the EU’s Digital Services Act (DSA), this transparency report provides information on orders and notices of illegal content received by SAP Community, SAP Concur Community and SAP Profile, and content moderation that SAP has undertaken on its own initiative. This report covers the reporting period between February 17, 2024 – February 16, 2025.</p></div></a><a role="listitem" class="ResourcesContentCard_root__yaMmy Card_root__GBo_8 Card_interactive__64na_ Card_clickable__0vIeO" aria-label="Card" href="/"><div data-ui5-styles="true"><h4 class="Title_title__GSkiG Title_H4_SemiboldDuplex__0nufb Title_H4__QdDO4">SAP Community Privacy Statement (previous-version)</h4><p data-testid="resource-description" class="ResourcesContentCard_description__GooRg">This Privacy Statement was updated on Oct 06, 2023.</p></div></a></div></div></div></div></div></div></div><ds-footer navigation-items="[{&quot;url&quot;:&quot;https://pages.community.sap.com/resources/sap-community-privacy-statement&quot;,&quot;title&quot;:&quot;Privacy Statement&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;label&quot;:&quot;Privacy&quot;},{&quot;url&quot;:&quot;https://www.sap.com/about/legal/terms-of-use.html&quot;,&quot;title&quot;:&quot;Access the Terms of Use&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;label&quot;:&quot;Terms of Use&quot;},{&quot;url&quot;:&quot;https://sap.com/about/legal/impressum.html&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;label&quot;:&quot;Legal Disclosure&quot;},{&quot;url&quot;:&quot;https://sap.com/about/legal/copyright.html&quot;,&quot;title&quot;:&quot;View the Copyright Information&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;label&quot;:&quot;Copyright&quot;},{&quot;url&quot;:&quot;https://sap.com/about/legal/trademark.html&quot;,&quot;title&quot;:&quot;View the Trademark Information&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;label&quot;:&quot;Trademark&quot;},{&quot;url&quot;:&quot;https://pages.community.sap.com/resources/moderation&quot;,&quot;title&quot;:&quot;View the support contact channels for SAP&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;label&quot;:&quot;Support&quot;}]" social-links="[{&quot;tooltip&quot;:&quot;Visit the Services and Support from SAP Facebook page&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;rel&quot;:&quot;noopener noreferrer&quot;,&quot;name&quot;:&quot;facebook&quot;,&quot;url&quot;:&quot;https://www.facebook.com/sapcommunity&quot;,&quot;iconName&quot;:&quot;Facebook&quot;},{&quot;tooltip&quot;:&quot;Follow SAP Community on Bluesky&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;rel&quot;:&quot;noopener noreferrer&quot;,&quot;name&quot;:&quot;bluesky&quot;,&quot;url&quot;:&quot;https://bsky.app/profile/sapcommunity.bsky.social&quot;,&quot;iconName&quot;:&quot;Bluesky&quot;},{&quot;tooltip&quot;:&quot;Subscribe to Services and Support from SAP&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;rel&quot;:&quot;noopener noreferrer&quot;,&quot;name&quot;:&quot;youtube&quot;,&quot;url&quot;:&quot;https://www.youtube.com/@SAPCommunity&quot;,&quot;iconName&quot;:&quot;Youtube&quot;},{&quot;tooltip&quot;:&quot;Follow SAP Support Help&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;rel&quot;:&quot;noopener noreferrer&quot;,&quot;name&quot;:&quot;linkedin&quot;,&quot;url&quot;:&quot;https://www.linkedin.com/showcase/sap-developers&quot;,&quot;iconName&quot;:&quot;LinkedIn&quot;}]" is-show-cookie-preferences="" is-light-theme="" mode="light" class="hydrated"></ds-footer></div></div>

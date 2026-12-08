@@ -1,0 +1,112 @@
+/* scoped-for-clone v2 */
+
+    @media (min-width: 1599px) {
+      .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid {
+        gap: 48px;
+        justify-content: flex-start;
+        align-items: start;
+      }
+
+      
+    .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > div { max-width: 100%; width: 100%; flex: 0 0 100%; }
+  
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(1) {
+            flex: 0 0 calc(66.66666666666667% - 24px);;
+            width: calc(66.66666666666667% - 24px);;
+          }
+        
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(2) {
+            flex: 0 0 calc(33.333333333333336% - 24px);;
+            width: calc(33.333333333333336% - 24px);;
+          }
+        
+    }
+  
+    @media (max-width: 1599px) {
+      .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid {
+        gap: 48px;
+        justify-content: flex-start;
+        align-items: start;
+      }
+
+      
+    .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > div { max-width: 100%; width: 100%; flex: 0 0 100%; }
+  
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(1) {
+            flex: 0 0 calc(66.66666666666667% - 24px);;
+            width: calc(66.66666666666667% - 24px);;
+          }
+        
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(2) {
+            flex: 0 0 calc(33.333333333333336% - 24px);;
+            width: calc(33.333333333333336% - 24px);;
+          }
+        
+    }
+  
+    @media (max-width: 1279px) {
+      .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid {
+        gap: 48px;
+        justify-content: flex-start;
+        align-items: start;
+      }
+
+      
+    .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > div { max-width: 100%; width: 100%; flex: 0 0 100%; }
+  
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(1) {
+            flex: 0 0 calc(66.66666666666667% - 24px);;
+            width: calc(66.66666666666667% - 24px);;
+          }
+        
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(2) {
+            flex: 0 0 calc(33.333333333333336% - 24px);;
+            width: calc(33.333333333333336% - 24px);;
+          }
+        
+    }
+  
+    @media (max-width: 979px) {
+      .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid {
+        gap: 32px;
+        justify-content: flex-start;
+        align-items: start;
+      }
+
+      
+    .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > div { max-width: 100%; width: 100%; flex: 0 0 100%; }
+  
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(1) {
+            flex: 0 0 calc(100% - 0px);;
+            width: calc(100% - 0px);;
+          }
+        
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(2) {
+            flex: 0 0 calc(100% - 0px);;
+            width: calc(100% - 0px);;
+          }
+        
+    }
+  
+    @media (max-width: 639px) {
+      .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid {
+        gap: 16px;
+        justify-content: flex-start;
+        align-items: start;
+      }
+
+      
+    .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > div { max-width: 100%; width: 100%; flex: 0 0 100%; }
+  
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(1) {
+            flex: 0 0 calc(100% - 0px);;
+            width: calc(100% - 0px);;
+          }
+        
+          .section_e5c2de8c26c89:is(.captured-body, .captured-body *) .section-grid > :nth-child(2) {
+            flex: 0 0 calc(100% - 0px);;
+            width: calc(100% - 0px);;
+          }
+        
+    }
+  

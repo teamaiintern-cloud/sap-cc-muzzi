@@ -1,0 +1,73 @@
+/* scoped-for-clone v2 */
+
+	/*
+	.interactiveInfographic.dx-row6 {
+		min-height: 0 !important;
+	}
+	[data-component-id="InteractiveInfographic_8"] {
+		min-height: 0!important;
+	}
+	*/
+	/* custom cards in section --------------- */
+	/* tied to a specific section ID number */
+	/* change sections and it WILL break */
+	[data-component-id="Section_9"]:is(.captured-body, .captured-body *) > section > div > div:last-child,
+	[data-component-id="Section_10"]:is(.captured-body, .captured-body *) > section > div > div:last-child,
+	[data-component-id="Section_11"]:is(.captured-body, .captured-body *) > section > div > div:last-child {
+		background:var(--udexColorNeutralWhite, #FFFFFF);
+		border:1px solid var(--udexColorGrey3, #D5DADD);
+		border-radius: 0.75rem;
+		margin-block-start: 3rem;
+		margin-inline: 0.25rem;
+		padding:2rem;
+		position:relative;
+		z-index: 2;
+	}
+	/* change section paddings for stacked sections */
+	[data-component-id="Section_9"]:is(.captured-body, .captured-body *) section  {
+		padding-bottom: 0;
+	}
+	[data-component-id="Section_10"]:is(.captured-body, .captured-body *) section {
+		padding-top: 0;
+		padding-bottom: 0;
+	}
+	[data-component-id="Section_11"]:is(.captured-body, .captured-body *) section {
+		padding-top: 0;
+	}
+	/* change top margin for text standard inside card */
+	[data-component-id="Section_9"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div,
+	[data-component-id="Section_10"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div,
+	[data-component-id="Section_11"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div {
+		margin-top: 2rem;
+	}
+	/* change bottom margin for text standard inside card */
+	[data-component-id="Section_9"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div > div,
+	[data-component-id="Section_10"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div > div,
+	[data-component-id="Section_11"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div > div {
+		margin-bottom: 3rem !important;
+	}
+	/* change bottom margin for UL inside card */
+	[data-component-id="Section_9"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div > div:last-child,
+	[data-component-id="Section_10"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div > div:last-child,
+	[data-component-id="Section_11"]:is(.captured-body, .captured-body *) > section > div > div:last-child > div > div > div:last-child {
+		margin-bottom: 2rem;
+	}
+	/* background image blur gradient for last section */
+	[data-component-id="Section_11"]:is(.captured-body, .captured-body *) > section {
+		position:relative;
+		overflow: hidden;
+		padding-bottom: 6rem;
+	}
+	[data-component-id="Section_11"]:is(.captured-body, .captured-body *) > section > div::after {
+		content:'';
+		position: absolute;
+		left: -24rem;
+		bottom: -140rem;
+		background-image: url(https://www.sap.com/content/dam/site/sapcom/infographics/visual-uplift/bai/baip-l1/cards/jewel-whole.webp);
+		background-size: contain;
+		background-repeat: no-repeat;
+		filter: blur(90px);
+		width: 100vw;
+		height: 2562px;
+		transform: rotate(10deg);
+	}

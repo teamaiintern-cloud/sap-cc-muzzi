@@ -1,0 +1,2 @@
+/* scoped-for-clone v2 */
+.dialog-message-input:is(.captured-body, .captured-body *){clear:both;float:right;padding:.5rem .75rem;background-color:#eae5ff;border-radius:8px 8px 0;max-width:85%;line-height:1.5}.dialog-message-input.animate:is(.captured-body, .captured-body *){animation:appear .3s normal forwards ease-in-out}.dialog-message-input:is(.captured-body, .captured-body *) p{margin:0;padding-block:0;color:var(--udexColorGrey10);font-weight:400;font-size:14px;letter-spacing:.02rem;word-break:break-word;overflow-wrap:break-word;white-space:normal}

@@ -1,0 +1,4 @@
+/* scoped-for-clone v2 */
+.udex-masthead-mobile-menu__explore-btn:is(.captured-body, .captured-body *) {
+        position: relative !important;
+      }
